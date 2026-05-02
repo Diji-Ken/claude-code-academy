@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code Academy ─ AIに仕事を任せるための実践ガイド</title>
+<meta name="description" content="Claude Code・Cursor・ChatGPTを使いこなして、業務の半分をAIに任せるための研修サイト。初心者から本格運用まで、9章で完全網羅。">
+<meta property="og:title" content="Claude Code Academy">
+<meta property="og:description" content="AIに仕事を任せるための実践ガイド。9章完全網羅。">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="progress-bar"></div>
+<button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+
+<div class="app">
+
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-logo">CC</div>
+    <div>
+      <div class="sidebar-title">Claude Code Academy</div>
+      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+    </div>
+  </div>
+  <div class="search-box">
+    <span class="search-icon">🔍</span>
+    <input class="search-input" type="text" placeholder="章を検索...">
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">はじめに</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="index.html" class="nav-link"><span class="nav-link-num">🏠</span>ホーム</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">基礎編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">実践編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-4.html" class="nav-link"><span class="nav-link-num">4</span>仕事を任せる15事例</a></li>
+      <li class="nav-item"><a href="chapter-5.html" class="nav-link"><span class="nav-link-num">5</span>業務システム連携</a></li>
+      <li class="nav-item"><a href="chapter-6.html" class="nav-link"><span class="nav-link-num">6</span>プロのコツ10選</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">運用編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-7.html" class="nav-link"><span class="nav-link-num">7</span>料金プランの選び方</a></li>
+      <li class="nav-item"><a href="chapter-8.html" class="nav-link"><span class="nav-link-num">8</span>つまずきと解決法</a></li>
+      <li class="nav-item"><a href="chapter-9.html" class="nav-link"><span class="nav-link-num">9</span>活用ロードマップ</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">付録</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="glossary.html" class="nav-link"><span class="nav-link-num">📖</span>用語集</a></li>
+      <li class="nav-item"><a href="prompts.html" class="nav-link"><span class="nav-link-num">📝</span>プロンプト集</a></li>
+    </ul>
+  </div>
+</aside>
+
+<main class="main">
+
+<div class="toolbar">
+  <button class="toolbar-btn" id="theme-toggle" onclick="toggleTheme()">🌙 ダーク</button>
+  <button class="toolbar-btn" onclick="window.print()">🖨️ 印刷</button>
+</div>
+
+<section class="hero">
+  <div class="hero-content">
+    <span class="hero-badge">🎯 2026年版・最新AIツール対応</span>
+    <h1>AIに、あなたの仕事を<br>任せられる時代が来ました。</h1>
+    <p class="hero-subtitle">
+      Claude Code・Cursor・ChatGPTを使いこなして、業務の半分をAIに任せる。<br>
+      初心者からプロ運用まで、9章＋付録で完全網羅した実践ガイド。
+    </p>
+    <a href="chapter-1.html" class="hero-cta">
+      第1章を読む →
+    </a>
+  </div>
+</section>
+
+<h2>このサイトで学べること</h2>
+
+<div class="card-grid">
+  <div class="card">
+    <div class="card-num">✨</div>
+    <div class="card-title">30分で使える状態に</div>
+    <div class="card-desc">Cursor・Claude Codeのインストールから初期設定まで、画面ショット付きで完全ガイド</div>
+  </div>
+  <div class="card">
+    <div class="card-num">🚀</div>
+    <div class="card-title">業務の半分を自動化</div>
+    <div class="card-desc">フォルダ整理、議事録作成、請求書発行、データ集計など15の実例を具体的なプロンプト付きで紹介</div>
+  </div>
+  <div class="card">
+    <div class="card-num">🔌</div>
+    <div class="card-title">業務システムと連携</div>
+    <div class="card-desc">Gmail、Drive、Chatwork、LINE WORKS、Slackなど主要ツールとAIをつなぐ手順を詳細解説</div>
+  </div>
+  <div class="card">
+    <div class="card-num">💰</div>
+    <div class="card-title">失敗しない契約方法</div>
+    <div class="card-desc">月3,000円〜45,000円まで、フェーズ別の最適なプラン選びと、年間契約の落とし穴を解説</div>
+  </div>
+  <div class="card">
+    <div class="card-num">🛠️</div>
+    <div class="card-title">トラブル対応も完備</div>
+    <div class="card-desc">研修現場で実際に出てきたつまずきポイント20問のQ&Aで、独学でも進められる</div>
+  </div>
+  <div class="card">
+    <div class="card-num">📈</div>
+    <div class="card-title">本格導入のロードマップ</div>
+    <div class="card-desc">Phase 0〜9の段階的導入で、企業に着実にAIを根付かせる実証済みの進め方</div>
+  </div>
+</div>
+
+<h2>カリキュラム</h2>
+
+<div class="card-grid">
+  <a href="chapter-1.html" class="card-wrapper">
+    <div class="card">
+      <div class="card-num">1</div>
+      <div class="card-title">AIツールの全体像</div>
+      <div class="card-desc">Claude Code・Cursor・ChatGPTの違いと使い分け。2025年12月以降のAI事情</div>
+      <div class="card-meta">
+        <span class="badge badge-easy">初心者OK</span>
+        <span>📖 約20分</span>
+      </div>
+      <div class="card-link">
+        読む <span>→</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="chapter-2.html" class="card-wrapper">
+    <div class="card">
+      <div class="card-num">2</div>
+      <div class="card-title">セットアップ編</div>
+      <div class="card-desc">Cursor・Claude Codeのインストール、初期設定、音声入力ツールの導入まで</div>
+      <div class="card-meta">
+        <span class="badge badge-easy">初心者OK</span>
+        <span>📖 約30分</span>
+      </div>
+      <div class="card-link">
+        読む <span>→</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="chapter-3.html" class="card-wrapper">
+    <div class="card">
+      <div class="card-num">3</div>
+      <div class="card-title">基本操作編</div>
+      <div class="card-desc">3つの必須ショートカット、フォルダ操作、確認モードの設定など、最初に覚える全て</div>
+      <div class="card-meta">
+        <span class="badge badge-easy">初心者OK</span>
+        <span>📖 約25分</span>
+      </div>
+      <div class="card-link">
+        読む <span>→</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="chapter-4.html" class="card-wrapper">
+    <div class="card">
+      <div class="card-num">4</div>
+      <div class="card-title">仕事を任せる15事例</div>
+      <div class="card-desc">フォルダ整理、PDF抽出、Excel集計、議事録作成、請求書発行など実用例を網羅</div>
+      <div class="card-meta">
+        <span class="badge badge-easy">初〜中級</span>
+        <span>📖 約40分</span>
+      </div>
+      <div class="card-link">
+        読む <span>→</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="chapter-5.html" class="card-wrapper">
+    <div class="card">
+      <div class="card-num">5</div>
+      <div class="card-title">業務システム連携</div>
+      <div class="card-desc">Gmail、Drive、Chatwork、LINE WORKS、SlackなどとAIをつなぐ手順を詳細解説</div>
+      <div class="card-meta">
+        <span class="badge badge-medium">中級</span>
+        <span>📖 約35分</span>
+      </div>
+      <div class="card-link">
+        読む <span>→</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="chapter-6.html" class="card-wrapper">
+    <div class="card">
+      <div class="card-num">6</div>
+      <div class="card-title">プロのコツ10選</div>
+      <div class="card-desc">効率を10倍にする使い方。共通指示の設定、ゴール伝達、状態保存など現場のノウハウ</div>
+      <div class="card-meta">
+        <span class="badge badge-medium">中級</span>
+        <span>📖 約25分</span>
+      </div>
+      <div class="card-link">
+        読む <span>→</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="chapter-7.html" class="card-wrapper">
+    <div class="card">
+      <div class="card-num">7</div>
+      <div class="card-title">料金プランの選び方</div>
+      <div class="card-desc">無料・$20・$100・$200プランの違い。失敗しない契約順番と年間契約の罠</div>
+      <div class="card-meta">
+        <span class="badge badge-info">全員必読</span>
+        <span>📖 約15分</span>
+      </div>
+      <div class="card-link">
+        読む <span>→</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="chapter-8.html" class="card-wrapper">
+    <div class="card">
+      <div class="card-num">8</div>
+      <div class="card-title">つまずきと解決法</div>
+      <div class="card-desc">研修現場で実際に出た20問のQ&A。トラブルを自力で乗り越えられる</div>
+      <div class="card-meta">
+        <span class="badge badge-info">辞書</span>
+        <span>📖 約20分</span>
+      </div>
+      <div class="card-link">
+        読む <span>→</span>
+      </div>
+    </div>
+  </a>
+
+  <a href="chapter-9.html" class="card-wrapper">
+    <div class="card">
+      <div class="card-num">9</div>
+      <div class="card-title">活用ロードマップ</div>
+      <div class="card-desc">Phase 0〜9の段階的導入。3ヶ月後・半年後・1年後の自社の姿を描く</div>
+      <div class="card-meta">
+        <span class="badge badge-hard">経営層向け</span>
+        <span>📖 約30分</span>
+      </div>
+      <div class="card-link">
+        読む <span>→</span>
+      </div>
+    </div>
+  </a>
+</div>
+
+<h2>こんな方におすすめ</h2>
+
+<div class="callout callout-tip">
+  <div class="callout-title">✓ Claude Code を契約したのに使いこなせていない</div>
+  <p>月3万円のプランを契約したけど、ターミナルが怖くて開けない。何から始めればいいか分からない方。</p>
+</div>
+
+<div class="callout callout-tip">
+  <div class="callout-title">✓ 過去にAIを試したけど「使えない」と感じた</div>
+  <p>ChatGPTを触ってみたが、文章が不自然で結局手動に戻った方。<strong>2025年12月以降のAIはまったくの別物</strong>です。</p>
+</div>
+
+<div class="callout callout-tip">
+  <div class="callout-title">✓ 社内研修としてAI導入を進めたい</div>
+  <p>従業員に教育したいが、何を伝えればいいか体系化されていない方。このサイトをそのまま研修資料として使えます。</p>
+</div>
+
+<div class="callout callout-tip">
+  <div class="callout-title">✓ 業務の自動化を進めたいが、何ができるか分からない</div>
+  <p>「AIに何ができて、何ができないのか」をフェーズごとに整理した活用ロードマップで、自社の優先順位が決められます。</p>
+</div>
+
+<h2>3行サマリ：このサイトの結論</h2>
+
+<div class="callout callout-warning">
+  <p><strong>1. AIに完璧を求めない。</strong> 「自分が手動でやるより速く、9割の精度で出る」だけで十分価値があります。残り1割は人間が確認すればいい。</p>
+  <p><strong>2. 大事なのは「いいプロンプト」より「いい情報を渡す」。</strong> ファイルやフォルダを丸ごと渡すのが今のスタイル。</p>
+  <p><strong>3. 一度教えた仕事は二度とやらない。</strong> Skills化で「いつものやつ」と言うだけで終わるようにする。</p>
+</div>
+
+<h2>今すぐ始める</h2>
+
+<div class="callout callout-info">
+  <div class="callout-title">📍 学習の推奨ルート</div>
+  <p><strong>初心者：</strong> 第1章 → 第2章 → 第3章 → 第4章（事例1〜5）の順で、まず1週間で基礎を固める。</p>
+  <p><strong>中級者：</strong> 第1章を斜め読み → 第5章・第6章で実践的な使い方を習得。</p>
+  <p><strong>経営層：</strong> 第1章 → 第7章 → 第9章で、自社導入の全体像を把握。</p>
+</div>
+
+<div style="text-align: center; margin: 3rem 0;">
+  <a href="chapter-1.html" class="hero-cta">
+    第1章「AIツールの全体像」を読む →
+  </a>
+</div>
+
+<div class="footer">
+  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+  <p>このサイトは継続的にアップデートされます。最終更新：2026-05-02</p>
+</div>
+
+</main>
+</div>
+
+<button class="scroll-top">↑</button>
+<script src="assets/app.js"></script>
+</body>
+</html>

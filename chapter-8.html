@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第8章 つまずきと解決法 | Claude Code Academy</title>
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="progress-bar"></div>
+<button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+
+<div class="app">
+
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-logo">CC</div>
+    <div>
+      <div class="sidebar-title">Claude Code Academy</div>
+      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+    </div>
+  </div>
+  <div class="search-box">
+    <span class="search-icon">🔍</span>
+    <input class="search-input" type="text" placeholder="章を検索...">
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">はじめに</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="index.html" class="nav-link"><span class="nav-link-num">🏠</span>ホーム</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">基礎編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">実践編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-4.html" class="nav-link"><span class="nav-link-num">4</span>仕事を任せる15事例</a></li>
+      <li class="nav-item"><a href="chapter-5.html" class="nav-link"><span class="nav-link-num">5</span>業務システム連携</a></li>
+      <li class="nav-item"><a href="chapter-6.html" class="nav-link"><span class="nav-link-num">6</span>プロのコツ10選</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">運用編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-7.html" class="nav-link"><span class="nav-link-num">7</span>料金プランの選び方</a></li>
+      <li class="nav-item"><a href="chapter-8.html" class="nav-link"><span class="nav-link-num">8</span>つまずきと解決法</a></li>
+      <li class="nav-item"><a href="chapter-9.html" class="nav-link"><span class="nav-link-num">9</span>活用ロードマップ</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">付録</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="glossary.html" class="nav-link"><span class="nav-link-num">📖</span>用語集</a></li>
+      <li class="nav-item"><a href="prompts.html" class="nav-link"><span class="nav-link-num">📝</span>プロンプト集</a></li>
+    </ul>
+  </div>
+</aside>
+
+<main class="main">
+
+<div class="toolbar">
+  <button class="toolbar-btn" id="theme-toggle" onclick="toggleTheme()">🌙 ダーク</button>
+  <button class="toolbar-btn" onclick="window.print()">🖨️ 印刷</button>
+</div>
+
+<div class="content-header">
+  <div class="breadcrumb">
+    <a href="index.html">ホーム</a> <span>›</span> <span>運用編</span> <span>›</span> <span>第8章</span>
+  </div>
+  <h1>第8章：つまずきと解決法</h1>
+  <p style="font-size: 1.1rem; color: var(--text-light);">
+    研修現場で実際に出てきた20問のQ&A集。困ったときの辞書として使ってください。
+  </p>
+  <div class="meta">
+    <div class="meta-item">📖 読了：約20分</div>
+    <div class="meta-item">🎯 難易度：<span class="badge badge-info">辞書</span></div>
+    <div class="meta-item">❓ 20問</div>
+  </div>
+</div>
+
+<div class="toc">
+  <div class="toc-title">この章の目次</div>
+  <ul class="toc-list">
+    <li><a href="#install">📥 インストール・セットアップ</a></li>
+    <li><a href="#operation">⌨️ 基本操作</a></li>
+    <li><a href="#data">📊 データ・ファイル操作</a></li>
+    <li><a href="#error">🚨 エラー対応</a></li>
+    <li><a href="#security">🔒 セキュリティ・プライバシー</a></li>
+    <li><a href="#performance">⚡ パフォーマンス</a></li>
+  </ul>
+</div>
+
+<h2 id="install">📥 インストール・セットアップ</h2>
+
+<details class="faq-item">
+  <summary class="faq-question">Q1. Cursorをインストールしたけどチャット画面が出ません</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> ショートカットを押してください：</p>
+    <ul>
+      <li>Mac：<kbd>Cmd</kbd>+<kbd>L</kbd></li>
+      <li>Win：<kbd>Ctrl</kbd>+<kbd>L</kbd></li>
+    </ul>
+    <p>チャット欄が右側に表示されます。それでも出ない場合は、Cursorを再起動してください。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q2. 「npm: command not found」エラーが出る</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> Node.jsがインストールされていません。</p>
+    <p><strong>解決策：</strong> AIに以下のように指示すると自動でやってくれます：</p>
+    <pre><code>このPCにNode.jsをインストールして、
+そのあとClaude Codeも入れてください。</code></pre>
+    <p>または手動でインストール：<code>https://nodejs.org/</code> から最新版をダウンロード。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q3. 「permission denied」エラーが出る</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> 権限が足りません。</p>
+    <p><strong>Macの解決策：</strong> <code>sudo</code> を頭につけて実行：</p>
+    <pre><code>sudo npm install -g @anthropic-ai/claude-code</code></pre>
+    <p>パスワードを聞かれたら、PCのログインパスワードを入力（画面には表示されないが入力されている）。</p>
+    <p><strong>Windowsの解決策：</strong> ターミナル（PowerShell）を「管理者として実行」で開き直す。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q4. Claude Codeで「ログインできません」</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> ブラウザでブロックされている可能性があります。</p>
+    <p><strong>解決策：</strong> ターミナルで以下を実行してログイン状態をリセット：</p>
+    <pre><code>claude logout
+claude login</code></pre>
+    <p>ブラウザが自動で開くので、Anthropicアカウントでログインし直す。</p>
+  </div>
+</details>
+
+<h2 id="operation">⌨️ 基本操作</h2>
+
+<details class="faq-item">
+  <summary class="faq-question">Q5. 「このフォルダ整理して」と言ったけど何も起きない</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> チャット欄の下に「<strong>Continue（続ける）</strong>」または「<strong>Allow</strong>」ボタンがあります。それを押してください。</p>
+    <p>AIが「これやっていいですか？」と確認していて止まっています。</p>
+    <p>毎回確認されるのが煩雑なら、確認モードを「Run Everything」に変更してください（第3章参照）。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q6. 「Use Allow List」「Run Everything」って何？</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> AIが操作する際の確認頻度です：</p>
+    <table>
+      <tr><td>Ask Every Time</td><td>毎回確認（慎重）</td></tr>
+      <tr><td>Use Allow List</td><td>登録した操作だけ自動</td></tr>
+      <tr><td>Run Everything</td><td>全部やる（速い）</td></tr>
+    </table>
+    <p>迷ったら <strong>Run Everything</strong>。万一おかしくなっても、Ctrl+Zで戻せます。バックアップさえ取っていれば安全です。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q7. リミット出ました（無料プラン）</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> Cursor無料は1日数十回までです。</p>
+    <ul>
+      <li>短時間に大量に使った → <strong>1〜数時間待つ</strong></li>
+      <li>業務で本格利用するなら → <strong>Pro $20</strong> に移行</li>
+    </ul>
+    <p>「制限に頻繁にあたる」のは「業務に十分使えている」サインです。Proへの移行を検討してください。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q8. ターミナルが怖い</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> ターミナルは「<strong>コピペするだけの場所</strong>」です。</p>
+    <ol>
+      <li>AIが「これコピペして」と命令文を出す</li>
+      <li>それを貼り付ける</li>
+      <li>Enterを押す</li>
+    </ol>
+    <p>それだけ。<strong>コマンドを覚える必要はゼロ</strong>です。よくわからなくてもAIに「これって何してるの？」と聞けば説明してくれます。</p>
+  </div>
+</details>
+
+<h2 id="data">📊 データ・ファイル操作</h2>
+
+<details class="faq-item">
+  <summary class="faq-question">Q9. PDFを開いたら暗号みたいな文字化け…</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> <strong>正常です。</strong> PDFはCursor上で文字化けして見えますが、AIは中身を正しく読めています。</p>
+    <p>PDF閲覧用にCursorは設計されていません。普通にプレビュー（Mac）やAcrobat Reader（Win）で開いてください。</p>
+    <p>ExcelやテキストファイルはCursor内で正常表示されます。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q10. クライアント名が偽名で出てくる</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> AIが個人情報を保護しようとして書き換えることがあります。</p>
+    <p><strong>解決策：</strong> 共通指示で以下を設定：</p>
+    <pre><code>今後、私が指定した固有名詞はそのまま使ってください。
+匿名化や置換はしないでください。
+これは社内利用で、個人情報保護に問題ありません。</code></pre>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q11. ファイルが消えた！</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> ほぼ「移動されただけ」です。</p>
+    <ol>
+      <li>Cursorで <kbd>Cmd</kbd>+<kbd>Z</kbd>（やり直し）を試す</li>
+      <li>Finderで該当フォルダ全体を確認（サブフォルダに入っている可能性）</li>
+      <li>ゴミ箱を確認</li>
+      <li>Time Machine（Mac）/ ファイル履歴（Win）でリストア</li>
+    </ol>
+    <p><strong>予防策：</strong>大事なフォルダは必ずクラウドバックアップ（Googleドライブ・iCloud等）を有効に。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q12. インストール案内がたくさん出て不安</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> 基本は<strong>全部インストールでOK</strong>。Cursor/Claude Codeが提案するものは公式の信頼できる依存関係です。</p>
+    <p><strong>注意：</strong> Xなどの外部記事で「これ入れて」と紹介されているものは偽物の可能性あり。不安なら：</p>
+    <pre><code>このパッケージって安全?
+インストールしても大丈夫?</code></pre>
+    <p>とAIに聞けば調べてくれます。</p>
+  </div>
+</details>
+
+<h2 id="error">🚨 エラー対応</h2>
+
+<details class="faq-item">
+  <summary class="faq-question">Q13. 赤い文字のエラーがいっぱい出ました</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> エラーの全文をコピーしてAIに渡してください。</p>
+    <ol>
+      <li>赤い文字を全選択</li>
+      <li>コピー</li>
+      <li>チャット欄に貼り付け</li>
+      <li>「これ何のエラー？どうすれば？」と聞く</li>
+    </ol>
+    <p>AIが状況を分析して、解決策を提示します。<strong>どこからどこまでがエラーか分からなくてもOK</strong>。全部コピーで大丈夫です。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q14. AIが同じエラーを繰り返して進まない</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> AIが「迷走」状態です。リセットしましょう。</p>
+    <ol>
+      <li>現状を保存：「今の状況を status.md にまとめて」</li>
+      <li>新しいチャットを開く（<kbd>Cmd</kbd>+<kbd>N</kbd>）</li>
+      <li>「status.md を読んで、別のアプローチで解決して」</li>
+    </ol>
+    <p>5分迷走するより、リセットした方が結果的に速い。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q15. AIの回答が長すぎて読めない</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> 共通指示で簡潔さを設定：</p>
+    <pre><code>回答は以下のルールで：
+- 最大3つの箇条書きで
+- 結論を最初に
+- 専門用語は使わない
+- 詳細が必要な時は「詳しく」と言ったら追加説明</code></pre>
+  </div>
+</details>
+
+<h2 id="security">🔒 セキュリティ・プライバシー</h2>
+
+<details class="faq-item">
+  <summary class="faq-question">Q16. 業務情報をAIに渡して大丈夫?</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> 以下の対策をすれば安全に使えます：</p>
+    <ul>
+      <li>Cursorの設定で <strong>「Privacy Mode」</strong> をON（学習に使われない）</li>
+      <li>Anthropic（Claude Code）はデフォルトで学習に使わない</li>
+      <li>本気で守るなら：<strong>Claude API直接利用</strong>（学習されない契約）</li>
+    </ul>
+    <p><strong>絶対にAIに渡してはいけないもの：</strong></p>
+    <ul>
+      <li>パスワード</li>
+      <li>クレジットカード番号</li>
+      <li>マイナンバー</li>
+      <li>APIキー（適切な管理方法で渡す場合は除く）</li>
+    </ul>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q17. 法人で使うときの情報漏洩リスクは?</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> 適切な契約で使えばリスクは低い：</p>
+    <ul>
+      <li>ChatGPT Team / Enterprise：<strong>データ非学習契約</strong></li>
+      <li>Claude API：デフォルトで学習されない</li>
+      <li>Cursor Business：チーム向けプランで管理可</li>
+    </ul>
+    <p>個人利用と同じプランを法人で使うのは、<strong>情報セキュリティ的にお勧めしません</strong>。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q18. APIキーをチャットに貼って大丈夫?</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> Cursor / Claude Code内のチャットなら基本OKですが、注意点：</p>
+    <ul>
+      <li><strong>絶対NG：</strong>パブリックなSlack、GitHub Issues、Twitterなど</li>
+      <li><strong>注意：</strong>チャット履歴が残るため、会話を共有するときは要確認</li>
+      <li><strong>推奨：</strong><code>.env</code> ファイルにAPIキーを保存して、AIに「.envを読み込んで」と指示</li>
+    </ul>
+    <p>万一漏洩してしまったら、すぐに該当サービスでAPIキーを<strong>無効化（再発行）</strong>してください。</p>
+  </div>
+</details>
+
+<h2 id="performance">⚡ パフォーマンス</h2>
+
+<details class="faq-item">
+  <summary class="faq-question">Q19. AIの動作が遅い</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> いくつかの原因と解決策：</p>
+    <table>
+      <tr>
+        <th>原因</th>
+        <th>解決策</th>
+      </tr>
+      <tr>
+        <td>無料プランの制限</td>
+        <td>Pro $20にアップグレード</td>
+      </tr>
+      <tr>
+        <td>大きすぎるフォルダを開いている</td>
+        <td>不要なファイルを別フォルダに</td>
+      </tr>
+      <tr>
+        <td>長いチャットセッション</td>
+        <td>新しいチャットを開く</td>
+      </tr>
+      <tr>
+        <td>PCメモリ不足</td>
+        <td>他アプリを閉じる、PC再起動</td>
+      </tr>
+      <tr>
+        <td>ネット環境が遅い</td>
+        <td>Wi-Fi再接続、有線LAN利用</td>
+      </tr>
+    </table>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Q20. Claude Codeで4並列したいけどPCが固まる</summary>
+  <div class="faq-answer">
+    <p><strong>A.</strong> PCのスペックが足りない可能性。</p>
+    <p><strong>並列数の目安：</strong></p>
+    <table>
+      <tr>
+        <th>メモリ</th>
+        <th>推奨並列数</th>
+      </tr>
+      <tr>
+        <td>8GB</td>
+        <td>1〜2</td>
+      </tr>
+      <tr>
+        <td>16GB</td>
+        <td>2〜4</td>
+      </tr>
+      <tr>
+        <td>32GB</td>
+        <td>4〜8</td>
+      </tr>
+      <tr>
+        <td>64GB+</td>
+        <td>8以上可</td>
+      </tr>
+    </table>
+    <p>本気で並列処理するなら、メモリ32GB以上のPCを推奨。Apple Silicon Macは特に効率的に動作します。</p>
+  </div>
+</details>
+
+<h2>困ったときの最終手段</h2>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 答えはAIに聞く</div>
+  <p>このQ&Aに載っていない問題でも、<strong>そのままAIに聞けば解決します</strong>。「○○ができないんだけど、どうすれば？」と素直に聞けば、解決策を一緒に考えてくれます。AIはあなたの最強の質問相手です。</p>
+</div>
+
+<div class="chapter-nav">
+  <a href="chapter-7.html" class="chapter-nav-item">
+    <div class="chapter-nav-label">← 前の章</div>
+    <div class="chapter-nav-title">第7章 料金プランの選び方</div>
+  </a>
+  <a href="chapter-9.html" class="chapter-nav-item next">
+    <div class="chapter-nav-label">次の章 →</div>
+    <div class="chapter-nav-title">第9章 活用ロードマップ</div>
+  </a>
+</div>
+
+<div class="footer">
+  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+</div>
+
+</main>
+</div>
+
+<button class="scroll-top">↑</button>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>用語集 | Claude Code Academy</title>
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="progress-bar"></div>
+<button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+
+<div class="app">
+
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-logo">CC</div>
+    <div>
+      <div class="sidebar-title">Claude Code Academy</div>
+      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+    </div>
+  </div>
+  <div class="search-box">
+    <span class="search-icon">🔍</span>
+    <input class="search-input" type="text" placeholder="章を検索...">
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">はじめに</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="index.html" class="nav-link"><span class="nav-link-num">🏠</span>ホーム</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">基礎編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">実践編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-4.html" class="nav-link"><span class="nav-link-num">4</span>仕事を任せる15事例</a></li>
+      <li class="nav-item"><a href="chapter-5.html" class="nav-link"><span class="nav-link-num">5</span>業務システム連携</a></li>
+      <li class="nav-item"><a href="chapter-6.html" class="nav-link"><span class="nav-link-num">6</span>プロのコツ10選</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">運用編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-7.html" class="nav-link"><span class="nav-link-num">7</span>料金プランの選び方</a></li>
+      <li class="nav-item"><a href="chapter-8.html" class="nav-link"><span class="nav-link-num">8</span>つまずきと解決法</a></li>
+      <li class="nav-item"><a href="chapter-9.html" class="nav-link"><span class="nav-link-num">9</span>活用ロードマップ</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">付録</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="glossary.html" class="nav-link"><span class="nav-link-num">📖</span>用語集</a></li>
+      <li class="nav-item"><a href="prompts.html" class="nav-link"><span class="nav-link-num">📝</span>プロンプト集</a></li>
+    </ul>
+  </div>
+</aside>
+
+<main class="main">
+
+<div class="toolbar">
+  <button class="toolbar-btn" id="theme-toggle" onclick="toggleTheme()">🌙 ダーク</button>
+  <button class="toolbar-btn" onclick="window.print()">🖨️ 印刷</button>
+</div>
+
+<div class="content-header">
+  <div class="breadcrumb">
+    <a href="index.html">ホーム</a> <span>›</span> <span>付録</span> <span>›</span> <span>用語集</span>
+  </div>
+  <h1>📖 用語集</h1>
+  <p style="font-size: 1.1rem; color: var(--text-light);">
+    AIツール関連で出てくる用語を、初心者にも分かる言葉で解説します。
+  </p>
+</div>
+
+<h2>A〜D</h2>
+
+<div class="card">
+  <h3>API（Application Programming Interface）</h3>
+  <p>他のシステム・サービスとデータをやり取りするための仕組み。例：「Gmail APIで自分のメールをAIに渡す」</p>
+</div>
+
+<div class="card">
+  <h3>APIキー / トークン</h3>
+  <p>API利用時の「鍵」。発行された文字列を使ってサービスにアクセスする。<strong>絶対に他人に見せない</strong>。</p>
+</div>
+
+<div class="card">
+  <h3>Claude</h3>
+  <p>Anthropic社のAI。Claude OpusやClaude Sonnetなどのモデルがある。Claude Codeはこれを使う。</p>
+</div>
+
+<div class="card">
+  <h3>Claude Code</h3>
+  <p>Anthropic公式のターミナルベースAIツール。ファイル操作・コード生成が得意。並列処理が強い。</p>
+</div>
+
+<div class="card">
+  <h3>CLI（Command Line Interface）</h3>
+  <p>キーボードで命令文を打って操作する画面。ターミナル/コマンドプロンプトのこと。</p>
+</div>
+
+<div class="card">
+  <h3>Cursor</h3>
+  <p>AI内蔵のコードエディタ。VS Code風のUIで、初心者にも使いやすい。</p>
+</div>
+
+<div class="card">
+  <h3>ディレクトリ（Directory）</h3>
+  <p>「フォルダ」と同じ意味。技術系の人がよく使う言い方。</p>
+</div>
+
+<h2>E〜H</h2>
+
+<div class="card">
+  <h3>エディタ</h3>
+  <p>テキストやコードを書くためのアプリ。Cursor、VS Code、Sublime Textなど。Microsoft Wordとは別物。</p>
+</div>
+
+<div class="card">
+  <h3>環境構築</h3>
+  <p>新しいツールを使えるようにすること。「Cursorを環境構築する」=「Cursorをインストールして初期設定する」。</p>
+</div>
+
+<div class="card">
+  <h3>GitHub</h3>
+  <p>コードやファイルを管理するクラウドサービス。バージョン管理ができる。AI開発でもよく使う。</p>
+</div>
+
+<div class="card">
+  <h3>GPT（Generative Pre-trained Transformer）</h3>
+  <p>OpenAI社のAIモデル。ChatGPTで使われている。GPT-4、GPT-4o、GPT-5などのバージョンがある。</p>
+</div>
+
+<h2>I〜L</h2>
+
+<div class="card">
+  <h3>インストール</h3>
+  <p>アプリやツールをPCに導入すること。最初の1回だけやれば、次からは普通に起動できる。</p>
+</div>
+
+<div class="card">
+  <h3>JSON</h3>
+  <p>データを表現する形式の1つ。AIとの連携でよく使われる。読み方は「ジェイソン」。</p>
+</div>
+
+<h2>M〜P</h2>
+
+<div class="card">
+  <h3>MCP（Model Context Protocol）</h3>
+  <p>AnthropicがAIをツールに接続するために作った仕組み。AIがNotionやSlackを直接操作できるようにする。</p>
+</div>
+
+<div class="card">
+  <h3>Markdown（マークダウン）</h3>
+  <p>シンプルな書式で文書を書く形式。<code>#</code>で見出し、<code>**太字**</code>で強調など。<code>.md</code>拡張子。</p>
+</div>
+
+<div class="card">
+  <h3>Node.js</h3>
+  <p>JavaScript実行環境。Claude Codeなど多くのツールが必要とする基盤。一度インストールすれば長く使える。</p>
+</div>
+
+<div class="card">
+  <h3>npm（Node Package Manager）</h3>
+  <p>Node.jsで使うパッケージ管理ツール。<code>npm install</code>でツールをインストール。</p>
+</div>
+
+<div class="card">
+  <h3>OAuth</h3>
+  <p>「Googleでログイン」のような認証方式。パスワードを直接渡さずに権限を付与できる仕組み。</p>
+</div>
+
+<div class="card">
+  <h3>パッケージ</h3>
+  <p>機能のまとまった部品。「Claude Codeパッケージをインストール」=「Claude Codeという機能群を入れる」。</p>
+</div>
+
+<div class="card">
+  <h3>プロンプト</h3>
+  <p>AIへの指示文。「○○して」と書く文章のこと。日本語でOK。</p>
+</div>
+
+<h2>Q〜T</h2>
+
+<div class="card">
+  <h3>シェル（Shell）</h3>
+  <p>ターミナルで動く対話プログラム。bash、zsh、PowerShellなど色々ある。普段は意識しなくてOK。</p>
+</div>
+
+<div class="card">
+  <h3>Skills</h3>
+  <p>AIに「定型業務」を覚えさせる仕組み。一度教えれば毎回同じ品質で実行してくれる。</p>
+</div>
+
+<div class="card">
+  <h3>SSO（Single Sign-On）</h3>
+  <p>1つのログインで複数サービスにアクセスできる仕組み。法人でよく使う。</p>
+</div>
+
+<div class="card">
+  <h3>ターミナル</h3>
+  <p>PCの中の操作をコマンドで行う画面。<kbd>Cmd</kbd>+<kbd>J</kbd>（Mac）や<kbd>Ctrl</kbd>+<kbd>J</kbd>（Win）で開く。</p>
+</div>
+
+<div class="card">
+  <h3>トークン</h3>
+  <ol>
+    <li>API利用時の認証鍵（APIトークン）</li>
+    <li>AIが処理する文字単位（1トークン≒1単語）</li>
+  </ol>
+  <p>文脈で意味が変わる。</p>
+</div>
+
+<h2>U〜Z</h2>
+
+<div class="card">
+  <h3>VS Code</h3>
+  <p>Microsoft製の人気エディタ。CursorはこれをベースにAIを統合したもの。操作感が似ている。</p>
+</div>
+
+<div class="card">
+  <h3>Webhook</h3>
+  <p>「○○が起きたら通知する」仕組み。例：「メールが来たらAIに転送する」。</p>
+</div>
+
+<div class="card">
+  <h3>Workspace（ワークスペース）</h3>
+  <ol>
+    <li>Google Workspace：Gmail/Drive等のセット</li>
+    <li>Cursorのワークスペース：開いているフォルダ</li>
+  </ol>
+  <p>文脈で意味が変わる。</p>
+</div>
+
+<h2>頻出表現の対応表</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>業界用語</th>
+      <th>普通の言い方</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>リポジトリ / Repository</td>
+      <td>プロジェクトの保存場所</td>
+    </tr>
+    <tr>
+      <td>クローン / Clone</td>
+      <td>コピーすること</td>
+    </tr>
+    <tr>
+      <td>コミット / Commit</td>
+      <td>変更を確定する</td>
+    </tr>
+    <tr>
+      <td>プッシュ / Push</td>
+      <td>変更をサーバーに送る</td>
+    </tr>
+    <tr>
+      <td>プル / Pull</td>
+      <td>サーバーから取り込む</td>
+    </tr>
+    <tr>
+      <td>マージ / Merge</td>
+      <td>2つを合体させる</td>
+    </tr>
+    <tr>
+      <td>ブランチ / Branch</td>
+      <td>派生バージョン</td>
+    </tr>
+    <tr>
+      <td>デプロイ / Deploy</td>
+      <td>公開する・本番に出す</td>
+    </tr>
+    <tr>
+      <td>ローカル / Local</td>
+      <td>自分のPC</td>
+    </tr>
+    <tr>
+      <td>クラウド / Cloud</td>
+      <td>インターネット上のサーバー</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 用語が分からなくなったら</div>
+  <p>AIに直接聞くのが最速。「○○って何？初心者にも分かるように説明して」で、その用途に合った説明をしてくれます。</p>
+</div>
+
+<div class="chapter-nav">
+  <a href="chapter-9.html" class="chapter-nav-item">
+    <div class="chapter-nav-label">← 戻る</div>
+    <div class="chapter-nav-title">第9章 活用ロードマップ</div>
+  </a>
+  <a href="prompts.html" class="chapter-nav-item next">
+    <div class="chapter-nav-label">次 →</div>
+    <div class="chapter-nav-title">プロンプト集</div>
+  </a>
+</div>
+
+<div class="footer">
+  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+</div>
+
+</main>
+</div>
+
+<button class="scroll-top">↑</button>
+<script src="assets/app.js"></script>
+</body>
+</html>

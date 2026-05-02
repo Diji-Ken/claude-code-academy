@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第5章 業務システム連携 | Claude Code Academy</title>
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="progress-bar"></div>
+<button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+
+<div class="app">
+
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-logo">CC</div>
+    <div>
+      <div class="sidebar-title">Claude Code Academy</div>
+      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+    </div>
+  </div>
+  <div class="search-box">
+    <span class="search-icon">🔍</span>
+    <input class="search-input" type="text" placeholder="章を検索...">
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">はじめに</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="index.html" class="nav-link"><span class="nav-link-num">🏠</span>ホーム</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">基礎編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">実践編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-4.html" class="nav-link"><span class="nav-link-num">4</span>仕事を任せる15事例</a></li>
+      <li class="nav-item"><a href="chapter-5.html" class="nav-link"><span class="nav-link-num">5</span>業務システム連携</a></li>
+      <li class="nav-item"><a href="chapter-6.html" class="nav-link"><span class="nav-link-num">6</span>プロのコツ10選</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">運用編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-7.html" class="nav-link"><span class="nav-link-num">7</span>料金プランの選び方</a></li>
+      <li class="nav-item"><a href="chapter-8.html" class="nav-link"><span class="nav-link-num">8</span>つまずきと解決法</a></li>
+      <li class="nav-item"><a href="chapter-9.html" class="nav-link"><span class="nav-link-num">9</span>活用ロードマップ</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">付録</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="glossary.html" class="nav-link"><span class="nav-link-num">📖</span>用語集</a></li>
+      <li class="nav-item"><a href="prompts.html" class="nav-link"><span class="nav-link-num">📝</span>プロンプト集</a></li>
+    </ul>
+  </div>
+</aside>
+
+<main class="main">
+
+<div class="toolbar">
+  <button class="toolbar-btn" id="theme-toggle" onclick="toggleTheme()">🌙 ダーク</button>
+  <button class="toolbar-btn" onclick="window.print()">🖨️ 印刷</button>
+</div>
+
+<div class="content-header">
+  <div class="breadcrumb">
+    <a href="index.html">ホーム</a> <span>›</span> <span>実践編</span> <span>›</span> <span>第5章</span>
+  </div>
+  <h1>第5章：業務システム連携</h1>
+  <p style="font-size: 1.1rem; color: var(--text-light);">
+    Gmail、Drive、Chatwork、LINE WORKS、SlackなどとAIをつなぐ手順を、画面ショット付きで詳細解説。
+  </p>
+  <div class="meta">
+    <div class="meta-item">📖 読了：約35分</div>
+    <div class="meta-item">🎯 難易度：<span class="badge badge-medium">中級</span></div>
+    <div class="meta-item">🔌 連携可能：5ツール</div>
+  </div>
+</div>
+
+<div class="toc">
+  <div class="toc-title">この章の目次</div>
+  <ul class="toc-list">
+    <li><a href="#concepts">5-1. AIが業務システムを操作する4つの方法</a></li>
+    <li><a href="#workspace">5-2. Google Workspace連携（最重要）</a></li>
+    <li><a href="#chat-tools">5-3. 各種チャットツール連携</a></li>
+    <li><a href="#chatwork">5-4. Chatwork連携の手順</a></li>
+    <li><a href="#lineworks">5-5. LINE WORKS連携の手順</a></li>
+    <li><a href="#slack">5-6. Slack連携の手順</a></li>
+    <li><a href="#skills">5-7. Skills化（最強の効率化）</a></li>
+    <li><a href="#security">5-8. セキュリティ・APIキーの管理</a></li>
+    <li><a href="#summary">5-9. この章のまとめ</a></li>
+  </ul>
+</div>
+
+<h2 id="concepts">5-1. AIが業務システムを操作する4つの方法</h2>
+
+<p>AIに業務システムを使わせる方法は、大きく4種類あります。最初は名前だけ知っておけばOKです。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>方法</th>
+      <th>正式名</th>
+      <th>何ができるか</th>
+      <th>例</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>API連携</strong></td>
+      <td>Application Programming Interface</td>
+      <td>他システムからデータ取得・送信</td>
+      <td>Gmail/Drive/Chatworkのデータ取得</td>
+    </tr>
+    <tr>
+      <td><strong>MCP接続</strong></td>
+      <td>Model Context Protocol</td>
+      <td>AIが直接ツール操作</td>
+      <td>Notion、Slackへの直接書き込み</td>
+    </tr>
+    <tr>
+      <td><strong>CLI操作</strong></td>
+      <td>Command Line Interface</td>
+      <td>AIがPC上のファイル処理</td>
+      <td>フォルダ整理、ファイル変換</td>
+    </tr>
+    <tr>
+      <td><strong>Skills</strong></td>
+      <td>Skills（カスタム）</td>
+      <td>定型作業を毎回同じ品質で自動実行</td>
+      <td>月次レポート、請求書発行</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="callout callout-info">
+  <div class="callout-title">💡 覚え方</div>
+  <p>「他社のデータを取る＝<strong>API</strong>」「AIにツールを使わせる＝<strong>MCP</strong>」「PC操作＝<strong>CLI</strong>」「定型業務の型化＝<strong>Skills</strong>」</p>
+</div>
+
+<h2 id="workspace">5-2. Google Workspace連携（最重要）</h2>
+
+<p>業務で最も需要が高いのが、Google Workspaceとの連携です。ここをマスターするだけで、業務効率が3倍になります。</p>
+
+<h3>連携できること</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>ツール</th>
+      <th>できること</th>
+      <th>難易度</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Gmail</td>
+      <td>メールの全文取得・分析・自動返信下書き</td>
+      <td><span class="badge badge-easy">簡単</span></td>
+    </tr>
+    <tr>
+      <td>Googleドライブ</td>
+      <td>ファイル一覧化・整理・権限変更</td>
+      <td><span class="badge badge-easy">簡単</span></td>
+    </tr>
+    <tr>
+      <td>Googleチャット</td>
+      <td>全スレッド分析・案件管理</td>
+      <td><span class="badge badge-medium">中級</span></td>
+    </tr>
+    <tr>
+      <td>Googleカレンダー</td>
+      <td>スケジュール抽出・議事録自動分類</td>
+      <td><span class="badge badge-easy">簡単</span></td>
+    </tr>
+    <tr>
+      <td>スプレッドシート</td>
+      <td>データ集計・自動更新</td>
+      <td><span class="badge badge-easy">簡単</span></td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>セットアップの全体像</h3>
+
+<div class="timeline">
+  <div class="timeline-item">
+    <div class="timeline-phase">STEP 1</div>
+    <div class="timeline-title">Google Cloud Consoleでプロジェクト作成</div>
+    <div class="timeline-desc">Googleの開発者向け管理画面でAPIを有効化（15分）</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-phase">STEP 2</div>
+    <div class="timeline-title">必要なAPIを有効化</div>
+    <div class="timeline-desc">Gmail / Drive / Chat / Calendar など必要なAPIをOnに</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-phase">STEP 3</div>
+    <div class="timeline-title">AIにセットアップを依頼</div>
+    <div class="timeline-desc">公式ドキュメントのURLを渡してAIに自動セットアップさせる</div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-phase">STEP 4</div>
+    <div class="timeline-title">認証してテスト</div>
+    <div class="timeline-desc">業務アカウントでログイン → データ取得テスト</div>
+  </div>
+</div>
+
+<h3>STEP 1：Google Cloud Console でプロジェクト作成（15分）</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">Google Cloud Consoleにアクセス</div>
+    <p>ブラウザで以下を開く：</p>
+    <pre><code>https://console.cloud.google.com/</code></pre>
+  </li>
+  <li>
+    <div class="step-title">会社のWorkspaceアカウントでログイン</div>
+    <p>画面右上のアイコンをクリック → ログインアカウントを確認。</p>
+    <div class="callout callout-error">
+      <div class="callout-title">❌ 個人Gmail（@gmail.com）ではダメ</div>
+      <p>個人Gmailでも画面は使えますが、<strong>会社のWorkspaceデータにアクセスできません</strong>。必ず会社のメールアドレスでログインしてください。</p>
+    </div>
+  </li>
+  <li>
+    <div class="step-title">新しいプロジェクトを作成</div>
+    <ul>
+      <li>画面上部「プロジェクトの選択」をクリック</li>
+      <li>右上「<strong>新しいプロジェクト</strong>」をクリック</li>
+      <li>プロジェクト名：自社の英語名（例：<code>my-company-ai</code>）</li>
+      <li>「作成」をクリック</li>
+    </ul>
+  </li>
+</ol>
+
+<h3>STEP 2：必要なAPIを有効化</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">APIライブラリを開く</div>
+    <p>左側メニューから：</p>
+    <p><code>APIとサービス</code> → <code>ライブラリ</code></p>
+  </li>
+  <li>
+    <div class="step-title">必要なAPIを検索 → 有効化</div>
+    <p>以下を1つずつ検索 →「<strong>有効にする</strong>」をクリック：</p>
+    <ul class="checklist">
+      <li>Google Chat API</li>
+      <li>Google Drive API</li>
+      <li>Google Sheets API</li>
+      <li>Gmail API（必要な場合）</li>
+      <li>Google Calendar API（必要な場合）</li>
+    </ul>
+  </li>
+</ol>
+
+<div class="callout callout-warning">
+  <div class="callout-title">⚠️ Console と 管理コンソールの違い</div>
+  <p><strong>Google Cloud Console</strong>（console.cloud.google.com）と <strong>Google Workspace 管理コンソール</strong>（admin.google.com）は別物です。</p>
+  <ul>
+    <li>Cloud Console：APIの設定をする画面（今回使う）</li>
+    <li>Admin Console：社内ユーザー管理・ドメイン設定の画面</li>
+  </ul>
+</div>
+
+<h3>STEP 3：AIにセットアップを依頼</h3>
+
+<p>ここが楽な部分。Cursorに以下を貼り付けるだけ：</p>
+
+<pre><code>このパソコンでGoogle Workspace連携をセットアップしてください。
+
+公式ドキュメント：https://developers.google.com/workspace
+やりたいこと：Gmail/Drive/Chatのデータを取得して分析できるようにする。
+
+必要なライブラリやコマンドは全部AIで実行してください。
+分からないことは公式ドキュメントを読んで対応してください。</code></pre>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 公式URLを渡すコツ</div>
+  <p>「公式ドキュメントのURLを渡す」とAIが迷走しません。AIは公式情報を読んで、最新の正しい手順で進めてくれます。</p>
+</div>
+
+<h3>STEP 4：認証してテスト</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">ブラウザで認証</div>
+    <p>セットアップ途中でブラウザが自動で開き、Googleログインを求められます。業務で使うアカウントでログイン → 権限を「許可」。</p>
+  </li>
+  <li>
+    <div class="step-title">テスト指示</div>
+    <p>セットアップ完了後、Cursorに以下を貼り付けてテスト：</p>
+    <pre><code>私のGmailから、過去1週間の未読メールを取得して、
+件名・差出人・本文の冒頭3行を一覧にして見せてください。</code></pre>
+  </li>
+  <li>
+    <div class="step-title">結果確認</div>
+    <p>メール一覧が表示されたら、Google Workspace連携は完了。</p>
+  </li>
+</ol>
+
+<h3>連携後にできるようになること</h3>
+
+<details>
+  <summary>Gmailの実例</summary>
+  <pre><code>過去1週間のメールから、以下を抽出してExcelにまとめて：
+- 重要度（A/B/C）
+- 返信が必要なもの
+- 返信期限
+- 関連する案件名</code></pre>
+</details>
+
+<details>
+  <summary>Driveの実例</summary>
+  <pre><code>共有ドライブの「営業」フォルダにある全ファイルをスキャンして、
+6ヶ月以上アクセスのないファイルをリストアップ。
+削除候補としてレポートを作成。</code></pre>
+</details>
+
+<details>
+  <summary>Chatの実例</summary>
+  <pre><code>Googleチャットの「クライアント対応」スペースの過去30日のやり取りから、
+未対応のタスクを抽出してToDoリストにして。
+担当者と期限が明記されているものは表に。</code></pre>
+</details>
+
+<h2 id="chat-tools">5-3. 各種チャットツール連携</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>ツール</th>
+      <th>データ取得</th>
+      <th>過去履歴</th>
+      <th>備考</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>チャットワーク</strong></td>
+      <td>○</td>
+      <td>全履歴可能</td>
+      <td>API取得が必要</td>
+    </tr>
+    <tr>
+      <td><strong>LINE WORKS</strong></td>
+      <td>○</td>
+      <td>全履歴可能</td>
+      <td>管理者権限必須</td>
+    </tr>
+    <tr>
+      <td><strong>LINE公式アカウント</strong></td>
+      <td>△</td>
+      <td>導入後分のみ</td>
+      <td>過去分は不可</td>
+    </tr>
+    <tr>
+      <td><strong>Slack</strong></td>
+      <td>○</td>
+      <td>全履歴可能</td>
+      <td>Bot設定必須</td>
+    </tr>
+    <tr>
+      <td><strong>Discord</strong></td>
+      <td>○</td>
+      <td>全履歴可能</td>
+      <td>Bot設定必須</td>
+    </tr>
+    <tr>
+      <td><strong>Microsoft Teams</strong></td>
+      <td>○</td>
+      <td>全履歴可能</td>
+      <td>Microsoft Graph API</td>
+    </tr>
+    <tr>
+      <td>電話（固定/携帯）</td>
+      <td>×</td>
+      <td>困難</td>
+      <td>クラウドPBX導入が別途必要</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="chatwork">5-4. Chatwork連携の手順</h2>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">APIトークンを発行</div>
+    <ul>
+      <li>Chatworkにログイン</li>
+      <li>右上アカウント名 → 「サービス連携」</li>
+      <li>「API Token」タブ</li>
+      <li>パスワード入力 → 「APIトークンを表示」</li>
+      <li>表示されたトークンをコピー（外部に絶対漏らさない）</li>
+    </ul>
+  </li>
+  <li>
+    <div class="step-title">AIに連携を依頼</div>
+    <pre><code>ChatworkのAPI連携をセットアップしてください。
+APIトークン：[コピーしたトークンをここに貼る]
+公式ドキュメント：https://developer.chatwork.com/
+
+やりたいこと：自分が参加している全ルームのメッセージを取得して、
+案件管理に使えるようにする。</code></pre>
+  </li>
+  <li>
+    <div class="step-title">テスト</div>
+    <pre><code>Chatworkの「営業」グループの過去1週間のメッセージから、
+顧客名と進捗を抽出してください。</code></pre>
+  </li>
+</ol>
+
+<h2 id="lineworks">5-5. LINE WORKS連携の手順</h2>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">管理者ページにアクセス</div>
+    <p>LINE WORKSの管理者アカウントでログイン → Developer Console</p>
+  </li>
+  <li>
+    <div class="step-title">アプリを作成</div>
+    <ul>
+      <li>「アプリ」→「新規追加」</li>
+      <li>OAuth Scopes：必要な権限（メッセージ読み取りなど）を選択</li>
+      <li>Service Account を作成 → 秘密鍵をダウンロード</li>
+    </ul>
+  </li>
+  <li>
+    <div class="step-title">AIに連携を依頼</div>
+    <pre><code>LINE WORKSのAPI連携をセットアップしてください。
+
+公式ドキュメント：https://developers.worksmobile.com/
+
+必要な情報：
+- Client ID: [コピー]
+- Client Secret: [コピー]
+- Service Account: [コピー]
+- Private Key: [ダウンロードしたファイルパス]
+
+やりたいこと：全トークルームのメッセージを取得・分析できるように。</code></pre>
+  </li>
+</ol>
+
+<div class="callout callout-warning">
+  <div class="callout-title">⚠️ LINE WORKSは管理者権限必須</div>
+  <p>一般メンバーでは設定不可。情報システム部門や管理者に相談してください。</p>
+</div>
+
+<h2 id="slack">5-6. Slack連携の手順</h2>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">Slack Appを作成</div>
+    <ul>
+      <li>https://api.slack.com/apps にアクセス</li>
+      <li>「Create New App」→「From scratch」</li>
+      <li>App Name と Workspace を選択</li>
+    </ul>
+  </li>
+  <li>
+    <div class="step-title">権限スコープを設定</div>
+    <p>「OAuth & Permissions」→ 必要なスコープを追加：</p>
+    <ul>
+      <li><code>channels:history</code>：パブリックチャンネル履歴</li>
+      <li><code>channels:read</code>：チャンネル一覧</li>
+      <li><code>users:read</code>：ユーザー情報</li>
+      <li><code>chat:write</code>：メッセージ送信（必要な場合）</li>
+    </ul>
+  </li>
+  <li>
+    <div class="step-title">ワークスペースにインストール</div>
+    <p>「Install to Workspace」をクリック → Bot User OAuth Tokenをコピー</p>
+  </li>
+  <li>
+    <div class="step-title">AIに連携を依頼</div>
+    <pre><code>SlackのAPI連携をセットアップしてください。
+Bot Token: xoxb-xxxxxxxxxxx
+
+やりたいこと：指定チャンネルの過去1週間のメッセージを取得して、
+重要な議論を抽出できるように。</code></pre>
+  </li>
+</ol>
+
+<h2 id="skills">5-7. Skills化（最強の効率化）</h2>
+
+<h3>Skillsとは</h3>
+
+<blockquote>
+  <p>「一度AIにやり方を教えると、2回目以降は<strong>『いつものやつ』だけで実行</strong>してくれる仕組み」</p>
+</blockquote>
+
+<h3>Skills化の3ステップ</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">作業をAIに教える（初回のみ）</div>
+    <pre><code>以下の作業を「請求書作成スキル」として保存してください：
+
+1. data/clients.xlsx から該当月の取引先を抽出
+2. template/invoice.docx をベースに、宛先・金額を埋める
+3. 出力先：output/YYYY-MM/ フォルダ
+4. ファイル名：{取引先名}_{月}_請求書.pdf
+5. 完了したらSlackの #経理 チャンネルに通知</code></pre>
+  </li>
+  <li>
+    <div class="step-title">スキル名を確認</div>
+    <p>AIが「『請求書作成』というスキル名で保存しました」のような応答をする。</p>
+  </li>
+  <li>
+    <div class="step-title">翌月以降は1行で実行</div>
+    <pre><code>今月の請求書作成スキルを実行して</code></pre>
+    <p>10秒で完了。</p>
+  </li>
+</ol>
+
+<h3>Skills化に向く業務</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>業務</th>
+      <th>頻度</th>
+      <th>削減効果</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>月次請求書作成</td>
+      <td>月次</td>
+      <td>半日 → 30秒</td>
+    </tr>
+    <tr>
+      <td>週次レポート</td>
+      <td>週次</td>
+      <td>2時間 → 1分</td>
+    </tr>
+    <tr>
+      <td>名刺データ入力</td>
+      <td>都度</td>
+      <td>1枚3分 → 3秒</td>
+    </tr>
+    <tr>
+      <td>議事録の整形</td>
+      <td>会議ごと</td>
+      <td>1時間 → 30秒</td>
+    </tr>
+    <tr>
+      <td>SNS投稿</td>
+      <td>日次</td>
+      <td>30分 → 10秒</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 退勤前にスキル指示</div>
+  <p>退勤前や昼休み前にスキル指示を出して、PCの電源だけつけておけば、<strong>休憩中・帰宅後にAIが作業を完了</strong>させてくれます。翌朝出社したら成果物が完成している状態に。</p>
+</div>
+
+<h2 id="security">5-8. セキュリティ・APIキーの管理</h2>
+
+<h3>絶対にやってはいけないこと</h3>
+
+<ul>
+  <li>APIキー・トークンをチャットの公開ログに貼り付ける（GitHub等）</li>
+  <li>APIキーをファイル名・フォルダ名に含める</li>
+  <li>外部のオンラインプロンプト共有サイトに貼り付ける</li>
+  <li>同僚にスクショで共有する</li>
+</ul>
+
+<h3>正しい管理方法</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>方法</th>
+      <th>用途</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>.env</code> ファイル</td>
+      <td>APIキーをファイルに保存（Gitに含めない）</td>
+    </tr>
+    <tr>
+      <td>パスワードマネージャー（1Password等）</td>
+      <td>個人用APIキーの保管</td>
+    </tr>
+    <tr>
+      <td>環境変数</td>
+      <td>システム全体で使う場合</td>
+    </tr>
+    <tr>
+      <td>Vault系サービス（HashiCorp Vault等）</td>
+      <td>企業全体での管理</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="callout callout-error">
+  <div class="callout-title">🚨 万一APIキーを漏らしてしまったら</div>
+  <p><strong>すぐに該当サービスでAPIキーを無効化（再発行）してください。</strong> 漏れたキーで第三者があなたのデータにアクセスできてしまう可能性があります。</p>
+</div>
+
+<h2 id="summary">5-9. この章のまとめ</h2>
+
+<ul class="checklist">
+  <li>API/MCP/CLI/Skillsの4つの仕組みを理解した</li>
+  <li>Google Workspace連携の手順を把握した</li>
+  <li>各種チャットツール（Chatwork/LINE WORKS/Slack）の連携手順を学んだ</li>
+  <li>Skills化で月次業務を激減できることを理解した</li>
+  <li>APIキー管理のセキュリティリスクを理解した</li>
+</ul>
+
+<div class="chapter-nav">
+  <a href="chapter-4.html" class="chapter-nav-item">
+    <div class="chapter-nav-label">← 前の章</div>
+    <div class="chapter-nav-title">第4章 仕事を任せる15事例</div>
+  </a>
+  <a href="chapter-6.html" class="chapter-nav-item next">
+    <div class="chapter-nav-label">次の章 →</div>
+    <div class="chapter-nav-title">第6章 プロのコツ10選</div>
+  </a>
+</div>
+
+<div class="footer">
+  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+</div>
+
+</main>
+</div>
+
+<button class="scroll-top">↑</button>
+<script src="assets/app.js"></script>
+</body>
+</html>

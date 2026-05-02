@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第2章 セットアップ編 | Claude Code Academy</title>
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="progress-bar"></div>
+<button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+
+<div class="app">
+
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-logo">CC</div>
+    <div>
+      <div class="sidebar-title">Claude Code Academy</div>
+      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+    </div>
+  </div>
+  <div class="search-box">
+    <span class="search-icon">🔍</span>
+    <input class="search-input" type="text" placeholder="章を検索...">
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">はじめに</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="index.html" class="nav-link"><span class="nav-link-num">🏠</span>ホーム</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">基礎編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">実践編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-4.html" class="nav-link"><span class="nav-link-num">4</span>仕事を任せる15事例</a></li>
+      <li class="nav-item"><a href="chapter-5.html" class="nav-link"><span class="nav-link-num">5</span>業務システム連携</a></li>
+      <li class="nav-item"><a href="chapter-6.html" class="nav-link"><span class="nav-link-num">6</span>プロのコツ10選</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">運用編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-7.html" class="nav-link"><span class="nav-link-num">7</span>料金プランの選び方</a></li>
+      <li class="nav-item"><a href="chapter-8.html" class="nav-link"><span class="nav-link-num">8</span>つまずきと解決法</a></li>
+      <li class="nav-item"><a href="chapter-9.html" class="nav-link"><span class="nav-link-num">9</span>活用ロードマップ</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">付録</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="glossary.html" class="nav-link"><span class="nav-link-num">📖</span>用語集</a></li>
+      <li class="nav-item"><a href="prompts.html" class="nav-link"><span class="nav-link-num">📝</span>プロンプト集</a></li>
+    </ul>
+  </div>
+</aside>
+
+<main class="main">
+
+<div class="toolbar">
+  <button class="toolbar-btn" id="theme-toggle" onclick="toggleTheme()">🌙 ダーク</button>
+  <button class="toolbar-btn" onclick="window.print()">🖨️ 印刷</button>
+</div>
+
+<div class="content-header">
+  <div class="breadcrumb">
+    <a href="index.html">ホーム</a> <span>›</span> <span>基礎編</span> <span>›</span> <span>第2章</span>
+  </div>
+  <h1>第2章：セットアップ編</h1>
+  <p style="font-size: 1.1rem; color: var(--text-light);">
+    Cursor・Claude Codeのインストールから初期設定まで。30分で「AIにPCを操作させられる状態」を作ります。
+  </p>
+  <div class="meta">
+    <div class="meta-item">📖 読了：約30分</div>
+    <div class="meta-item">🎯 難易度：<span class="badge badge-easy">初心者OK</span></div>
+    <div class="meta-item">⚙️ 実機作業あり</div>
+  </div>
+</div>
+
+<div class="toc">
+  <div class="toc-title">この章の目次</div>
+  <ul class="toc-list">
+    <li><a href="#prep">2-1. 事前準備チェックリスト</a></li>
+    <li><a href="#cursor-install">2-2. Cursorのインストール（15分）</a></li>
+    <li><a href="#cursor-config">2-3. Cursorの初期設定</a></li>
+    <li><a href="#cc-install">2-4. Claude Codeのセットアップ（15分）</a></li>
+    <li><a href="#voice">2-5. 音声入力ツールの導入（推奨）</a></li>
+    <li><a href="#verify">2-6. 動作確認：初めてのAI指示</a></li>
+    <li><a href="#trouble">2-7. セットアップでよくあるトラブル</a></li>
+    <li><a href="#summary">2-8. この章のまとめ</a></li>
+  </ul>
+</div>
+
+<h2 id="prep">2-1. 事前準備チェックリスト</h2>
+
+<p>スタート前に、以下を確認してください。</p>
+
+<ul class="checklist">
+  <li>PC（Mac または Windows）：メモリ8GB以上推奨（4GBでも動くがやや遅い）</li>
+  <li>Googleアカウント（できれば<strong>会社のWorkspaceアカウント</strong>）</li>
+  <li>クレジットカード（Pro契約時に使用、最初は無料でOK）</li>
+  <li>安定したインターネット環境</li>
+  <li>ストレージ空き容量5GB以上</li>
+  <li>管理者権限（インストールに必要）</li>
+</ul>
+
+<div class="callout callout-warning">
+  <div class="callout-title">⚠️ 会社のPCで作業する方へ</div>
+  <p>会社のIT管理者の許可が必要な場合があります。事前に「業務でAIツール（Cursor）を導入したい」と相談しておきましょう。</p>
+</div>
+
+<h2 id="cursor-install">2-2. Cursorのインストール（15分）</h2>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">公式サイトを開く</div>
+    <p>ブラウザで以下のURLを開きます。</p>
+    <pre><code>https://www.cursor.com/</code></pre>
+    <div class="callout callout-warning">
+      <p><strong>偽サイトに注意：</strong> 検索結果の上に出るのは広告の場合があります。URLが <code>cursor.com</code> であることを必ず確認してください。</p>
+    </div>
+  </li>
+  <li>
+    <div class="step-title">Downloadボタンをクリック</div>
+    <p>画面右上の「<strong>Download</strong>」ボタンをクリック。お使いのOS（Mac / Windows / Linux）に合ったインストーラーが自動でダウンロードされます。</p>
+  </li>
+  <li>
+    <div class="step-title">インストーラーを実行</div>
+    <div class="tabs">
+      <div class="tab-buttons">
+        <button class="tab-btn active" data-tab="mac">Macの場合</button>
+        <button class="tab-btn" data-tab="win">Windowsの場合</button>
+      </div>
+      <div class="tab-content active" data-tab="mac">
+        <ul>
+          <li>ダウンロードした <code>.dmg</code> ファイルをダブルクリック</li>
+          <li>表示された <code>Install Cursor.app</code> を「アプリケーション」フォルダにドラッグ</li>
+          <li>初回起動時に「インターネットからダウンロードしました」と警告が出たら<strong>「開く」</strong>をクリック</li>
+        </ul>
+      </div>
+      <div class="tab-content" data-tab="win">
+        <ul>
+          <li>ダウンロードした <code>.exe</code> ファイルをダブルクリック</li>
+          <li>「不明な発行元」と警告が出たら「<strong>詳細情報</strong>」→「<strong>実行</strong>」をクリック</li>
+          <li>インストール先はデフォルトのままでOK</li>
+          <li>「完了」をクリックして自動起動</li>
+        </ul>
+      </div>
+    </div>
+  </li>
+</ol>
+
+<h2 id="cursor-config">2-3. Cursorの初期設定</h2>
+
+<p>初回起動時に、いくつかの質問が表示されます。以下のように選んでください。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>質問項目</th>
+      <th>選ぶもの</th>
+      <th>理由</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>キーボードショートカット</td>
+      <td><strong>Default（VS Code）</strong></td>
+      <td>標準的で迷わない</td>
+    </tr>
+    <tr>
+      <td>言語</td>
+      <td><strong>日本語</strong> と入力</td>
+      <td>画面が日本語になる</td>
+    </tr>
+    <tr>
+      <td>Codebase-wide</td>
+      <td><strong>Enabled</strong></td>
+      <td>フォルダ全体を見させるため</td>
+    </tr>
+    <tr>
+      <td>Install "code" / "cursor"</td>
+      <td><strong>両方クリック</strong></td>
+      <td>ターミナル連携用</td>
+    </tr>
+    <tr>
+      <td>拡張機能</td>
+      <td><strong>Start from Scratch</strong></td>
+      <td>最初は何も入れない</td>
+    </tr>
+    <tr>
+      <td>データ収集</td>
+      <td><strong>Privacy Mode</strong></td>
+      <td>業務情報を守るため</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>アカウント作成</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">Sign Up画面を開く</div>
+    <p>初期設定後、Sign Up画面が表示されます。表示されない場合は、画面右下のアカウントアイコンから。</p>
+  </li>
+  <li>
+    <div class="step-title">登録方法を選択</div>
+    <p>以下の3つから選べます：</p>
+    <ul>
+      <li><strong>Googleでログイン（推奨）</strong>：1クリックで完了</li>
+      <li>GitHubでログイン</li>
+      <li>メールアドレスで登録</li>
+    </ul>
+  </li>
+  <li>
+    <div class="step-title">プラン選択</div>
+    <p>最初は<strong>「Free」プラン</strong>でOK。後でいつでもアップグレードできます。</p>
+  </li>
+</ol>
+
+<h3>日本語化（自動でならない場合）</h3>
+
+<p>もし画面が英語のままなら、以下の手順で日本語に変えられます。</p>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">コマンドパレットを開く</div>
+    <p>メニューの <code>View</code> → <code>Command Palette</code></p>
+    <p>または、ショートカット：</p>
+    <ul>
+      <li>Mac：<kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd></li>
+      <li>Win：<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd></li>
+    </ul>
+  </li>
+  <li>
+    <div class="step-title">表示言語を変更</div>
+    <p>表示されたバーに以下を入力してEnter：</p>
+    <pre><code>Configure Display Language</code></pre>
+    <p>言語リストから「<strong>日本語</strong>」を選択</p>
+  </li>
+  <li>
+    <div class="step-title">再起動</div>
+    <p>「Restart」をクリックしてCursorが再起動します。日本語表示になっているはずです。</p>
+  </li>
+</ol>
+
+<h2 id="cc-install">2-4. Claude Codeのセットアップ（15分）</h2>
+
+<div class="callout callout-info">
+  <div class="callout-title">📍 ここからが本題</div>
+  <p>Claude Codeは<strong>ターミナル</strong>から動かすAIです。最初は怖く見えますが、コマンドを覚える必要は一切ありません。コピペするだけで動きます。</p>
+</div>
+
+<h3>ステップ1：Cursorでフォルダを開く</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">Cursorを起動</div>
+    <p>アプリを開きます。</p>
+  </li>
+  <li>
+    <div class="step-title">Open Project（プロジェクトを開く）をクリック</div>
+    <p>画面に「Open Project」または「フォルダを開く」のボタンがあります。</p>
+    <div class="callout callout-tip">
+      <div class="callout-title">💡 用語の整理</div>
+      <p>「プロジェクト」「ディレクトリ」「ディレクトリー」「フォルダ」── 全部同じ意味です。AIや開発者は色々な呼び方をしますが、すべて「フォルダ」のことです。</p>
+    </div>
+  </li>
+  <li>
+    <div class="step-title">普段使っているフォルダを選ぶ</div>
+    <p>以下のいずれかを選ぶのが推奨です：</p>
+    <table>
+      <thead>
+        <tr>
+          <th>こんな人は…</th>
+          <th>こんなフォルダを選ぶ</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>クライアントが多い人</td>
+          <td>クライアント親フォルダ</td>
+        </tr>
+        <tr>
+          <td>自分の業務だけ</td>
+          <td>「自分専用」のフォルダ</td>
+        </tr>
+        <tr>
+          <td>とりあえず試したい</td>
+          <td><code>Downloads</code> フォルダ</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>※フォルダの中身が空だとAIへの指示がしにくいので、<strong>何かしら入っているフォルダ</strong>を選ぶのが重要です。</p>
+  </li>
+</ol>
+
+<h3>ステップ2：ターミナルを開く</h3>
+
+<div class="shortcut-grid">
+  <div class="shortcut-card">
+    <div class="shortcut-keys">
+      <kbd>Cmd</kbd>
+      <span class="shortcut-plus">+</span>
+      <kbd>J</kbd>
+    </div>
+    <div class="shortcut-name">ターミナル開閉（Mac）</div>
+    <div class="shortcut-desc">画面の下に黒い画面が出る</div>
+  </div>
+  <div class="shortcut-card">
+    <div class="shortcut-keys">
+      <kbd>Ctrl</kbd>
+      <span class="shortcut-plus">+</span>
+      <kbd>J</kbd>
+    </div>
+    <div class="shortcut-name">ターミナル開閉（Win）</div>
+    <div class="shortcut-desc">画面の下に黒い画面が出る</div>
+  </div>
+</div>
+
+<div class="callout callout-info">
+  <div class="callout-title">❓ ターミナルとは？</div>
+  <p>PCの中のあらゆる操作をするための場所。怖そうに見えますが、<strong>「AIに指示する場所」と思えばOK</strong>です。コマンドを覚える必要はありません。</p>
+</div>
+
+<h3>ステップ3：Node.jsをインストール（必要な場合）</h3>
+
+<p>Claude Codeを動かすには、Node.jsという基盤ツールが必要です。すでにインストール済みの方はスキップしてください。</p>
+
+<details>
+  <summary>Node.jsがインストール済みか確認する方法</summary>
+  <p>ターミナルで以下を入力してEnter：</p>
+  <pre><code>node --version</code></pre>
+  <p>バージョン番号（例：<code>v20.10.0</code>）が表示されればインストール済み。<code>command not found</code> と出たら未インストールです。</p>
+</details>
+
+<details>
+  <summary>Node.jsをインストールする方法（簡単）</summary>
+  <p>最も簡単なのは、AIに任せること。ターミナルで <code>claude</code> と打って起動できなかったら、こうチャット欄に貼り付けるだけ：</p>
+  <pre><code>このパソコンにNode.jsをインストールしてください。
+そのあとClaude Codeも入れてください。</code></pre>
+  <p>AIがすべてやってくれます。</p>
+</details>
+
+<h3>ステップ4：Claude Codeをインストール</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">ターミナルにコマンドを貼り付け</div>
+    <p>以下のコマンドをコピーして、ターミナル（黒い画面）に貼り付けてEnter：</p>
+    <pre><code>npm install -g @anthropic-ai/claude-code</code></pre>
+    <p>1〜3分ほど待ちます。文字がたくさん流れますが、正常な動作です。</p>
+  </li>
+  <li>
+    <div class="step-title">完了確認</div>
+    <p>最後に <code>added X packages</code> のようなメッセージが出たら成功です。</p>
+  </li>
+</ol>
+
+<div class="callout callout-error">
+  <div class="callout-title">❌ エラーが出たら？</div>
+  <p>そのエラー文を全部コピーして、Cursorのチャット欄（右側）に貼り付け、「<strong>このエラーが出たんだけど直して</strong>」と聞いてください。AIが自動で解決してくれます。</p>
+</div>
+
+<h3>ステップ5：Claude Codeを起動</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">起動コマンド入力</div>
+    <p>ターミナルで：</p>
+    <pre><code>claude</code></pre>
+    <p>と入力 → Enter</p>
+  </li>
+  <li>
+    <div class="step-title">ブラウザでログイン</div>
+    <p>初回はブラウザが自動で開き、Anthropicアカウントでのログインを求められます。</p>
+    <p>アカウントを持っていない方は、ここで作成（無料）。</p>
+  </li>
+  <li>
+    <div class="step-title">権限を許可</div>
+    <p>「Authorize（許可）」をクリック。ターミナルに戻ると、ログイン完了のメッセージが出ています。</p>
+  </li>
+  <li>
+    <div class="step-title">完了</div>
+    <p>ターミナル内でClaudeが応答する画面が出れば成功です。試しに以下のように打ってEnter：</p>
+    <pre><code>こんにちは、何ができますか?</code></pre>
+    <p>AIから返事が返ってきたら、セットアップ完了です。</p>
+  </li>
+</ol>
+
+<h2 id="voice">2-5. 音声入力ツールの導入（推奨）</h2>
+
+<p>タイピングより<strong>5倍速く</strong>指示できるため、業務効率が劇的に上がります。</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>ツール</th>
+      <th>料金</th>
+      <th>特徴</th>
+      <th>おすすめ度</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Voice In</strong>（Chrome拡張）</td>
+      <td>無料</td>
+      <td>まずはこれ。十分使える</td>
+      <td>★★★ 初心者向け</td>
+    </tr>
+    <tr>
+      <td><strong>AquaVoice</strong></td>
+      <td>有料 月$10〜</td>
+      <td>高精度。日本語の癖を学習</td>
+      <td>★★ 中級者向け</td>
+    </tr>
+    <tr>
+      <td><strong>Typress</strong></td>
+      <td>有料 月$15〜</td>
+      <td>プロ用。専門用語に強い</td>
+      <td>★ プロ向け</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Voice Inのインストール（無料・3分で完了）</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">Chrome拡張ストアを開く</div>
+    <p>Chromeで以下を検索：</p>
+    <pre><code>Voice In Chrome 拡張</code></pre>
+    <p>または直接：<code>https://chromewebstore.google.com/</code> で「Voice In」検索</p>
+  </li>
+  <li>
+    <div class="step-title">「Chromeに追加」をクリック</div>
+    <p>確認ダイアログで「拡張機能を追加」をクリック</p>
+  </li>
+  <li>
+    <div class="step-title">ショートカット設定</div>
+    <p>Voice Inの設定画面で、起動ショートカットを設定（例：<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>9</kbd>）</p>
+  </li>
+  <li>
+    <div class="step-title">マイク許可</div>
+    <p>初回利用時にマイクの利用許可が求められます。「許可」をクリック。</p>
+  </li>
+  <li>
+    <div class="step-title">使ってみる</div>
+    <p>Cursorのチャット欄でショートカットを押す → マイクで話す → 文字起こしされる</p>
+  </li>
+</ol>
+
+<h2 id="verify">2-6. 動作確認：初めてのAI指示</h2>
+
+<p>セットアップが完了したか確認するため、簡単なテストをしてみましょう。</p>
+
+<h3>テスト1：チャットでAIと話す</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">チャット欄を開く</div>
+    <p>Cursorで <kbd>Cmd</kbd>+<kbd>L</kbd>（Mac）または <kbd>Ctrl</kbd>+<kbd>L</kbd>（Win）を押すと、画面右側にチャット欄が出ます。</p>
+  </li>
+  <li>
+    <div class="step-title">挨拶してみる</div>
+    <p>以下のように打ってEnter：</p>
+    <pre><code>こんにちは。あなたは何ができますか？</code></pre>
+    <p>AIから返事が返ってくれば成功です。</p>
+  </li>
+</ol>
+
+<h3>テスト2：フォルダの中身を見せる</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">フォルダを把握させる</div>
+    <p>チャット欄に：</p>
+    <pre><code>このフォルダの中に何が入っているか教えてください。</code></pre>
+  </li>
+  <li>
+    <div class="step-title">「Continue（続ける）」をクリック</div>
+    <p>AIが「フォルダを見ていいですか？」と確認するので、「Continue」または「Allow」をクリック。</p>
+  </li>
+  <li>
+    <div class="step-title">結果を確認</div>
+    <p>AIがフォルダ内のファイル一覧と内容を分析して教えてくれます。これが見れれば、<strong>「AIにPCを操作させる」セットアップは完了</strong>です。</p>
+  </li>
+</ol>
+
+<h3>テスト3：Claude Codeで対話</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">ターミナルを開く</div>
+    <p><kbd>Cmd</kbd>+<kbd>J</kbd>（Mac）または <kbd>Ctrl</kbd>+<kbd>J</kbd>（Win）でターミナル表示</p>
+  </li>
+  <li>
+    <div class="step-title">Claudeを起動</div>
+    <pre><code>claude</code></pre>
+  </li>
+  <li>
+    <div class="step-title">指示してみる</div>
+    <pre><code>このフォルダの中身をリストアップして、
+ファイルが多い順に教えて</code></pre>
+    <p>これも動けば、Claude Codeも正常に動いています。</p>
+  </li>
+</ol>
+
+<h2 id="trouble">2-7. セットアップでよくあるトラブル</h2>
+
+<details class="faq-item">
+  <summary class="faq-question">Cursorが起動しない（Mac）</summary>
+  <div class="faq-answer">
+    <p><strong>原因：</strong> セキュリティ設定でブロックされている可能性があります。</p>
+    <p><strong>解決策：</strong> 「システム設定」→「プライバシーとセキュリティ」→「このまま開く」をクリック。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">「npm: command not found」と出る</summary>
+  <div class="faq-answer">
+    <p><strong>原因：</strong> Node.jsがインストールされていません。</p>
+    <p><strong>解決策：</strong> AIに以下のように指示すると自動でやってくれます：</p>
+    <pre><code>このPCにNode.jsをインストールして、
+そのあとClaude Codeも入れてください。</code></pre>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">「permission denied」エラー</summary>
+  <div class="faq-answer">
+    <p><strong>原因：</strong> 権限が足りません。</p>
+    <p><strong>解決策：</strong> Macなら <code>sudo</code> を頭につけて実行：</p>
+    <pre><code>sudo npm install -g @anthropic-ai/claude-code</code></pre>
+    <p>パスワードを聞かれたら、PCのログインパスワードを入力（画面には何も表示されないが入力されている）。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Claude Codeで「ログインできません」</summary>
+  <div class="faq-answer">
+    <p><strong>原因：</strong> ブラウザでブロックされている可能性。</p>
+    <p><strong>解決策：</strong> ターミナルで以下を実行してログイン状態をリセット：</p>
+    <pre><code>claude logout
+claude login</code></pre>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">Cursorのチャット欄が出てこない</summary>
+  <div class="faq-answer">
+    <p><strong>解決策：</strong> <kbd>Cmd</kbd>+<kbd>L</kbd>（Mac）または <kbd>Ctrl</kbd>+<kbd>L</kbd>（Win）を押してください。1回押すと開閉します。それでも出ない場合は、画面右上のアイコンから「Toggle AI Pane」をクリック。</p>
+  </div>
+</details>
+
+<details class="faq-item">
+  <summary class="faq-question">フォルダを開いたら大量の警告が出る</summary>
+  <div class="faq-answer">
+    <p><strong>原因：</strong> Cursorがファイルの種類を識別しようとしている。</p>
+    <p><strong>解決策：</strong> 警告は無視してOK。「Don't show again」で消えます。</p>
+  </div>
+</details>
+
+<h2 id="summary">2-8. この章のまとめ</h2>
+
+<ul class="checklist">
+  <li>Cursorをインストールできた</li>
+  <li>Cursorの初期設定（日本語化など）が完了した</li>
+  <li>Claude Codeをインストールできた</li>
+  <li>Claude Codeでログインできた</li>
+  <li>Voice In（音声入力）をインストールした</li>
+  <li>チャットでAIと会話できた</li>
+  <li>フォルダの中身をAIに見せられた</li>
+</ul>
+
+<div class="callout callout-success">
+  <div class="callout-title">🎉 おめでとうございます！</div>
+  <p>これで「AIにPCを操作させる」基盤が整いました。次の章では、覚えるべき基本操作（3つのショートカットだけ）を学びます。</p>
+</div>
+
+<div class="chapter-nav">
+  <a href="chapter-1.html" class="chapter-nav-item">
+    <div class="chapter-nav-label">← 前の章</div>
+    <div class="chapter-nav-title">第1章 AIツールの全体像</div>
+  </a>
+  <a href="chapter-3.html" class="chapter-nav-item next">
+    <div class="chapter-nav-label">次の章 →</div>
+    <div class="chapter-nav-title">第3章 基本操作編</div>
+  </a>
+</div>
+
+<div class="footer">
+  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+</div>
+
+</main>
+</div>
+
+<button class="scroll-top">↑</button>
+<script src="assets/app.js"></script>
+</body>
+</html>

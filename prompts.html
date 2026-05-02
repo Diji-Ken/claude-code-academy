@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プロンプト集 | Claude Code Academy</title>
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="progress-bar"></div>
+<button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+
+<div class="app">
+
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-logo">CC</div>
+    <div>
+      <div class="sidebar-title">Claude Code Academy</div>
+      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+    </div>
+  </div>
+  <div class="search-box">
+    <span class="search-icon">🔍</span>
+    <input class="search-input" type="text" placeholder="章を検索...">
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">はじめに</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="index.html" class="nav-link"><span class="nav-link-num">🏠</span>ホーム</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">基礎編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">実践編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-4.html" class="nav-link"><span class="nav-link-num">4</span>仕事を任せる15事例</a></li>
+      <li class="nav-item"><a href="chapter-5.html" class="nav-link"><span class="nav-link-num">5</span>業務システム連携</a></li>
+      <li class="nav-item"><a href="chapter-6.html" class="nav-link"><span class="nav-link-num">6</span>プロのコツ10選</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">運用編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-7.html" class="nav-link"><span class="nav-link-num">7</span>料金プランの選び方</a></li>
+      <li class="nav-item"><a href="chapter-8.html" class="nav-link"><span class="nav-link-num">8</span>つまずきと解決法</a></li>
+      <li class="nav-item"><a href="chapter-9.html" class="nav-link"><span class="nav-link-num">9</span>活用ロードマップ</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">付録</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="glossary.html" class="nav-link"><span class="nav-link-num">📖</span>用語集</a></li>
+      <li class="nav-item"><a href="prompts.html" class="nav-link"><span class="nav-link-num">📝</span>プロンプト集</a></li>
+    </ul>
+  </div>
+</aside>
+
+<main class="main">
+
+<div class="toolbar">
+  <button class="toolbar-btn" id="theme-toggle" onclick="toggleTheme()">🌙 ダーク</button>
+  <button class="toolbar-btn" onclick="window.print()">🖨️ 印刷</button>
+</div>
+
+<div class="content-header">
+  <div class="breadcrumb">
+    <a href="index.html">ホーム</a> <span>›</span> <span>付録</span> <span>›</span> <span>プロンプト集</span>
+  </div>
+  <h1>📝 プロンプト集</h1>
+  <p style="font-size: 1.1rem; color: var(--text-light);">
+    そのままコピペで使える、業務別プロンプトテンプレート集。<strong>30種類以上を網羅</strong>。
+  </p>
+  <div class="meta">
+    <div class="meta-item">📝 30+プロンプト</div>
+    <div class="meta-item">📂 8カテゴリ</div>
+    <div class="meta-item">🎯 即実践可</div>
+  </div>
+</div>
+
+<div class="callout callout-info">
+  <div class="callout-title">💡 使い方</div>
+  <p>各プロンプトの<strong>「コピー」ボタン</strong>を押してCursorに貼り付け。<code>[ ]</code>の部分は自分の状況に書き換えてください。</p>
+</div>
+
+<div class="toc">
+  <div class="toc-title">目次</div>
+  <ul class="toc-list">
+    <li><a href="#category-1">📁 ファイル整理</a></li>
+    <li><a href="#category-2">📊 データ処理</a></li>
+    <li><a href="#category-3">📝 文書作成</a></li>
+    <li><a href="#category-4">📧 メール対応</a></li>
+    <li><a href="#category-5">🔍 調査・分析</a></li>
+    <li><a href="#category-6">🎨 コンテンツ生成</a></li>
+    <li><a href="#category-7">⚙️ 自動化・Skills</a></li>
+    <li><a href="#category-8">🛠️ システム設定</a></li>
+  </ul>
+</div>
+
+<h2 id="category-1">📁 ファイル整理</h2>
+
+<h3>P1. 雑多なフォルダの自動整理</h3>
+<pre><code>このフォルダの中身を分析して、以下のルールで整理してください：
+
+- 画像（jpg/png/heic）は images/ サブフォルダへ
+- PDFは documents/pdf/ へ
+- Excelファイル（xlsx/xls）は documents/excel/ へ
+- Wordファイル（docx）は documents/word/ へ
+- 圧縮ファイル（zip/rar）は archives/ へ
+- 1ヶ月以上前のファイルは _old/ へ
+- 種類不明のものは _unknown/ へ
+
+実行前に、何件ずつ移動するか教えてください。</code></pre>
+
+<h3>P2. ファイル命名の統一</h3>
+<pre><code>このフォルダのファイル名を以下のルールで統一してください：
+
+形式：YYYYMMDD_カテゴリ_内容.拡張子
+例：20260502_見積書_株式会社A.pdf
+
+- 日付はEXIF情報またはファイル作成日から取得
+- カテゴリは内容から推定（請求書/見積書/契約書/etc）
+- 元のファイル名から内容部分を抽出
+
+変更前後の対応表を rename_map.csv として作成してください。</code></pre>
+
+<h3>P3. 重複ファイルの検出</h3>
+<pre><code>このフォルダ内の重複ファイルを検出して、レポートを作成してください。
+
+検出ルール：
+- ファイル名が完全一致
+- ファイル内容のハッシュ値が一致
+- ファイルサイズと拡張子が一致
+
+出力：duplicates_report.md（保存推奨と削除候補を明記）
+※実際の削除はしないでください。判断は人間が行います。</code></pre>
+
+<h2 id="category-2">📊 データ処理</h2>
+
+<h3>P4. 複数PDFから情報を抽出</h3>
+<pre><code>このフォルダにある請求書PDF全部を読んで、
+以下の項目をExcelにまとめてください：
+
+- 請求書番号
+- 発行日
+- 取引先名
+- 件名
+- 金額（税込）
+- 金額（税抜）
+- 消費税額
+- 振込期限
+- 担当者名
+
+ファイル名：invoices_summary.xlsx
+合計金額の集計行も入れてください。</code></pre>
+
+<h3>P5. Excel月次集計</h3>
+<pre><code>sales_data.xlsx を読んで、以下の集計を出してください：
+
+1. 月別売上（折れ線グラフ用）
+2. カテゴリ別売上（円グラフ用）
+3. TOP10顧客の一覧
+4. 前年同月比
+5. 売上が前月比で2倍以上の急増顧客リスト
+
+結果は summary.xlsx に、シート名で分けて保存。
+グラフも作成してください。</code></pre>
+
+<h3>P6. CSVデータのクリーニング</h3>
+<pre><code>customers.csv を読んで、以下のクリーニングを実施：
+
+- 「株式会社○○」「(株)○○」「㈱○○」を統一
+- 電話番号のハイフン・全角を統一（例：090-1234-5678）
+- メールアドレスの大文字・全角を半角小文字に
+- 重複行を検出（電話番号 or メールが同じ）
+- 必須項目（氏名・連絡先）が空欄の行をマーク
+
+出力：customers_cleaned.csv と問題箇所レポート issues.md</code></pre>
+
+<h3>P7. 大量データのピボット集計</h3>
+<pre><code>data.xlsx の生データを以下の軸でピボット集計してください：
+
+- 行：商品カテゴリ
+- 列：月
+- 値：売上合計、数量合計、平均単価
+- フィルタ：地域別
+
+結果は pivot_summary.xlsx に保存。
+さらに、注目すべき傾向を3点ピックアップして
+insight.md にまとめてください。</code></pre>
+
+<h2 id="category-3">📝 文書作成</h2>
+
+<h3>P8. 議事録の整形</h3>
+<pre><code>このテキストファイル（meeting_memo.txt）は私が会議中に取った走り書きメモです。
+以下の議事録フォーマットで整形してください：
+
+# [プロジェクト名] 会議議事録
+
+## 基本情報
+- 日時：（メモから抽出）
+- 参加者：（メモから抽出）
+
+## 決定事項
+（箇条書きで）
+
+## To-Do（担当者・期限明記）
+| タスク | 担当 | 期限 |
+|-------|------|------|
+
+## 議論の要点
+（重要な論点を3〜5個）
+
+## 次回の議題
+（メモから抽出）
+
+出力先：meeting_minutes.md</code></pre>
+
+<h3>P9. 手書きメモのデジタル化</h3>
+<pre><code>この手書きメモを読み取って、以下の形式でテキスト化してください：
+
+1. 完全な書き起こし
+2. 整理された箇条書き版
+3. ToDoリスト形式（タスク・担当・期限が読み取れるもの）
+
+読み取れない文字は「（不明）」と明記してください。
+出力：handwritten_memo_2026MMDD.md</code></pre>
+
+<h3>P10. 提案書の自動生成</h3>
+<pre><code>client_info.md にある顧客情報をもとに、
+以下の構成で提案書を作成してください：
+
+1. 表紙（顧客名・件名・日付）
+2. エグゼクティブサマリ（1ページ）
+3. 課題認識（顧客の現状から）
+4. 提案内容（3つの解決策）
+5. 効果試算（ROIの数値）
+6. スケジュール（3ヶ月計画）
+7. 費用感
+8. 弊社実績
+
+形式：HTML（後でPDF変換）
+ブランド：シンプル・青系
+出力：proposal_clientname_2026MMDD.html</code></pre>
+
+<h3>P11. 契約書の作成</h3>
+<pre><code>template/contract_template.docx をベースに、
+以下の情報で契約書を作成してください：
+
+- 甲：株式会社A
+- 乙：弊社
+- 契約金額：500万円
+- 契約期間：2026年6月1日〜2027年5月31日
+- 業務内容：DX伴走支援
+- 支払条件：月末締め翌月末払い
+- その他特記事項：[空欄なら追加要望なし]
+
+完成後、リーガルチェックすべきポイント3点を別途リスト化。
+出力：contracts/contract_clientA_2026MMDD.docx</code></pre>
+
+<h2 id="category-4">📧 メール対応</h2>
+
+<h3>P12. メールの一括分類</h3>
+<pre><code>過去30日のGmailを取得して、以下のように分類してください：
+
+1. 緊急（24時間以内に返信が必要）
+2. 重要（3日以内に対応）
+3. 通知（読むだけでOK）
+4. スパム・営業（無視可）
+
+各カテゴリのカウントと、緊急・重要のみ詳細リストを作成。
+出力：email_inbox_summary.md</code></pre>
+
+<h3>P13. 返信メールの下書き</h3>
+<pre><code>このメールに対する返信メールを作成してください：
+
+[元のメール本文を貼り付け]
+
+要件：
+- ビジネスマナーに沿った敬語
+- 結論を先に
+- 必要な情報の確認事項を明示
+- 200文字程度
+- 署名込み（私の署名は signature.txt 参照）
+
+3パターン作成して、最も自然なものに○印をつけてください。</code></pre>
+
+<h3>P14. 営業メールの一括作成</h3>
+<pre><code>customer_list.csv の50社に向けて、
+以下の要件で個別営業メールを作成してください：
+
+- 件名：個別カスタマイズ（顧客名と業界を入れる）
+- 本文：300文字以内
+- 共通の提案内容：[サービス内容]
+- 各社の業種に応じてフックを変える
+- 署名は signature.txt
+
+出力：emails/ フォルダにメールごとのテキストファイル
+ファイル名：email_to_{会社名}.txt</code></pre>
+
+<h2 id="category-5">🔍 調査・分析</h2>
+
+<h3>P15. 競合5社の比較分析</h3>
+<pre><code>以下5社の公式サイトを順に見て、
+それぞれのサービス料金・特徴をExcelにまとめてください：
+
+- 株式会社A：https://a.example.com
+- 株式会社B：https://b.example.com
+- 株式会社C：https://c.example.com
+- 株式会社D：https://d.example.com
+- 株式会社E：https://e.example.com
+
+比較項目：
+- 主要サービス
+- 料金プラン
+- ターゲット顧客
+- 強み・特徴
+- 弱み・改善余地（推測でOK）
+
+最後に、自社が取るべきポジショニング戦略を1ページで提案。
+出力：competitor_analysis.xlsx + strategy.md</code></pre>
+
+<h3>P16. 業界トレンド調査</h3>
+<pre><code>「[業界名]」の2026年の最新トレンドを調査してください。
+
+調査項目：
+- 主要なテクノロジー動向（5つ）
+- 市場規模と成長率
+- 主要プレイヤー（5社）
+- 注目スタートアップ（3社）
+- 規制・法律の動向
+- 顧客のニーズ変化
+
+各情報には信頼できる一次ソース（URL）を必ず記載。
+出力：market_trend_industry_2026MMDD.md</code></pre>
+
+<h3>P17. 顧客の声の分析</h3>
+<pre><code>customer_feedback.csv に過去1年の顧客アンケートが入っています。
+以下の分析をしてください：
+
+1. ポジティブ・ニュートラル・ネガティブの分類
+2. 頻出キーワード TOP20
+3. 改善要望のパターン抽出
+4. 商品・サービス別の満足度傾向
+5. リピート意向との相関分析
+
+出力：customer_voice_analysis.md（チャート画像付き）</code></pre>
+
+<h2 id="category-6">🎨 コンテンツ生成</h2>
+
+<h3>P18. ブログ記事の量産</h3>
+<pre><code>以下のテーマで、自社ブログ用の記事を5本作成してください。
+
+テーマ一覧：
+1. [テーマ1]
+2. [テーマ2]
+3. [テーマ3]
+4. [テーマ4]
+5. [テーマ5]
+
+要件：
+- 各記事 2,000文字程度
+- SEOキーワードを自然に含む
+- ターゲット：[ペルソナ]
+- 過去記事 past_articles/ のトーンに合わせる
+- 各記事の最後にCTA（弊社サービスへの誘導）を1段落
+
+出力：blog_drafts/ フォルダに5本のMarkdownファイル</code></pre>
+
+<h3>P19. SNS投稿の作成</h3>
+<pre><code>2週間分のX（Twitter）投稿を作成してください。
+
+要件：
+- 1日1〜2投稿
+- 平日のみ（10投稿）
+- 投稿時間帯：9時、12時、20時のいずれか
+- 文字数：140文字前後
+- ハッシュタグ：3個まで
+
+トピック：
+- 弊社サービスの活用事例（5本）
+- 業界のニュース解説（3本）
+- 自社ノウハウ・Tips（2本）
+
+出力：sns_posts.csv（日付・時間・投稿内容・ハッシュタグ）</code></pre>
+
+<h3>P20. プレゼンスライドの自動生成</h3>
+<pre><code>sales_data.xlsx の内容をもとに、
+取締役会で説明する10ページのスライドを作成してください。
+
+要件：
+- 形式：HTML（A4横向き、10枚）
+- デザイン：シンプル、青系カラー、企業ロゴ用スペース確保
+- 1枚目：表紙（タイトル・日付）
+- 2-3枚目：エグゼクティブサマリ
+- 4-7枚目：詳細データ＆グラフ
+- 8-9枚目：来期の予測と戦略
+- 10枚目：質疑応答用ページ
+
+完成したら、PDFにも変換してください。
+出力：board_meeting_2026MM.html, board_meeting_2026MM.pdf</code></pre>
+
+<h3>P21. 動画台本の作成</h3>
+<pre><code>YouTubeチャンネル用の動画台本を作成してください。
+
+テーマ：[動画テーマ]
+動画の長さ：10分
+ターゲット：[視聴者]
+
+構成：
+1. フック（最初15秒）
+2. 自己紹介・本日の予告（30秒）
+3. 本編（3つの章×2分）
+4. まとめ（1分）
+5. CTA（30秒）
+
+形式：
+- ナレーション全文
+- 画面表示テキスト
+- 効果音・BGM指示
+- 撮影アングル提案
+
+出力：scripts/video_script_YYYYMMDD.md</code></pre>
+
+<h2 id="category-7">⚙️ 自動化・Skills</h2>
+
+<h3>P22. 月次レポートのSkills化</h3>
+<pre><code>「月次レポート作成スキル」を作成してください。
+
+内容：
+1. data/sales/ フォルダから前月の売上データを取得
+2. 前月のSlackログ（slack_log/）から重要な議論を抽出
+3. report_template.docx をベースに以下を埋める：
+   - 売上サマリ
+   - 主要な決定事項
+   - 来月のトピック
+4. 経営陣・営業部に共有用とボード用の2バージョン作成
+5. ファイル名：「月次報告_YYYY-MM_経営陣版.docx」「月次報告_YYYY-MM_ボード版.docx」
+6. 出力先：reports/YYYY-MM/
+
+このスキルを「monthly-report」として保存して、
+今後「monthly-report 実行」と言ったら自動で動くようにしてください。</code></pre>
+
+<h3>P23. 定型業務の自動化</h3>
+<pre><code>以下の定型業務を「daily-task」スキルとして登録してください：
+
+毎朝の業務フロー：
+1. メールから緊急案件を抽出（過去24時間）
+2. Slackの未読メッセージを要約
+3. 本日の予定をカレンダーから取得
+4. ToDoリストを優先順位順に並び替え
+5. 一日の計画をbriefing.md として保存
+
+実行時間：毎朝9時（手動トリガー）
+所要時間目標：30秒以内</code></pre>
+
+<h3>P24. 請求書発行のSkills化</h3>
+<pre><code>「請求書発行スキル」を作成してください：
+
+入力：
+- 顧客名
+- 金額
+- 件名
+
+処理：
+1. clients.xlsx から顧客の住所・担当者を取得
+2. invoice_template.docx に情報を埋める
+3. 当月の連番を自動採番（INV-YYYYMM-001）
+4. PDF化
+5. クライアントの担当者へメール下書き作成
+6. ログを invoice_log.csv に追記
+
+スキル名：generate-invoice
+今後「[顧客名]に[金額]円の請求書を出して」で実行可能に。</code></pre>
+
+<h2 id="category-8">🛠️ システム設定</h2>
+
+<h3>P25. 共通指示の設定（CLAUDE.md）</h3>
+<pre><code>このフォルダに CLAUDE.md を作成して、以下を保存してください：
+
+# 共通指示
+
+## 出力ルール
+- 出力は日本語
+- 専門用語は使わず、初心者にも分かる言葉で
+- 重要な操作の前は必ず確認
+
+## 私の役割
+- 私は[役職・職種]
+- 主要な業務は[業務内容]
+
+## プロジェクト情報
+- 会社名：[会社名]
+- 部署：[部署]
+
+## ファイル保存先
+- 成果物：output/
+- 命名：YYYY-MM-DD_内容.拡張子
+
+このルールを今後すべてのチャットで適用してください。</code></pre>
+
+<h3>P26. Google Workspace連携セットアップ</h3>
+<pre><code>このパソコンでGoogle Workspace連携をセットアップしてください。
+
+公式ドキュメント：https://developers.google.com/workspace
+やりたいこと：Gmail/Drive/Chatのデータを取得して分析できるようにする。
+
+事前準備：
+- Google Cloud Consoleでプロジェクト「my-company-ai」作成済み
+- Gmail API、Drive API、Chat API有効化済み
+
+必要なライブラリやコマンドは全部AIで実行してください。
+分からないことは公式ドキュメントを読んで対応してください。</code></pre>
+
+<h3>P27. Chatwork API連携</h3>
+<pre><code>ChatworkのAPI連携をセットアップしてください。
+
+APIトークン：[コピーしたトークンをここに貼る]
+公式ドキュメント：https://developer.chatwork.com/
+
+やりたいこと：
+- 自分が参加している全ルームのメッセージを取得
+- 過去30日分を取得して分析
+- 案件管理に使えるようにする
+
+セットアップ完了後、テストとして「営業」ルームの最新10件を取得してください。</code></pre>
+
+<h3>P28. エラーの解決依頼</h3>
+<pre><code>以下のエラーが出ました。原因と解決策を教えてください：
+
+[エラーメッセージを全文貼り付け]
+
+私の状況：
+- OS：[Mac/Windows]
+- 作業内容：[何をしようとしていたか]
+- インストール済み：[関連ツール]
+
+最も可能性の高い原因と、その解決手順を順番に教えてください。
+私が初心者でも分かるように、専門用語には説明を添えてください。</code></pre>
+
+<h3>P29. パッケージのアップデート</h3>
+<pre><code>このプロジェクトで使われているパッケージを全部最新にアップデートしてください。
+
+手順：
+1. 現在のバージョンを一覧化
+2. 最新版との差分を確認
+3. 互換性に問題がないか調査
+4. 段階的にアップデート（依存関係を考慮）
+5. アップデート後、簡単な動作確認
+
+アップデートのレポートを update_log.md に保存。</code></pre>
+
+<h3>P30. Voice In入力の活用</h3>
+<pre><code>音声入力で長文を喋りました。
+以下のテキストは音声認識のため、誤字や口語表現が含まれています。
+
+[音声認識結果を貼り付け]
+
+これを以下のように整形してください：
+1. 誤字脱字の修正
+2. 「えーと」「あの」などのフィラー削除
+3. 口語を文語に変換
+4. 段落分け
+5. 適切な見出し付加
+
+出力：clean_text.md</code></pre>
+
+<h2>プロンプトを資産化するコツ</h2>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 my_prompts.md を作る</div>
+  <p>このページのプロンプトでうまくいったものを、自分の <code>my_prompts.md</code> にコピペ保存。カスタマイズしながら自分専用のプロンプト集を作りましょう。</p>
+</div>
+
+<div class="callout callout-info">
+  <div class="callout-title">📌 こんなプロンプトも追加したい</div>
+  <p>ご要望があれば追加します。社内研修で他に必要なプロンプトをリクエストしてください。</p>
+</div>
+
+<div class="chapter-nav">
+  <a href="glossary.html" class="chapter-nav-item">
+    <div class="chapter-nav-label">← 戻る</div>
+    <div class="chapter-nav-title">用語集</div>
+  </a>
+  <a href="index.html" class="chapter-nav-item next">
+    <div class="chapter-nav-label">ホーム →</div>
+    <div class="chapter-nav-title">トップに戻る</div>
+  </a>
+</div>
+
+<div class="footer">
+  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+</div>
+
+</main>
+</div>
+
+<button class="scroll-top">↑</button>
+<script src="assets/app.js"></script>
+</body>
+</html>

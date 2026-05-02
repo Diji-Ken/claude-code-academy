@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>第6章 プロのコツ10選 | Claude Code Academy</title>
+<link rel="stylesheet" href="assets/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="progress-bar"></div>
+<button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+
+<div class="app">
+
+<aside class="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-logo">CC</div>
+    <div>
+      <div class="sidebar-title">Claude Code Academy</div>
+      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+    </div>
+  </div>
+  <div class="search-box">
+    <span class="search-icon">🔍</span>
+    <input class="search-input" type="text" placeholder="章を検索...">
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">はじめに</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="index.html" class="nav-link"><span class="nav-link-num">🏠</span>ホーム</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">基礎編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">実践編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-4.html" class="nav-link"><span class="nav-link-num">4</span>仕事を任せる15事例</a></li>
+      <li class="nav-item"><a href="chapter-5.html" class="nav-link"><span class="nav-link-num">5</span>業務システム連携</a></li>
+      <li class="nav-item"><a href="chapter-6.html" class="nav-link"><span class="nav-link-num">6</span>プロのコツ10選</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">運用編</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="chapter-7.html" class="nav-link"><span class="nav-link-num">7</span>料金プランの選び方</a></li>
+      <li class="nav-item"><a href="chapter-8.html" class="nav-link"><span class="nav-link-num">8</span>つまずきと解決法</a></li>
+      <li class="nav-item"><a href="chapter-9.html" class="nav-link"><span class="nav-link-num">9</span>活用ロードマップ</a></li>
+    </ul>
+  </div>
+  <div class="nav-section">
+    <div class="nav-section-title">付録</div>
+    <ul class="nav-list">
+      <li class="nav-item"><a href="glossary.html" class="nav-link"><span class="nav-link-num">📖</span>用語集</a></li>
+      <li class="nav-item"><a href="prompts.html" class="nav-link"><span class="nav-link-num">📝</span>プロンプト集</a></li>
+    </ul>
+  </div>
+</aside>
+
+<main class="main">
+
+<div class="toolbar">
+  <button class="toolbar-btn" id="theme-toggle" onclick="toggleTheme()">🌙 ダーク</button>
+  <button class="toolbar-btn" onclick="window.print()">🖨️ 印刷</button>
+</div>
+
+<div class="content-header">
+  <div class="breadcrumb">
+    <a href="index.html">ホーム</a> <span>›</span> <span>実践編</span> <span>›</span> <span>第6章</span>
+  </div>
+  <h1>第6章：プロのコツ10選</h1>
+  <p style="font-size: 1.1rem; color: var(--text-light);">
+    効率を10倍にする使い方。研修現場で実証済みのノウハウだけを厳選。
+  </p>
+  <div class="meta">
+    <div class="meta-item">📖 読了：約25分</div>
+    <div class="meta-item">🎯 難易度：<span class="badge badge-medium">中級</span></div>
+    <div class="meta-item">💡 10コツ</div>
+  </div>
+</div>
+
+<div class="toc">
+  <div class="toc-title">この章の目次</div>
+  <ul class="toc-list">
+    <li><a href="#tip1">コツ1：失敗を恐れない</a></li>
+    <li><a href="#tip2">コツ2：エラーが出たら全文をAIに渡す</a></li>
+    <li><a href="#tip3">コツ3：公式マニュアルをAIに読ませる</a></li>
+    <li><a href="#tip4">コツ4：「なぜ？」を聞いて判断力を上げる</a></li>
+    <li><a href="#tip5">コツ5：共通指示を最初に設定する</a></li>
+    <li><a href="#tip6">コツ6：ゴールを伝える、手順は任せる</a></li>
+    <li><a href="#tip7">コツ7：状態保存して別作業へ（並列処理）</a></li>
+    <li><a href="#tip8">コツ8：スクショは最強の伝達手段</a></li>
+    <li><a href="#tip9">コツ9：プロンプトを資産化する</a></li>
+    <li><a href="#tip10">コツ10：迷走したら新しいチャット</a></li>
+  </ul>
+</div>
+
+<h2 id="tip1">コツ1：失敗を恐れない</h2>
+
+<blockquote>
+  <p><strong>AIは何度でもやり直しができる。</strong>「失敗しないようにする」より「とにかく試す」方が、習得が10倍速い。</p>
+</blockquote>
+
+<h3>失敗してもリカバリ可能な3つの理由</h3>
+
+<ol>
+  <li><strong>Cursor/Claude Codeには取り消し機能あり</strong>：<kbd>Cmd</kbd>+<kbd>Z</kbd>で1ステップ戻せる</li>
+  <li><strong>AIが提案する変更は事前確認できる</strong>：「Continue」を押す前にプレビュー</li>
+  <li><strong>同じ指示で何度でもやり直せる</strong>：「やり直して」と言うだけ</li>
+</ol>
+
+<h3>初心者がやるべき3つの実験</h3>
+
+<ul>
+  <li>適当なフォルダで「整理して」と言ってみる</li>
+  <li>意味のないファイルを作って削除させる</li>
+  <li>変な指示（「フォルダ全部消して」）を出して、AIの確認動作を観察する</li>
+</ul>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 マインドセット</div>
+  <p>「壊したらどうしよう…」ではなく「<span class="highlight">何が起きるか試そう</span>」。AIはあなたの実験パートナーです。</p>
+</div>
+
+<h2 id="tip2">コツ2：エラーが出たら全文をAIに渡す</h2>
+
+<p>これが最も効果が高いコツです。</p>
+
+<h3>手順</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">エラー文を全選択</div>
+    <p>ターミナルやチャットで赤い文字が出たら、全選択（<kbd>Cmd</kbd>+<kbd>A</kbd>）→ コピー（<kbd>Cmd</kbd>+<kbd>C</kbd>）</p>
+  </li>
+  <li>
+    <div class="step-title">AIに渡す</div>
+    <p>チャット欄に貼り付け、こう聞く：</p>
+    <pre><code>このエラーが出たんだけど、どうすれば？</code></pre>
+  </li>
+  <li>
+    <div class="step-title">解決策を実行</div>
+    <p>AIが解決策を提案 → 「Continue」で実行</p>
+  </li>
+</ol>
+
+<div class="callout callout-warning">
+  <div class="callout-title">⚠️ どこからどこまでがエラー？</div>
+  <p>分からなくてもOK。<strong>全部コピペで大丈夫</strong>。AIが必要な部分を判断します。</p>
+</div>
+
+<h3>応用：スクショで送る</h3>
+
+<p>文字でコピーしにくい場合（GUI画面のエラー等）は、<strong>スクリーンショット</strong>を撮ってチャットに貼る。AIは画像を読めます。</p>
+
+<h2 id="tip3">コツ3：公式マニュアルをAIに読ませる</h2>
+
+<p>新しいツール・サービスを使うとき、自分でマニュアルを読むのではなく、<strong>AIに読ませる</strong>のが正解です。</p>
+
+<h3>具体例</h3>
+
+<pre><code>このURLを読んで、私のPCでセットアップしてください：
+https://docs.example.com/setup-guide
+
+私は初心者なので、何が起きているかも教えながら進めてください。</code></pre>
+
+<h3>なぜ効果的なのか</h3>
+
+<ul>
+  <li>AIは英語ドキュメントも瞬時に理解</li>
+  <li>最新の正確な手順を取れる（古いブログ記事より信頼できる）</li>
+  <li>あなたのPC環境に合わせた手順を選んでくれる</li>
+</ul>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 公式情報優先の意味</div>
+  <p>「公式ドキュメント：URL」と渡すことで、AIが古い情報や誤った情報に頼らず、最新の正確な手順を取ってくれます。</p>
+</div>
+
+<h2 id="tip4">コツ4：「なぜ？」を聞いて判断力を上げる</h2>
+
+<p>AIが何かを提案してきたら、すぐ実行する前に：</p>
+
+<pre><code>なぜその方法を選んだのですか？
+他にどんな選択肢がありますか？
+それぞれのメリット・デメリットは？</code></pre>
+
+<h3>得られる効果</h3>
+
+<ul>
+  <li>判断の背景を理解できる → 自分の判断力が上がる</li>
+  <li>選択肢が分かれば、状況に応じて最適なものを選べる</li>
+  <li>AIに依存せず、自分でも考えられる人になる</li>
+</ul>
+
+<h3>応用：常に「なぜ」を聞く設定</h3>
+
+<p>毎回聞くのが面倒なら、共通指示で設定（コツ5参照）：</p>
+
+<pre><code>今後、提案するときは必ず「なぜそれを選んだか」を1〜2文で添えてください。</code></pre>
+
+<h2 id="tip5">コツ5：共通指示を最初に設定する</h2>
+
+<p>毎回伝えなくてもいいことを、最初に1回だけ設定。これが業務効率を大幅に上げます。</p>
+
+<h3>共通指示の例</h3>
+
+<pre><code>今後の指示について以下を守ってください：
+
+【出力ルール】
+- 出力は日本語で
+- 専門用語は使わず、初心者にも分かる言葉で
+- 重要な操作の前は必ず確認する
+- ファイルは UTF-8 で保存
+
+【私の役割】
+- 私は経理担当者なので、コードの説明は不要
+- 業務フローの説明を中心に
+
+【プロジェクト情報】
+- 会社名：○○株式会社
+- 部署：経理部
+- 主要な業務：請求書発行、月次決算、年次報告
+
+【出力先】
+- 成果物は output/ フォルダに保存
+- 名前は「YYYY-MM-DD_内容.docx」形式</code></pre>
+
+<h3>設定する場所</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>ツール</th>
+      <th>設定場所</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Cursor</td>
+      <td><code>.cursorrules</code> ファイルをフォルダ直下に作成</td>
+    </tr>
+    <tr>
+      <td>Claude Code</td>
+      <td><code>CLAUDE.md</code> ファイルをフォルダ直下に作成</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 ファイル作成もAIに頼める</div>
+  <pre><code>このフォルダに CLAUDE.md を作成して、
+以下の指示を保存してください：
+[共通指示の内容]</code></pre>
+</div>
+
+<h2 id="tip6">コツ6：ゴールを伝える、手順は任せる</h2>
+
+<h3>悪い例</h3>
+
+<pre><code>ファイルを開いて、3行目を読んで、それをExcelの A1セルに入れて、
+次に4行目を B1セルに、5行目を C1セルに...</code></pre>
+
+<p>↑ 細かすぎる。AIの能力を使い切れていない。</p>
+
+<h3>良い例</h3>
+
+<pre><code>このフォルダの全PDFから契約金額を抽出して、
+total.xlsx に集計してください。
+
+要件：
+- 月別に集計
+- 金額順にソート
+- 合計行を最後に</code></pre>
+
+<p>↑ ゴールだけ伝える。手順はAIが考える。</p>
+
+<h3>原則</h3>
+
+<blockquote>
+  <p><strong>「何を達成したいか（What/Why）」を伝える。</strong><br>
+  「どうやるか（How）」はAIに任せる。</p>
+</blockquote>
+
+<h2 id="tip7">コツ7：状態保存して別作業へ（並列処理）</h2>
+
+<p>1つの作業で詰まったら、<strong>並行作業に切り替える</strong>のがプロのテクニック。</p>
+
+<h3>1つの作業を保存して別へ</h3>
+
+<pre><code>今の状態を保存しておいて。
+次の作業に行きます。</code></pre>
+
+<h3>戻ってくるとき</h3>
+
+<pre><code>さっきの請求書の続きをやって</code></pre>
+
+<h3>上級者：4画面×8並列</h3>
+
+<p>本格的にAIを使う人は、こんな運用をしています：</p>
+
+<ul>
+  <li>ディスプレイ4分割（または4ウィンドウ）</li>
+  <li>各画面でClaude Codeを8並列起動</li>
+  <li>合計32の作業を同時進行</li>
+  <li>1人で10人分の業務を回す</li>
+</ul>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 段階的に並列数を増やす</div>
+  <p>最初は1作業に集中。慣れたら2〜3並列。最終的に4〜8並列。<strong>急に並列数を増やすと混乱します。</strong></p>
+</div>
+
+<h2 id="tip8">コツ8：スクショは最強の伝達手段</h2>
+
+<p>言葉で説明するより、画面を見せた方がAIに伝わります。</p>
+
+<h3>スクショで送るべきシーン</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>シーン</th>
+      <th>言葉での説明</th>
+      <th>スクショの方が良い理由</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>エラーが出た</td>
+      <td>「赤い文字が…」</td>
+      <td>正確なエラー内容が一発で伝わる</td>
+    </tr>
+    <tr>
+      <td>UIで迷った</td>
+      <td>「ボタンが見つからない」</td>
+      <td>画面状態を直接共有</td>
+    </tr>
+    <tr>
+      <td>デザインの参考</td>
+      <td>「いい感じのデザインで」</td>
+      <td>具体的なイメージが伝わる</td>
+    </tr>
+    <tr>
+      <td>手書きメモ</td>
+      <td>「メモを起こして」</td>
+      <td>OCR代わりに使える</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>スクショの取り方</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>OS</th>
+      <th>範囲スクショ</th>
+      <th>全画面</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mac</td>
+      <td><kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>4</kbd></td>
+      <td><kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>3</kbd></td>
+    </tr>
+    <tr>
+      <td>Windows</td>
+      <td><kbd>Win</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd></td>
+      <td><kbd>Win</kbd>+<kbd>PrtSc</kbd></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="tip9">コツ9：プロンプトを資産化する</h2>
+
+<p>うまくいったプロンプトは、<strong>必ず保存する</strong>。次回コピペすればいい。</p>
+
+<h3>保存方法（推奨）</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">my_prompts.md を作成</div>
+    <p>自分のフォルダに <code>my_prompts.md</code> ファイルを作る。</p>
+  </li>
+  <li>
+    <div class="step-title">カテゴリ別に整理</div>
+    <pre><code># My Prompts
+
+## ファイル整理系
+### Downloadsフォルダ整理
+[プロンプト全文]
+
+## データ処理系
+### Excel月次集計
+[プロンプト全文]
+
+## 文書作成系
+### 議事録整形
+[プロンプト全文]</code></pre>
+  </li>
+  <li>
+    <div class="step-title">使うときは検索</div>
+    <p>Cursorで <code>my_prompts.md</code> を開き、<kbd>Cmd</kbd>+<kbd>F</kbd> で検索 → コピペ</p>
+  </li>
+</ol>
+
+<h3>共有する方法</h3>
+
+<p>チームで使うなら、Googleドライブ・Notionなどで共有：</p>
+
+<ul>
+  <li>「○○用プロンプト集」というドキュメントを作成</li>
+  <li>各メンバーが追加できる権限に</li>
+  <li>週1回、最も使われたプロンプトを評価</li>
+</ul>
+
+<h2 id="tip10">コツ10：迷走したら新しいチャット</h2>
+
+<p>AIが同じ場所で堂々巡りし始めたら、<strong>新しいチャットを開く</strong>のが最善。</p>
+
+<h3>迷走のサイン</h3>
+
+<ul>
+  <li>同じエラーが何度も繰り返し発生</li>
+  <li>AIの回答がどんどん長く・冗長になる</li>
+  <li>意図と違う方向に進み続ける</li>
+  <li>「分からない」「調査します」を繰り返す</li>
+</ul>
+
+<h3>対処法</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">現状を保存</div>
+    <pre><code>今の状況をまとめて、status.md として保存してください。
+次のチャットで使います。</code></pre>
+  </li>
+  <li>
+    <div class="step-title">新しいチャットを開く</div>
+    <p>Cursorで <kbd>Cmd</kbd>+<kbd>N</kbd> または チャット欄の「+」ボタン</p>
+  </li>
+  <li>
+    <div class="step-title">仕切り直し</div>
+    <pre><code>status.md を読んで、状況を理解してください。
+そのうえで、別のアプローチで解決を目指してください。</code></pre>
+  </li>
+</ol>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 リセットは恥ずかしくない</div>
+  <p>プロほど早めにリセットします。30分迷走するより、5分でリセットして仕切り直す方が結果的に速い。</p>
+</div>
+
+<h2>10コツのチェックリスト</h2>
+
+<ul class="checklist">
+  <li>失敗を恐れず、とにかく試している</li>
+  <li>エラーは全文をAIに渡している</li>
+  <li>新しいツールは公式マニュアルをAIに読ませている</li>
+  <li>提案には「なぜ？」と聞き返している</li>
+  <li>共通指示（CLAUDE.md / .cursorrules）を設定している</li>
+  <li>ゴールを伝える、手順を任せる発想になっている</li>
+  <li>状態保存・並列作業ができる</li>
+  <li>スクショで状況を伝えている</li>
+  <li>うまくいったプロンプトを資産化している</li>
+  <li>迷走したら新しいチャットでリセットしている</li>
+</ul>
+
+<div class="chapter-nav">
+  <a href="chapter-5.html" class="chapter-nav-item">
+    <div class="chapter-nav-label">← 前の章</div>
+    <div class="chapter-nav-title">第5章 業務システム連携</div>
+  </a>
+  <a href="chapter-7.html" class="chapter-nav-item next">
+    <div class="chapter-nav-label">次の章 →</div>
+    <div class="chapter-nav-title">第7章 料金プランの選び方</div>
+  </a>
+</div>
+
+<div class="footer">
+  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+</div>
+
+</main>
+</div>
+
+<button class="scroll-top">↑</button>
+<script src="assets/app.js"></script>
+</body>
+</html>
