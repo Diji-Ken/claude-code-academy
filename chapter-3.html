@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>第3章 基本操作編 | Claude Code Academy</title>
+<title>第3章 Chat/Work/Codeの基本 | Claude Academy</title>
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='42' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECLA%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 <div class="progress-bar"></div>
@@ -15,10 +15,10 @@
 
 <aside class="sidebar">
   <div class="sidebar-header">
-    <div class="sidebar-logo">CC</div>
+    <div class="sidebar-logo">CL</div>
     <div>
-      <div class="sidebar-title">Claude Code Academy</div>
-      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+      <div class="sidebar-title">Claude Academy</div>
+      <div class="sidebar-subtitle">Desktop AppでAIを仕事に</div>
     </div>
   </div>
   <div class="search-box">
@@ -34,9 +34,9 @@
   <div class="nav-section">
     <div class="nav-section-title">基礎編</div>
     <ul class="nav-list">
-      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
-      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
-      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>Claudeの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>Chat/Work/Codeの基本</a></li>
     </ul>
   </div>
   <div class="nav-section">
@@ -75,9 +75,9 @@
   <div class="breadcrumb">
     <a href="index.html">ホーム</a> <span>›</span> <span>基礎編</span> <span>›</span> <span>第3章</span>
   </div>
-  <h1>第3章：基本操作編</h1>
+  <h1>第3章：Chat / Work / Code の基本</h1>
   <p style="font-size: 1.1rem; color: var(--text-light);">
-    覚えるのは3つのショートカットだけ。これで業務の半分はAIに任せられます。
+    3つのモードの使い分けと、最初に覚える操作だけを厳選。これさえ押さえれば業務の半分は任せられます。
   </p>
   <div class="meta">
     <div class="meta-item">📖 読了：約25分</div>
@@ -89,406 +89,386 @@
 <div class="toc">
   <div class="toc-title">この章の目次</div>
   <ul class="toc-list">
-    <li><a href="#shortcuts">3-1. 必ず覚える3つのショートカット</a></li>
-    <li><a href="#cmd-l">3-2. <kbd>Cmd+L</kbd>：チャットの使い方</a></li>
-    <li><a href="#cmd-j">3-3. <kbd>Cmd+J</kbd>：ターミナルの使い方</a></li>
-    <li><a href="#cmd-b">3-4. <kbd>Cmd+B</kbd>：フォルダ一覧の使い方</a></li>
-    <li><a href="#folder">3-5. フォルダ＝AIへの「仕事場」を渡す</a></li>
-    <li><a href="#confirm">3-6. 確認モードの設定（重要）</a></li>
-    <li><a href="#drag">3-7. ファイルのドラッグ＆スクショ貼り付け</a></li>
-    <li><a href="#mode">3-8. オートモードと特定モデルの使い分け</a></li>
-    <li><a href="#first-task">3-9. 最初に試す：フォルダ整理</a></li>
-    <li><a href="#summary">3-10. この章のまとめ</a></li>
+    <li><a href="#switch">3-1. モードの切り替え方</a></li>
+    <li><a href="#chat">3-2. 💬 Chatモードの基本</a></li>
+    <li><a href="#work">3-3. 📂 Workモードの基本（最重要）</a></li>
+    <li><a href="#code">3-4. ⚡ Codeモードの基本</a></li>
+    <li><a href="#projects">3-5. Projects機能：仕事をテンプレ化</a></li>
+    <li><a href="#artifacts">3-6. Artifacts：成果物を視覚化</a></li>
+    <li><a href="#shortcuts">3-7. 必ず覚える3つのショートカット</a></li>
+    <li><a href="#first-task">3-8. 最初に試す：フォルダ整理</a></li>
+    <li><a href="#summary">3-9. この章のまとめ</a></li>
   </ul>
 </div>
 
-<h2 id="shortcuts">3-1. 必ず覚える3つのショートカット</h2>
+<h2 id="switch">3-1. モードの切り替え方</h2>
 
-<p>これだけ覚えれば、Cursor / Claude Codeは使えます。他のショートカットは「おまけ」だと思ってください。</p>
+<p>Claude Desktop Appを起動したら、画面上部または左サイドバーに3つのモードボタンがあります。</p>
 
-<div class="shortcut-grid">
-  <div class="shortcut-card">
-    <div class="shortcut-keys">
-      <kbd>Cmd</kbd>
-      <span class="shortcut-plus">+</span>
-      <kbd>L</kbd>
-    </div>
-    <div class="shortcut-name">チャット欄を開く／閉じる</div>
-    <div class="shortcut-desc">AIに何かをお願いしたいとき</div>
+<div class="card-grid">
+  <div class="card">
+    <div class="card-num">💬</div>
+    <div class="card-title">Chat</div>
+    <div class="card-desc">普段の会話・質問・文章作成</div>
   </div>
-  <div class="shortcut-card">
-    <div class="shortcut-keys">
-      <kbd>Cmd</kbd>
-      <span class="shortcut-plus">+</span>
-      <kbd>J</kbd>
-    </div>
-    <div class="shortcut-name">ターミナルを開く</div>
-    <div class="shortcut-desc">Claude Codeを使うとき</div>
+  <div class="card">
+    <div class="card-num">📂</div>
+    <div class="card-title">Work</div>
+    <div class="card-desc">ファイル操作・業務自動化</div>
   </div>
-  <div class="shortcut-card">
-    <div class="shortcut-keys">
-      <kbd>Cmd</kbd>
-      <span class="shortcut-plus">+</span>
-      <kbd>B</kbd>
-    </div>
-    <div class="shortcut-name">フォルダ一覧の開閉</div>
-    <div class="shortcut-desc">ファイルをドラッグするとき</div>
+  <div class="card">
+    <div class="card-num">⚡</div>
+    <div class="card-title">Code</div>
+    <div class="card-desc">並列処理・大規模作業</div>
   </div>
 </div>
 
-<div class="callout callout-info">
-  <div class="callout-title">💡 Windowsの方</div>
-  <p>すべて <kbd>Cmd</kbd> を <kbd>Ctrl</kbd> に置き換えてください。<kbd>Ctrl+L</kbd> / <kbd>Ctrl+J</kbd> / <kbd>Ctrl+B</kbd> です。</p>
-</div>
+<h3>切り替えの2つの方法</h3>
 
-<h2 id="cmd-l"><kbd>Cmd+L</kbd>：チャットの使い方</h2>
+<ol class="steps">
+  <li>
+    <div class="step-title">マウスでクリック</div>
+    <p>画面上部のモードタブをクリック</p>
+  </li>
+  <li>
+    <div class="step-title">ショートカットキー</div>
+    <p>キーボードで一発切替（後述）</p>
+  </li>
+</ol>
 
-<h3>基本動作</h3>
+<h2 id="chat">3-2. 💬 Chatモードの基本</h2>
+
+<p>最も基本的なモード。ChatGPTを使ったことがある方なら、すぐ使いこなせます。</p>
+
+<h3>使うシーン</h3>
+
 <ul>
-  <li>1回押す：チャット欄が右側に表示される</li>
-  <li>もう1回押す：チャット欄が消える</li>
+  <li>「○○について教えて」と調べ物</li>
+  <li>メール文面・記事の下書き作成</li>
+  <li>アイデア出し・壁打ち</li>
+  <li>翻訳・要約・校正</li>
+  <li>長文の分析（PDFをドラッグして読ませる等）</li>
 </ul>
 
-<h3>チャットの基本</h3>
+<h3>基本操作</h3>
 
-<p>チャット欄に日本語で指示を打つだけ。例：</p>
+<ol class="steps">
+  <li>
+    <div class="step-title">下のテキスト欄に質問を打つ</div>
+    <pre><code>2026年の保険業界のDXトレンドを教えてください</code></pre>
+  </li>
+  <li>
+    <div class="step-title">Enter で送信</div>
+    <p>改行したいときは <kbd>Shift</kbd>+<kbd>Enter</kbd></p>
+  </li>
+  <li>
+    <div class="step-title">回答が表示される</div>
+    <p>続けて質問する場合は、そのまま追加で質問。Claudeは会話の文脈を覚えています。</p>
+  </li>
+</ol>
 
-<pre><code>このフォルダの中身を整理してください</code></pre>
+<h3>ファイル添付（簡易）</h3>
 
-<p>Enterを押すとAIが動き出します。</p>
+<p>Chatモードでも軽くファイルを渡せます。</p>
 
-<h3>チャットの履歴</h3>
+<ol class="steps">
+  <li>
+    <div class="step-title">📎クリップアイコンをクリック</div>
+    <p>テキスト欄の左下にあります</p>
+  </li>
+  <li>
+    <div class="step-title">ファイル選択</div>
+    <p>PDF、画像、Excel、Wordなどをアップロード</p>
+  </li>
+  <li>
+    <div class="step-title">指示</div>
+    <pre><code>添付したPDFの要点を5つ教えてください</code></pre>
+  </li>
+</ol>
 
-<p>チャット欄の上部にある履歴ボタンから、過去のやり取りを参照できます。<strong>過去の会話を続けたいときは履歴から開く</strong>と、AIが文脈を覚えています。</p>
+<div class="callout callout-info">
+  <div class="callout-title">📍 ChatとWorkの違い</div>
+  <p>Chatでもファイル添付できますが、<strong>ファイル単位</strong>。複数ファイル・フォルダを扱うならWorkモードが圧倒的に楽です。</p>
+</div>
 
 <h3>新しいチャットを開く</h3>
 
-<p>違うトピックで作業したいときは、チャット欄の「<strong>+</strong>」ボタン（または <kbd>Cmd</kbd>+<kbd>N</kbd>）で新しいチャットを開く。古い会話と切り離されて、混乱を避けられます。</p>
+<p>違うトピックに移るときは、<kbd>Cmd/Ctrl</kbd>+<kbd>N</kbd> または「+」ボタンで新しいチャット。古い会話と切り離されて、混乱を避けられます。</p>
 
-<div class="callout callout-tip">
-  <div class="callout-title">💡 こんなときは新しいチャット</div>
-  <ul>
-    <li>違う案件・違うクライアントの作業に移るとき</li>
-    <li>AIが迷走し始めて、リセットしたいとき</li>
-    <li>長いやり取りで動作が重くなってきたとき</li>
-  </ul>
+<h2 id="work">3-3. 📂 Workモードの基本（最重要）</h2>
+
+<div class="callout callout-success">
+  <div class="callout-title">🎯 業務利用のメイン</div>
+  <p>このマニュアルで最も大事なのが Workモード。ここをマスターするだけで、業務の半分はAIに任せられます。</p>
 </div>
 
-<h2 id="cmd-j"><kbd>Cmd+J</kbd>：ターミナルの使い方</h2>
+<h3>使うシーン</h3>
 
-<h3>基本動作</h3>
 <ul>
-  <li>1回押す：画面下に黒い画面（ターミナル）が出る</li>
-  <li>もう1回押す：閉じる</li>
+  <li>フォルダの整理・分類</li>
+  <li>複数ファイルの一括処理（Excel集計、PDF要約など）</li>
+  <li>議事録・報告書の作成</li>
+  <li>請求書・契約書の自動生成</li>
+  <li>定型業務のSkills化</li>
 </ul>
 
-<h3>ターミナルで何ができる？</h3>
-
-<table>
-  <thead>
-    <tr>
-      <th>用途</th>
-      <th>具体例</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Claude Codeを起動する</td>
-      <td><code>claude</code> と打つ</td>
-    </tr>
-    <tr>
-      <td>AIから「これコピペして」と言われたコマンドを貼る</td>
-      <td>セットアップ・インストール時</td>
-    </tr>
-    <tr>
-      <td>エラーをコピーする</td>
-      <td>赤い文字を全選択 → コピー → AIに貼る</td>
-    </tr>
-  </tbody>
-</table>
-
-<div class="callout callout-info">
-  <div class="callout-title">📍 ターミナルは「コピペするだけの場所」</div>
-  <p>コマンドを覚える必要はありません。AIが「これをターミナルで実行してください」と命令文を出してくれるので、それを貼ってEnterを押すだけです。</p>
-</div>
-
-<h3>ターミナルの色違いに注意</h3>
-
-<p>ターミナルには2種類があります。混同しやすいので注意：</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>表示</th>
-      <th>意味</th>
-      <th>動作</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>白枠ターミナル（普通）</td>
-      <td>通常のシェル</td>
-      <td>コマンド実行</td>
-    </tr>
-    <tr>
-      <td>Claude起動中（claude動作中）</td>
-      <td>AIとの対話モード</td>
-      <td>日本語で会話</td>
-    </tr>
-  </tbody>
-</table>
-
-<h2 id="cmd-b"><kbd>Cmd+B</kbd>：フォルダ一覧の使い方</h2>
-
-<h3>基本動作</h3>
-<ul>
-  <li>普段は閉じておいてOK（画面が広く使える）</li>
-  <li>ファイルをチャットに渡したいときに開く</li>
-</ul>
-
-<h3>主な使い方</h3>
+<h3>基本操作（3ステップ）</h3>
 
 <ol class="steps">
   <li>
-    <div class="step-title">フォルダ一覧を開く</div>
-    <p><kbd>Cmd</kbd>+<kbd>B</kbd> で左サイドバーが表示されます。</p>
+    <div class="step-title">Workモードに切り替え</div>
+    <p>画面上部の「Work」をクリック</p>
   </li>
   <li>
-    <div class="step-title">ファイルを探す</div>
-    <p>ツリーをたどって、AIに見せたいファイルを見つけます。</p>
+    <div class="step-title">フォルダ・ファイルをドラッグ</div>
+    <p>FinderまたはエクスプローラーからWorkスペースに直接ドラッグ&ドロップ。</p>
+    <p>または、画面上の「Add files」ボタンから選択も可。</p>
   </li>
   <li>
-    <div class="step-title">チャットにドラッグ</div>
-    <p>ファイルを<strong>チャット欄にドラッグ＆ドロップ</strong>。これでAIがそのファイルを読みます。</p>
+    <div class="step-title">指示を出す</div>
+    <pre><code>このフォルダの全PDFから契約金額を抽出して、
+Excelにまとめてください</code></pre>
+    <p>Claudeが自動で実行 → 完了したら結果ファイルをダウンロード可能。</p>
   </li>
 </ol>
 
-<h2 id="folder">3-5. フォルダ＝AIへの「仕事場」を渡す</h2>
-
-<p>Cursorで一番大事な発想：<strong>「フォルダ単位でAIに仕事をさせる」</strong></p>
-
-<h3>なぜフォルダ単位なのか</h3>
-
-<ul>
-  <li>AIはフォルダ内のすべてのファイルを<strong>常に把握</strong>している</li>
-  <li>「このファイルとこのファイルを組み合わせて…」という指示が一発で通る</li>
-  <li>過去の作業履歴も同じフォルダで蓄積される</li>
-</ul>
-
-<h3>フォルダ運用の鉄則</h3>
+<h3>WorkスペースにできるGOOD/BADの例</h3>
 
 <table>
   <thead>
     <tr>
-      <th>シーン</th>
-      <th>推奨フォルダ構成</th>
+      <th>GOOD ✅</th>
+      <th>BAD ❌</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>クライアントごとに業務</td>
-      <td>クライアント別にフォルダを分ける（A社/、B社/...）</td>
+      <td>「整理して」</td>
+      <td>「ファイル1を開いて、3行目を読んで...」</td>
     </tr>
     <tr>
-      <td>個人業務</td>
-      <td>「自分専用」フォルダ1つに集約</td>
+      <td>「全PDFから金額を抽出してExcelに」</td>
+      <td>「PDFを1個ずつ開いて確認」</td>
     </tr>
     <tr>
-      <td>プロジェクト型</td>
-      <td>プロジェクト名でフォルダ作成</td>
+      <td>フォルダ全体を渡す</td>
+      <td>1ファイルずつ細かく指定</td>
+    </tr>
+    <tr>
+      <td>ゴールを伝える</td>
+      <td>手順を細かく指定</td>
     </tr>
   </tbody>
 </table>
 
-<div class="callout callout-tip">
-  <div class="callout-title">💡 上級者のフォルダ構成例</div>
-  <pre><code>~/Workspace/
-├── clients/
-│   ├── A社/
-│   │   ├── meetings/
-│   │   ├── proposals/
-│   │   └── 01_overview.md
-│   └── B社/
-├── projects/
-│   ├── new-website/
-│   └── crm-migration/
-└── personal/
-    └── memo/</code></pre>
-  <p>整理されたフォルダはAIにとっても扱いやすい。混沌としたフォルダは、まずAI自身に整理してもらうところから始めるのが正解です。</p>
-</div>
+<h3>確認モードの設定</h3>
 
-<h3>新しいフォルダを開く方法</h3>
-
-<ol class="steps">
-  <li>
-    <div class="step-title">メニューから開く</div>
-    <p>メニューバーの <code>File</code> → <code>Open Folder</code>（または <code>Open Project</code>）</p>
-  </li>
-  <li>
-    <div class="step-title">フォルダ選択</div>
-    <p>普段使っているフォルダを選択 → 「開く」</p>
-  </li>
-  <li>
-    <div class="step-title">完了</div>
-    <p>左側にフォルダの中身が表示されます。これでAIがこのフォルダ全体を把握しました。</p>
-  </li>
-</ol>
-
-<h2 id="confirm">3-6. 確認モードの設定（重要）</h2>
-
-<p>AIが作業する際、毎回「これやっていい？」と聞いてくる頻度を設定できます。</p>
-
-<h3>4つのモード</h3>
+<p>AIが操作する際、毎回「これやっていい?」と聞いてくる頻度を設定できます。</p>
 
 <table>
   <thead>
     <tr>
       <th>モード</th>
       <th>動作</th>
-      <th>速度</th>
       <th>向いている人</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Ask Every Time</strong>（毎回確認）</td>
-      <td>1操作ごとに「やっていい？」</td>
-      <td>遅い</td>
+      <td><strong>毎回確認</strong></td>
+      <td>1操作ごとに確認</td>
       <td>慎重派・初心者</td>
     </tr>
     <tr>
-      <td><strong>Use Allow List</strong></td>
-      <td>登録した操作だけ自動実行</td>
-      <td>中</td>
+      <td><strong>許可リスト</strong></td>
+      <td>登録した操作だけ自動</td>
       <td>中級者</td>
     </tr>
     <tr>
-      <td><strong>Run Everything</strong>（全部実行）</td>
-      <td>確認なしで全部やる</td>
-      <td>速い</td>
-      <td>上級者・本気で使う人</td>
-    </tr>
-    <tr>
-      <td>カスタム</td>
-      <td>個別設定</td>
-      <td>−</td>
-      <td>こだわり派</td>
+      <td><strong>すべて自動</strong></td>
+      <td>確認なしで全部実行</td>
+      <td>慣れた人・速度重視</td>
     </tr>
   </tbody>
 </table>
 
-<h3>推奨設定（段階別）</h3>
-
-<div class="timeline">
-  <div class="timeline-item">
-    <div class="timeline-phase">1週目</div>
-    <div class="timeline-title">Ask Every Time</div>
-    <div class="timeline-desc">何が起きているかを理解する。AIの動作に慣れる。</div>
-  </div>
-  <div class="timeline-item">
-    <div class="timeline-phase">2〜4週目</div>
-    <div class="timeline-title">Use Allow List</div>
-    <div class="timeline-desc">よく使う操作（read_file、ls等）は自動化、危険な操作（delete）は確認。</div>
-  </div>
-  <div class="timeline-item">
-    <div class="timeline-phase">慣れたら</div>
-    <div class="timeline-title">Run Everything</div>
-    <div class="timeline-desc">確認なし。速度10倍。バックアップさえ取っていれば安全。</div>
-  </div>
-</div>
-
 <div class="callout callout-warning">
-  <div class="callout-title">⚠️ Run Everythingの覚悟</div>
-  <p>「削除されてもいい」と腹をくくれる人だけRun Everythingにしてください。<strong>大事なファイルはバックアップを取ってから</strong>。Time Machine（Mac）やGoogleドライブの自動バックアップを推奨します。</p>
+  <div class="callout-title">⚠️ 「すべて自動」の覚悟</div>
+  <p>「削除されてもいい」と腹をくくれる人だけ「すべて自動」にしてください。<strong>大事なファイルはバックアップを取ってから</strong>。Time Machine（Mac）やGoogleドライブの自動バックアップを推奨します。</p>
 </div>
 
-<h3>設定の変更方法</h3>
+<h2 id="code">3-4. ⚡ Codeモードの基本</h2>
 
-<ol class="steps">
-  <li>
-    <div class="step-title">チャット欄下部のドロップダウンを開く</div>
-    <p>「Use Allow List」「Run Everything」などのメニューが表示されます。</p>
-  </li>
-  <li>
-    <div class="step-title">希望のモードを選択</div>
-    <p>選んだモードがそのチャットセッションに適用されます。</p>
-  </li>
-</ol>
+<p>Claude Codeの機能をDesktop Appから呼び出すモード。並列処理や大規模な作業に向いています。</p>
 
-<h2 id="drag">3-7. ファイルのドラッグ＆スクショ貼り付け</h2>
-
-<p>AIに情報を渡す方法は2種類。場面で使い分けます。</p>
-
-<h3>方法1：ファイルをドラッグ＆ドロップ</h3>
-
-<ol class="steps">
-  <li>
-    <div class="step-title">フォルダ一覧を開く</div>
-    <p><kbd>Cmd</kbd>+<kbd>B</kbd> でフォルダ一覧表示</p>
-  </li>
-  <li>
-    <div class="step-title">ファイルをドラッグ</div>
-    <p>渡したいファイルをチャット欄にドラッグ。</p>
-    <p>または、フォルダごと渡したい場合はフォルダをドラッグ。</p>
-  </li>
-  <li>
-    <div class="step-title">指示を書く</div>
-    <p>「このファイルの内容を要約して」「このフォルダ全部を分析して」など。</p>
-  </li>
-</ol>
-
-<h3>方法2：スクリーンショットを貼り付け</h3>
-
-<ol class="steps">
-  <li>
-    <div class="step-title">スクショを取る</div>
-    <ul>
-      <li><strong>Mac：</strong> <kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>4</kbd> で範囲スクショ</li>
-      <li><strong>Win：</strong> <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> で範囲スクショ</li>
-    </ul>
-    <p>自動でクリップボードにコピーされる。</p>
-  </li>
-  <li>
-    <div class="step-title">チャット欄に貼り付け</div>
-    <p>チャット欄をクリックしてカーソルを置き、<kbd>Cmd</kbd>+<kbd>V</kbd>（Win: <kbd>Ctrl</kbd>+<kbd>V</kbd>）で貼り付け。</p>
-  </li>
-  <li>
-    <div class="step-title">指示を書く</div>
-    <p>「この画面、どう操作すればいい？」「このエラー、どうすれば？」など。</p>
-  </li>
-</ol>
-
-<div class="callout callout-tip">
-  <div class="callout-title">💡 エラーが出たらスクショで送る</div>
-  <p>これが鉄則。文字でコピーするより、<strong>画面ごとスクショ</strong>を送った方が、AIが状況を正確に把握してくれます。</p>
-</div>
-
-<h2 id="mode">3-8. オートモードと特定モデルの使い分け</h2>
-
-<p>Cursorには「オート」モードと「個別モデル指定」モードがあります。</p>
-
-<h3>オートモード（推奨）</h3>
+<h3>使うシーン</h3>
 
 <ul>
-  <li>Cursorが自動で最適なAIを選んでくれる</li>
-  <li>裏側ではClaude Sonnetなどが使われている</li>
-  <li><strong>有料プランなら基本的に無制限</strong></li>
+  <li>10件以上のタスクを同時並行で処理したい</li>
+  <li>大量のファイルを一気に処理する</li>
+  <li>システム開発・スクリプト作成</li>
+  <li>長時間かかる調査・分析</li>
 </ul>
 
-<h3>個別モデル指定モード</h3>
+<h3>基本操作</h3>
 
-<ul>
-  <li>「Claude Sonnet 4.5」「GPT-4」など、特定のAIを選ぶ</li>
-  <li>20ドル分のクォータを消費する</li>
-  <li><strong>用途が明確な時だけ使う</strong>（例：画像生成にGPT、コード生成にClaude）</li>
-</ul>
+<ol class="steps">
+  <li>
+    <div class="step-title">Codeモードに切り替え</div>
+    <p>画面上部の「Code」をクリック</p>
+  </li>
+  <li>
+    <div class="step-title">作業フォルダを指定</div>
+    <p>「Open Folder」ボタンで作業対象のフォルダを開く</p>
+  </li>
+  <li>
+    <div class="step-title">指示を出す</div>
+    <pre><code>このフォルダの全PDF（100個）から、
+それぞれの要約を作成して、
+要約フォルダに保存してください</code></pre>
+    <p>Claudeが裏側で並列処理。Workモードよりずっと速く完了します。</p>
+  </li>
+</ol>
 
-<div class="callout callout-tip">
-  <div class="callout-title">💡 90%はオートでOK</div>
-  <p>業務利用ではオートモードが正解。月$20プランで実質無制限に使えます。「このタスクは絶対Claude」みたいなこだわりがある時だけ個別指定。</p>
+<div class="callout callout-info">
+  <div class="callout-title">📍 まずはWorkで十分</div>
+  <p>Codeモードは「Workで処理が遅い」「もっと並列で動かしたい」と感じてから使えばOK。<strong>初心者は最初の1ヶ月、Workだけで十分</strong>です。</p>
 </div>
 
-<h2 id="first-task">3-9. 最初に試す：フォルダ整理</h2>
+<h2 id="projects">3-5. Projects機能：仕事をテンプレ化</h2>
+
+<p>Projectsは、Desktop Appの中で<strong>「特定の仕事専用のスペース」</strong>を作る機能です。</p>
+
+<h3>こんな業務に向く</h3>
+
+<ul>
+  <li>毎週やる週次レポート</li>
+  <li>クライアントごとの作業</li>
+  <li>定型的な議事録作成</li>
+  <li>マーケティング記事のシリーズ化</li>
+</ul>
+
+<h3>Projectの作り方</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">「Projects」タブを開く</div>
+    <p>左サイドバーから「Projects」をクリック</p>
+  </li>
+  <li>
+    <div class="step-title">「+ New Project」をクリック</div>
+    <p>名前を入力（例：「週次レポート作成」）</p>
+  </li>
+  <li>
+    <div class="step-title">プロジェクトの「説明」と「指示」を設定</div>
+    <pre><code>このプロジェクトでは、以下のタスクを毎週実行します：
+
+1. data/sales/ フォルダから前週の売上データ取得
+2. report_template.docx をベースに項目を埋める
+3. 出力先：reports/YYYY-MM-DD/
+4. ファイル名：「週次報告_YYYY-MM-DD.docx」
+
+私の役職：営業部長
+出力フォーマット：日本語、敬語、簡潔に</code></pre>
+  </li>
+  <li>
+    <div class="step-title">関連ファイルをアップロード</div>
+    <p>テンプレートファイル、過去の成果物、参考資料などをProjectsに保存</p>
+  </li>
+  <li>
+    <div class="step-title">使う時は「実行」と打つだけ</div>
+    <pre><code>今週の週次レポートを作成して</code></pre>
+    <p>Claudeが Projects 内のテンプレと指示を覚えているので、毎回ゼロから説明する必要なし。</p>
+  </li>
+</ol>
+
+<div class="callout callout-success">
+  <div class="callout-title">🎯 Projects＝Skills化</div>
+  <p>従来「Skills」と呼ばれていた仕組みが、Desktop Appでは「Projects」として分かりやすくなりました。<strong>業務単位でProjectsを作る</strong>のがプロの使い方です。</p>
+</div>
+
+<h2 id="artifacts">3-6. Artifacts：成果物を視覚化</h2>
+
+<p>Artifactsは、Claudeが作った成果物（コード、ドキュメント、HTML、表など）を<strong>右側のパネルで視覚的に表示</strong>する機能。</p>
+
+<h3>Artifactsで生成できるもの</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>タイプ</th>
+      <th>例</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HTML / Webページ</td>
+      <td>LP、スライド、レポート画面</td>
+    </tr>
+    <tr>
+      <td>Markdown文書</td>
+      <td>議事録、提案書、記事</td>
+    </tr>
+    <tr>
+      <td>表（Excel/CSV）</td>
+      <td>集計表、顧客リスト</td>
+    </tr>
+    <tr>
+      <td>SVG / 図</td>
+      <td>フローチャート、組織図</td>
+    </tr>
+    <tr>
+      <td>コード</td>
+      <td>業務スクリプト、自動化ツール</td>
+    </tr>
+    <tr>
+      <td>React アプリ</td>
+      <td>動くプロトタイプ</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>使い方の例</h3>
+
+<pre><code>シンプルな顧客リストのExcelテンプレートを作って。
+列：会社名、担当者、電話、メール、最終接触日、ステータス。
+20行のサンプルデータ込み。</code></pre>
+
+<p>右側パネルにそのまま開けるExcelファイルが生成 → ダウンロードボタンで保存可能。</p>
+
+<h2 id="shortcuts">3-7. 必ず覚える3つのショートカット</h2>
+
+<div class="shortcut-grid">
+  <div class="shortcut-card">
+    <div class="shortcut-keys">
+      <kbd>Cmd/Ctrl</kbd>
+      <span class="shortcut-plus">+</span>
+      <kbd>N</kbd>
+    </div>
+    <div class="shortcut-name">新しいチャット</div>
+    <div class="shortcut-desc">話題が変わったら</div>
+  </div>
+  <div class="shortcut-card">
+    <div class="shortcut-keys">
+      <kbd>Cmd/Ctrl</kbd>
+      <span class="shortcut-plus">+</span>
+      <kbd>K</kbd>
+    </div>
+    <div class="shortcut-name">クイック検索</div>
+    <div class="shortcut-desc">過去の会話を探す</div>
+  </div>
+  <div class="shortcut-card">
+    <div class="shortcut-keys">
+      <kbd>Shift</kbd>
+      <span class="shortcut-plus">+</span>
+      <kbd>Enter</kbd>
+    </div>
+    <div class="shortcut-name">改行</div>
+    <div class="shortcut-desc">複数行入力したい時</div>
+  </div>
+</div>
+
+<h2 id="first-task">3-8. 最初に試す：フォルダ整理</h2>
 
 <p>セットアップが完了したら、必ず最初にやってほしいタスクです。</p>
 
@@ -496,22 +476,27 @@
 
 <ol class="steps">
   <li>
-    <div class="step-title">Downloadsフォルダを開く</div>
-    <p>普段ダウンロードフォルダがゴチャゴチャしている方は、このフォルダで試すのが効果的。Cursorで <code>File</code> → <code>Open Folder</code> → Downloadsを選択。</p>
+    <div class="step-title">Workモードを開く</div>
+    <p>画面上の「Work」をクリック</p>
   </li>
   <li>
-    <div class="step-title">チャットを開いて指示</div>
-    <p><kbd>Cmd</kbd>+<kbd>L</kbd> でチャット欄を開き、以下を貼り付け：</p>
+    <div class="step-title">Downloadsフォルダをドラッグ</div>
+    <p>FinderまたはエクスプローラーからWorkスペースに直接ドラッグ&ドロップ。</p>
+  </li>
+  <li>
+    <div class="step-title">指示を出す</div>
     <pre><code>このフォルダの中身を整理して、
-類似ファイルをまとめてサブフォルダに分類してください。
-- 画像は images/ に
+類似ファイルをサブフォルダに分類してください。
+
+- 画像（jpg/png/heic）は images/ に
 - PDFは documents/ に
-- ZIPなどの圧縮ファイルは archives/ に
-- 1ヶ月以上前のファイルは archive_old/ に</code></pre>
+- Excelは documents/excel/ に
+- 圧縮ファイルは archives/ に
+- 1ヶ月以上前のファイルは _old/ に</code></pre>
   </li>
   <li>
-    <div class="step-title">Continueをクリック</div>
-    <p>AIが「これやっていい？」と聞いたら「Continue」。</p>
+    <div class="step-title">「許可」をクリック</div>
+    <p>Claudeが「これやっていい?」と聞いたら「Allow」または「許可」</p>
   </li>
   <li>
     <div class="step-title">結果を確認</div>
@@ -528,7 +513,7 @@
 
 <details>
   <summary>AIが何もしてくれない</summary>
-  <p>「Continue」ボタンを見落としているかも。チャット欄の下部を確認してください。</p>
+  <p>「Allow（許可）」または「Continue」ボタンを見落としているかも。チャット欄の上下を確認してください。</p>
 </details>
 
 <details>
@@ -541,26 +526,26 @@
   <p>AIに「もう一度やり直して、〇〇は△△に分類して」と追加指示すれば修正されます。AIは指示を覚えているので、対話で改善できる。</p>
 </details>
 
-<h2 id="summary">3-10. この章のまとめ</h2>
+<h2 id="summary">3-9. この章のまとめ</h2>
 
 <ul class="checklist">
-  <li>3つのショートカットを覚えた（<kbd>Cmd+L</kbd>, <kbd>Cmd+J</kbd>, <kbd>Cmd+B</kbd>）</li>
-  <li>フォルダ単位でAIに仕事をさせる発想を理解した</li>
-  <li>確認モード（Ask Every Time / Run Everything等）を理解した</li>
-  <li>ファイルのドラッグ・スクショ貼り付けができる</li>
-  <li>オートモードと個別モデルの使い分けを理解した</li>
+  <li>3つのモード（Chat / Work / Code）の使い分けを理解した</li>
+  <li>Workモードでフォルダをドラッグ&ドロップできる</li>
+  <li>Projects機能で業務をテンプレ化できることを知った</li>
+  <li>Artifactsで成果物が視覚化されることを知った</li>
+  <li>3つの基本ショートカットを覚えた</li>
   <li>初めての「フォルダ整理」タスクを実行した</li>
 </ul>
 
 <div class="callout callout-info">
   <div class="callout-title">📚 ここまでの所要時間</div>
-  <p>第1章〜第3章までで、所要時間は約75分。これでAIを使うための<strong>すべての基礎</strong>が完了しています。次章からは、実際に業務をAIに任せる15の具体例を見ていきます。</p>
+  <p>第1章〜第3章までで、所要時間は約75分。これでClaudeを使うための<strong>すべての基礎</strong>が完了しています。次章からは、実際に業務をAIに任せる15の具体例を見ていきます。</p>
 </div>
 
 <div class="chapter-nav">
   <a href="chapter-2.html" class="chapter-nav-item">
     <div class="chapter-nav-label">← 前の章</div>
-    <div class="chapter-nav-title">第2章 セットアップ編</div>
+    <div class="chapter-nav-title">第2章 セットアップ</div>
   </a>
   <a href="chapter-4.html" class="chapter-nav-item next">
     <div class="chapter-nav-label">次の章 →</div>
@@ -569,7 +554,7 @@
 </div>
 
 <div class="footer">
-  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+  <p>© 2026 エイムハイ株式会社 / Claude Academy</p>
 </div>
 
 </main>

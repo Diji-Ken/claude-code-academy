@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>第1章 AIツールの全体像 | Claude Code Academy</title>
+<title>第1章 Claudeの全体像 | Claude Academy</title>
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='42' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECLA%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 <div class="progress-bar"></div>
@@ -15,10 +15,10 @@
 
 <aside class="sidebar">
   <div class="sidebar-header">
-    <div class="sidebar-logo">CC</div>
+    <div class="sidebar-logo">CL</div>
     <div>
-      <div class="sidebar-title">Claude Code Academy</div>
-      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+      <div class="sidebar-title">Claude Academy</div>
+      <div class="sidebar-subtitle">Desktop AppでAIを仕事に</div>
     </div>
   </div>
   <div class="search-box">
@@ -34,9 +34,9 @@
   <div class="nav-section">
     <div class="nav-section-title">基礎編</div>
     <ul class="nav-list">
-      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
-      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
-      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>Claudeの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>Chat/Work/Codeの基本</a></li>
     </ul>
   </div>
   <div class="nav-section">
@@ -75,9 +75,9 @@
   <div class="breadcrumb">
     <a href="index.html">ホーム</a> <span>›</span> <span>基礎編</span> <span>›</span> <span>第1章</span>
   </div>
-  <h1>第1章：AIツールの全体像</h1>
+  <h1>第1章：Claudeの全体像</h1>
   <p style="font-size: 1.1rem; color: var(--text-light);">
-    Claude Code・Cursor・ChatGPTの違いと使い分け。なぜ今「AIで仕事を任せる」時代なのかを15分で理解する。
+    Claude Desktop App / ChatGPT / Cursorの違い。なぜ今、Desktop Appが最強なのかを15分で理解する。
   </p>
   <div class="meta">
     <div class="meta-item">📖 読了：約20分</div>
@@ -89,30 +89,29 @@
 <div class="toc">
   <div class="toc-title">この章の目次</div>
   <ul class="toc-list">
-    <li><a href="#why">1-1. なぜ今、AIツールなのか</a></li>
-    <li><a href="#timeline">1-2. AIの「使えない時代」と「使える時代」の境界線</a></li>
-    <li><a href="#mindset">1-3. 重要な発想転換：プロンプトより情報</a></li>
-    <li><a href="#tools">1-4. 3つの主要ツールと使い分け</a></li>
-    <li><a href="#cursor-vs-cc">1-5. Claude Code と Cursor は「別の場所」で動く</a></li>
-    <li><a href="#route">1-6. このマニュアルでの推奨ルート</a></li>
-    <li><a href="#summary">1-7. この章のまとめ</a></li>
+    <li><a href="#why">1-1. なぜ今、Claude Desktop Appなのか</a></li>
+    <li><a href="#timeline">1-2. AIの「使えない時代」と「使える時代」</a></li>
+    <li><a href="#three-modes">1-3. Desktop Appの3モード（Chat/Work/Code）</a></li>
+    <li><a href="#mindset">1-4. 重要な発想転換：プロンプトより情報</a></li>
+    <li><a href="#tools">1-5. 主要AIツールと使い分け</a></li>
+    <li><a href="#why-desktop">1-6. なぜターミナル不要になったのか</a></li>
+    <li><a href="#route">1-7. このマニュアルでの推奨ルート</a></li>
+    <li><a href="#summary">1-8. この章のまとめ</a></li>
   </ul>
 </div>
 
-<h2 id="why">1-1. なぜ今、AIツールなのか</h2>
+<h2 id="why">1-1. なぜ今、Claude Desktop Appなのか</h2>
 
-<p>2022年11月にChatGPTが登場してから3年半。多くの方が一度はAIを試したものの、「思ったほど使えなかった」という経験をお持ちではないでしょうか。</p>
+<p>2025年12月のClaude Opus 4.5公開、そして2026年に入ってからの**Claude Desktop Appの大幅進化**により、AIは「ターミナルを開いて操作する開発者向けツール」から「<strong>普通のアプリと同じ感覚で使える業務ツール</strong>」へ生まれ変わりました。</p>
 
-<p>その印象、<strong>2025年11月までは正しかったのです。</strong></p>
+<p>これまで「ターミナルが怖い」「コマンドが分からない」と挫折していた方でも、<strong>Claude Desktop Appなら30分で使える状態</strong>になります。</p>
 
-<p>しかし、<strong>2025年12月以降、AIは別物に進化しました。</strong> 業務レベルで使える精度に達し、「使う側」と「使わない側」で生産性が10倍違う時代に突入しました。</p>
-
-<div class="callout callout-warning">
-  <div class="callout-title">⚠️ よくある誤解</div>
-  <p>「ChatGPTを試したけど、不自然な文章で使えなかった」── これは2025年11月までの話です。今のAIは、ファイルを丸ごと渡せば、人間が確認するだけで済むレベルの仕事をしてくれます。</p>
+<div class="callout callout-tip">
+  <div class="callout-title">💡 このマニュアルの方針転換</div>
+  <p>2ヶ月前まではCursor + Claude Code（ターミナル）の組み合わせを推奨していました。しかしDesktop Appの進化により、<strong>多くのユーザーにとってDesktop Appだけで十分</strong>な時代になりました。本サイトはDesktop App中心に再設計されています。</p>
 </div>
 
-<h2 id="timeline">1-2. AIの「使えない時代」と「使える時代」の境界線</h2>
+<h2 id="timeline">1-2. AIの「使えない時代」と「使える時代」</h2>
 
 <h3>2025年11月までのAI（旧世代）</h3>
 
@@ -120,24 +119,103 @@
   <li>文章を書いてもらっても不自然で使い物にならない</li>
   <li>「いい指示（プロンプト）を考える専門家」が必要だった</li>
   <li>期待して触ったが結局手動に戻った人が多い</li>
-  <li>YouTubeやXで「いいプロンプトを書きましょう」という発信が大量にあった</li>
 </ul>
 
 <h3>2025年12月以降のAI（現世代）</h3>
 
 <ul>
-  <li><strong>Claude Opus 4.5</strong> の公開で精度が一気に上がった</li>
-  <li>Cursor・Claude Codeなどの開発者向けツールが、一般業務でも実用レベルに</li>
+  <li><strong>Claude Opus 4.5</strong>の公開で精度が一気に上がった</li>
+  <li>Claude Desktop Appが Chat / Work / Code の3モードに拡張</li>
   <li>「いい情報（ファイル・フォルダ）を渡せば」高品質な仕事をする</li>
-  <li>並列処理（10個同時に作業させる）が普通に</li>
+  <li>並列処理・大規模処理もDesktop App上から可能に</li>
 </ul>
 
-<div class="callout callout-tip">
-  <div class="callout-title">💡 重要なメッセージ</div>
-  <p>過去にAIを試して「微妙だった」と感じた人ほど、<span class="highlight">今こそ試す価値があります</span>。あなたの当時の失望は正しかったのです。が、AIはあれから別物に進化しています。</p>
+<div class="callout callout-warning">
+  <div class="callout-title">⚠️ よくある誤解</div>
+  <p>「ChatGPTを試したけど不自然な文章で使えなかった」── これは2025年11月までの話です。今のClaudeは、ファイルを丸ごと渡せば、人間が確認するだけで済むレベルの仕事をしてくれます。</p>
 </div>
 
-<h2 id="mindset">1-3. 重要な発想転換：プロンプトより情報</h2>
+<h2 id="three-modes">1-3. Desktop Appの3モード（Chat/Work/Code）</h2>
+
+<p>Claude Desktop Appの中核は、用途に応じて切り替えられる3つのモードです。</p>
+
+<div class="card-grid">
+  <div class="card">
+    <div class="card-num">💬</div>
+    <div class="card-title">Chat（チャット）</div>
+    <div class="card-desc">
+      <strong>普段使い・調べ物・壁打ち。</strong><br>
+      ChatGPTのように質問・会話できる、最も使う基本モード。<br>
+      文章作成、アイデア出し、要約、翻訳、調査などを担当。
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-num">📂</div>
+    <div class="card-title">Work（ワーク）</div>
+    <div class="card-desc">
+      <strong>業務自動化の本命モード。</strong><br>
+      フォルダ・ファイルをドラッグして、PC内の業務を自動化。<br>
+      Excel集計、PDF抽出、議事録整形、請求書発行などを担当。
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-num">⚡</div>
+    <div class="card-title">Code（コード）</div>
+    <div class="card-desc">
+      <strong>並列処理・大規模作業。</strong><br>
+      Claude Codeの機能をDesktop Appから呼び出せる。<br>
+      ターミナル不要で、複数案件の同時処理や開発作業を担当。
+    </div>
+  </div>
+</div>
+
+<h3>3モードの使い分け早見表</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>やりたいこと</th>
+      <th>使うモード</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>「○○について教えて」と聞きたい</td>
+      <td>💬 Chat</td>
+    </tr>
+    <tr>
+      <td>記事の下書き、メール文面を作りたい</td>
+      <td>💬 Chat</td>
+    </tr>
+    <tr>
+      <td>このフォルダのファイルを整理して</td>
+      <td>📂 Work</td>
+    </tr>
+    <tr>
+      <td>このExcelを集計して</td>
+      <td>📂 Work</td>
+    </tr>
+    <tr>
+      <td>議事録メモから整った議事録を作って</td>
+      <td>📂 Work</td>
+    </tr>
+    <tr>
+      <td>10件の案件を同時並行で処理したい</td>
+      <td>⚡ Code</td>
+    </tr>
+    <tr>
+      <td>システム開発をしたい</td>
+      <td>⚡ Code</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="callout callout-info">
+  <div class="callout-title">📍 90%は Chat と Work で済む</div>
+  <p>業務利用では <strong>Chat と Work の2モードで十分</strong>。Codeは「もっとパワーが欲しい」と感じてから触ればOK。最初から全部覚えようとしないでください。</p>
+</div>
+
+<h2 id="mindset">1-4. 重要な発想転換：プロンプトより情報</h2>
 
 <p>AIを使いこなす上で、最も大事なマインドセットの転換です。</p>
 
@@ -151,23 +229,19 @@
   <tbody>
     <tr>
       <td>プロンプト（指示文）を磨く</td>
-      <td>ファイルやフォルダを丸ごと渡す</td>
+      <td>ファイル・フォルダを丸ごと渡す</td>
     </tr>
     <tr>
       <td>ChatGPTの画面で1問1答</td>
-      <td>AIにPCを見てもらって作業させる</td>
+      <td>Desktop AppのWorkでPC内の業務を自動化</td>
     </tr>
     <tr>
       <td>1個ずつ手動で確認</td>
-      <td>並列でAIに作業させ、人は確認だけ</td>
+      <td>並列で複数作業させ、人は確認だけ</td>
     </tr>
     <tr>
       <td>「いいプロンプトの書き方」を学ぶ</td>
       <td>「いい情報の渡し方」を学ぶ</td>
-    </tr>
-    <tr>
-      <td>AIに知識を入れる</td>
-      <td>自社のファイルを読ませる</td>
     </tr>
   </tbody>
 </table>
@@ -175,82 +249,74 @@
 <h3>具体例で理解する</h3>
 
 <details>
-  <summary>例1：マーケティング会社でブログ記事を書く場合</summary>
-  <p><strong>古いやり方：</strong></p>
+  <summary>例1：ブログ記事を書く場合</summary>
+  <p><strong>古いやり方（Chat）：</strong></p>
   <pre><code>あなたはプロのコピーライターです。SEOを意識し、
 ペルソナは40代女性、悩みは…（中略、500文字のプロンプト）</code></pre>
-  <p><strong>新しいやり方：</strong></p>
-  <pre><code>brand_guideline.pdf と past_articles/ フォルダ全部を読んで、
+  <p><strong>新しいやり方（Work）：</strong></p>
+  <pre><code>brand_guideline.pdf と past_articles/ フォルダ全部を
+このWorkスペースに追加。
 類似の品質で「○○」というテーマで記事を書いて</code></pre>
-  <p>ブランドガイドラインと過去記事を渡すだけ。AIが自社のトーンを学習して書いてくれる。</p>
+  <p>ブランドガイドラインと過去記事を渡すだけ。Claudeが自社のトーンを学習して書いてくれる。</p>
 </details>
 
 <details>
-  <summary>例2：保険代理店で見積書を作る場合</summary>
+  <summary>例2：見積書を作る場合</summary>
   <p><strong>古いやり方：</strong></p>
   <pre><code>あなたは保険のプロです。以下の条件で見積もりを作成してください…
 （条件をすべて手で書く、計算式も伝える）</code></pre>
-  <p><strong>新しいやり方：</strong></p>
-  <pre><code>insurance_rules/ フォルダの規定に基づいて、
-client_data.xlsx の顧客向け見積書を作成して</code></pre>
-  <p>規定集と顧客データを渡すだけ。AIが規定を読んで計算してくれる。</p>
+  <p><strong>新しいやり方（Work）：</strong></p>
+  <pre><code>insurance_rules/ フォルダの規定と client_data.xlsx を
+このWorkスペースに追加。
+顧客向け見積書を作成して</code></pre>
+  <p>規定集と顧客データを渡すだけ。Claudeが規定を読んで計算してくれる。</p>
 </details>
 
-<details>
-  <summary>例3：法律事務所で契約書をチェックする場合</summary>
-  <p><strong>古いやり方：</strong></p>
-  <pre><code>契約書のチェックポイントを以下の観点で…（チェック項目を全部書く）</code></pre>
-  <p><strong>新しいやり方：</strong></p>
-  <pre><code>past_contracts/ にある過去の契約書とそのレビューコメントを参考に、
-new_contract.pdf をチェックして</code></pre>
-  <p>過去事例を渡すだけ。AIが事務所の判断基準を学習する。</p>
-</details>
-
-<h2 id="tools">1-4. 3つの主要ツールと使い分け</h2>
+<h2 id="tools">1-5. 主要AIツールと使い分け</h2>
 
 <p>業務でAIを使う上で、知っておくべきツールは3つです。</p>
 
 <div class="card-grid">
   <div class="card">
     <div class="card-num">A</div>
-    <div class="card-title">Cursor</div>
+    <div class="card-title">Claude Desktop App<br><span style="font-size:0.75rem;color:var(--accent);">★本サイトの主役</span></div>
     <div class="card-desc">
-      <strong>AIが入ったエディタ。</strong>フォルダの中を見ながらチャットで指示できる。<br>
-      <strong>料金：</strong>無料 / Pro $20<br>
-      <strong>向いている人：</strong>初心者・PC操作中心
+      <strong>Chat / Work / Code の3モード</strong>を持つ統合アプリ。<br>
+      <strong>料金：</strong>Free / Pro $20 / Max $100 / Max $200<br>
+      <strong>向いている人：</strong>初心者〜本格運用まで全員
     </div>
     <div class="tags">
-      <span class="tag">エディタ</span>
-      <span class="tag">初心者向け</span>
-      <span class="tag">$20</span>
+      <span class="tag">統合アプリ</span>
+      <span class="tag">ターミナル不要</span>
+      <span class="tag">$20〜</span>
     </div>
   </div>
   <div class="card">
     <div class="card-num">B</div>
-    <div class="card-title">Claude Code</div>
+    <div class="card-title">ChatGPT</div>
     <div class="card-desc">
-      <strong>ターミナルから動くAI。</strong>複数並列処理が得意。<br>
-      <strong>料金：</strong>$100 / $200プラン<br>
-      <strong>向いている人：</strong>中級者・自動化したい人
+      <strong>ブラウザで使えるAI。</strong>画像生成（GPT Image 2）が圧倒的に強い。<br>
+      <strong>料金：</strong>Plus $20 / Pro $200<br>
+      <strong>向いている人：</strong>画像生成・調査用途
     </div>
     <div class="tags">
-      <span class="tag">ターミナル</span>
-      <span class="tag">並列処理</span>
-      <span class="tag">$100〜</span>
+      <span class="tag">画像生成</span>
+      <span class="tag">調査</span>
+      <span class="tag">$20〜</span>
     </div>
   </div>
   <div class="card">
     <div class="card-num">C</div>
-    <div class="card-title">ChatGPT</div>
+    <div class="card-title">Cursor</div>
     <div class="card-desc">
-      <strong>ブラウザで使えるAI。</strong>画像生成・調査が強い。<br>
-      <strong>料金：</strong>Plus $20 / Pro $200<br>
-      <strong>向いている人：</strong>文章・画像・調査
+      <strong>AI内蔵エディタ。</strong>開発者向け。<br>
+      <strong>料金：</strong>Free / Pro $20<br>
+      <strong>向いている人：</strong>本格的にコーディングする人のみ
     </div>
     <div class="tags">
-      <span class="tag">ブラウザ</span>
-      <span class="tag">画像生成</span>
-      <span class="tag">$20〜</span>
+      <span class="tag">開発者向け</span>
+      <span class="tag">エディタ</span>
+      <span class="tag">$20</span>
     </div>
   </div>
 </div>
@@ -261,141 +327,163 @@ new_contract.pdf をチェックして</code></pre>
   <thead>
     <tr>
       <th>項目</th>
-      <th>Cursor</th>
-      <th>Claude Code</th>
+      <th>Claude Desktop App</th>
       <th>ChatGPT</th>
+      <th>Cursor</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>使う場所</td>
       <td>専用アプリ</td>
-      <td>ターミナル</td>
       <td>ブラウザ</td>
+      <td>専用アプリ</td>
     </tr>
     <tr>
       <td>PCの中を見る</td>
-      <td>○ 得意</td>
-      <td>◎ 最も得意</td>
+      <td>◎ Workモードで得意</td>
       <td>△ 限定的</td>
+      <td>○ フォルダ単位</td>
     </tr>
     <tr>
       <td>画像生成</td>
-      <td>×</td>
-      <td>×</td>
+      <td>△ Imagineで対応</td>
       <td>◎ GPT Image 2</td>
+      <td>×</td>
     </tr>
     <tr>
       <td>Web調査</td>
-      <td>○</td>
-      <td>○</td>
+      <td>◎ 検索内蔵</td>
       <td>◎ 検索機能</td>
+      <td>○</td>
     </tr>
     <tr>
       <td>並列処理</td>
-      <td>△ 1〜2個</td>
-      <td>◎ 4〜8個同時</td>
-      <td>△ 1個ずつ</td>
+      <td>◎ Codeモードで対応</td>
+      <td>△</td>
+      <td>△</td>
     </tr>
     <tr>
       <td>初心者の使いやすさ</td>
+      <td>◎ ターミナル不要</td>
       <td>◎</td>
+      <td>○</td>
+    </tr>
+    <tr>
+      <td>業務統合</td>
+      <td>◎ Projects機能</td>
+      <td>○ Custom GPT</td>
       <td>△</td>
-      <td>◎</td>
     </tr>
   </tbody>
 </table>
 
-<h2 id="cursor-vs-cc">1-5. Claude Code と Cursor は「別の場所」で動く</h2>
+<h2 id="why-desktop">1-6. なぜターミナル不要になったのか</h2>
 
-<p>ここを誤解している人が多いので、最初に整理します。</p>
+<p>かつてClaude Codeを使うには、ターミナル（黒い画面）を開いてコマンドを打つ必要がありました。これが多くの初心者の挫折ポイントでした。</p>
+
+<h3>2026年の進化</h3>
 
 <table>
   <thead>
     <tr>
-      <th>項目</th>
-      <th>Cursor</th>
-      <th>Claude Code</th>
+      <th>機能</th>
+      <th>従来（ターミナル必要）</th>
+      <th>今（Desktop App）</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>動く場所</td>
-      <td>アプリの中（VS Code風の画面）</td>
-      <td><strong>ターミナル</strong>の中</td>
+      <td>ファイル操作</td>
+      <td>コマンド入力</td>
+      <td>ドラッグ＆ドロップ</td>
     </tr>
     <tr>
-      <td>起動方法</td>
-      <td>アプリをダブルクリック</td>
-      <td>ターミナルで <code>claude</code> と入力</td>
+      <td>並列処理</td>
+      <td>ターミナル多重起動</td>
+      <td>Codeモードで自動</td>
     </tr>
     <tr>
-      <td>強み</td>
-      <td>画面が見やすい・初心者向け</td>
-      <td>並列処理・速い</td>
+      <td>システム連携</td>
+      <td>API キー設定が複雑</td>
+      <td>ボタン1つで連携</td>
     </tr>
     <tr>
-      <td>操作の感覚</td>
-      <td>エディタでチャット</td>
-      <td>コマンドラインで対話</td>
+      <td>Skills登録</td>
+      <td>手動でファイル作成</td>
+      <td>Projects機能で保存</td>
+    </tr>
+    <tr>
+      <td>結果の確認</td>
+      <td>テキストのみ</td>
+      <td>Artifactsで視覚化</td>
     </tr>
   </tbody>
 </table>
 
-<div class="callout callout-tip">
-  <div class="callout-title">💡 実は両方使える</div>
-  <p>Cursorのターミナルから <code>claude</code> と打てば、<strong>同じ画面でClaude Codeも動かせます</strong>。だから実は「Cursorに入る」=「Claude Codeへの入口」でもあるんです。最初はCursorだけで十分。</p>
+<div class="callout callout-success">
+  <div class="callout-title">🎯 結論</div>
+  <p>ターミナル/コマンドラインを学ぶ必要はもうありません。<strong>Claude Desktop Appだけで業務の95%はカバーできます</strong>。残り5%（特殊な開発作業）が必要になったらCursor等を追加すればOK。</p>
 </div>
 
-<h2 id="route">1-6. このマニュアルでの推奨ルート</h2>
+<h2 id="route">1-7. このマニュアルでの推奨ルート</h2>
 
 <p>いきなり全部触ろうとすると挫折します。段階的に進めるのが正解です。</p>
 
 <div class="timeline">
   <div class="timeline-item">
     <div class="timeline-phase">STEP 1 ─ 初日〜1週間</div>
-    <div class="timeline-title">Cursor 無料版で慣れる</div>
+    <div class="timeline-title">Claude Desktop App Free でChat体験</div>
     <div class="timeline-desc">
-      Cursorをインストールして、自分のフォルダの整理など簡単な作業をAIに任せる。「AIにPCを操作させる感覚」を掴む。<br>
+      Desktop Appをインストールして、Chatモードで普段の調べ物や文章作成に使う。「AIと対話する感覚」を掴む。<br>
       <strong>費用：</strong> 0円
     </div>
   </div>
   <div class="timeline-item">
-    <div class="timeline-phase">STEP 2 ─ 〜1ヶ月</div>
-    <div class="timeline-title">Cursor Pro（$20）にアップグレード</div>
+    <div class="timeline-phase">STEP 2 ─ 〜2週間</div>
+    <div class="timeline-title">Pro $20 ＋ Workモードで業務自動化</div>
     <div class="timeline-desc">
-      無料版の制限を感じ始めたらアップグレード。無制限になり、本格活用できる。業務の半分がAIに置き換わる。<br>
+      Pro（$20）にアップグレードしてWorkモードでフォルダ・ファイルを操作。Excel集計、PDF抽出、議事録整形などをAIに任せる。<br>
       <strong>費用：</strong> 月$20（約3,000円）
     </div>
   </div>
   <div class="timeline-item">
-    <div class="timeline-phase">STEP 3 ─ 業務本格活用</div>
-    <div class="timeline-title">Claude Code を併用 ＆ ChatGPT Pro</div>
+    <div class="timeline-phase">STEP 3 ─ 1ヶ月後</div>
+    <div class="timeline-title">Max $100 で本格活用</div>
     <div class="timeline-desc">
-      大量の業務をAIに任せたくなったら、Claude Code（並列処理）と ChatGPT Pro（画像生成・調査）を追加。1人で10人分の業務をこなせる体制に。<br>
-      <strong>費用：</strong> 月$300〜（約45,000円）
+      使用量が増えてきたらMax $100にアップグレード。Codeモードでの並列処理も活用し、業務の半分をAIに任せる。<br>
+      <strong>費用：</strong> 月$100（約15,000円）
+    </div>
+  </div>
+  <div class="timeline-item">
+    <div class="timeline-phase">STEP 4 ─ 必要に応じて</div>
+    <div class="timeline-title">ChatGPT Plus $20 を追加</div>
+    <div class="timeline-desc">
+      画像生成（GPT Image 2）が必要になったらChatGPT Plusも追加。<br>
+      <strong>合計：</strong> 月$120（約18,000円）
     </div>
   </div>
 </div>
 
 <div class="callout callout-error">
   <div class="callout-title">❌ よくある失敗</div>
-  <p><strong>最初からClaude Codeに飛びつかないでください。</strong> Cursorで「AIにPCを操作させる感覚」を掴んだ後の方が、Claude Codeは100倍使いやすくなります。逆順で挑戦すると、ターミナルが怖くて挫折する人が続出します。</p>
+  <p><strong>最初からターミナル/Cursorに飛びつかないでください。</strong> Claude Desktop Appの3モードに慣れてから、必要に応じて他ツールを追加するのが正解。逆順で挑戦すると挫折します。</p>
 </div>
 
-<h2 id="summary">1-7. この章のまとめ</h2>
+<h2 id="summary">1-8. この章のまとめ</h2>
 
 <ul class="checklist">
   <li>2025年11月までのAIと、12月以降のAIは別物。過去の失望を引きずらない</li>
+  <li>Claude Desktop Appの3モード（Chat/Work/Code）の役割を理解した</li>
   <li>「いいプロンプト」より「いい情報を渡す」発想に切り替える</li>
-  <li>主要ツールは3つ：Cursor（初心者向け）、Claude Code（並列処理）、ChatGPT（画像・調査）</li>
-  <li>段階的にレベルアップ：無料 → $20 → $300 と少しずつ投資を増やす</li>
-  <li>最初はCursorから。Claude Codeはその後</li>
+  <li>ターミナル不要になった理由を理解した</li>
+  <li>段階的にレベルアップ：Free → $20 → $100 と少しずつ投資を増やす</li>
+  <li>最初はDesktop AppのChatから。Workはその後</li>
 </ul>
 
 <div class="callout callout-success">
   <div class="callout-title">🎯 次の章で学ぶこと</div>
-  <p>第2章では、実際にCursor・Claude Codeをインストールして、30分で使える状態にする手順を、画面ショット付きで詳しく解説します。今お使いのPCを横に置いて、一緒に進めていきましょう。</p>
+  <p>第2章では、実際にClaude Desktop Appをインストールして、30分で使える状態にする手順を、画面ショット付きで詳しく解説します。今お使いのPCを横に置いて、一緒に進めていきましょう。</p>
 </div>
 
 <div class="chapter-nav">
@@ -405,12 +493,12 @@ new_contract.pdf をチェックして</code></pre>
   </a>
   <a href="chapter-2.html" class="chapter-nav-item next">
     <div class="chapter-nav-label">次の章 →</div>
-    <div class="chapter-nav-title">第2章 セットアップ編</div>
+    <div class="chapter-nav-title">第2章 セットアップ</div>
   </a>
 </div>
 
 <div class="footer">
-  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+  <p>© 2026 エイムハイ株式会社 / Claude Academy</p>
 </div>
 
 </main>

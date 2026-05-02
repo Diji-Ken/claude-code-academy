@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>第7章 料金プランの選び方 | Claude Code Academy</title>
+<title>第7章 料金プランの選び方 | Claude Academy</title>
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='42' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECLA%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 <div class="progress-bar"></div>
@@ -15,10 +15,10 @@
 
 <aside class="sidebar">
   <div class="sidebar-header">
-    <div class="sidebar-logo">CC</div>
+    <div class="sidebar-logo">CL</div>
     <div>
-      <div class="sidebar-title">Claude Code Academy</div>
-      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+      <div class="sidebar-title">Claude Academy</div>
+      <div class="sidebar-subtitle">Desktop AppでAIを仕事に</div>
     </div>
   </div>
   <div class="search-box">
@@ -34,9 +34,9 @@
   <div class="nav-section">
     <div class="nav-section-title">基礎編</div>
     <ul class="nav-list">
-      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
-      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
-      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>Claudeの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>Chat/Work/Codeの基本</a></li>
     </ul>
   </div>
   <div class="nav-section">
@@ -77,7 +77,7 @@
   </div>
   <h1>第7章：料金プランの選び方</h1>
   <p style="font-size: 1.1rem; color: var(--text-light);">
-    無料・$20・$100・$200プランの違い。失敗しない契約順番と、年間契約の罠。
+    Free・Pro $20・Max $100・Max $200プランの違い。失敗しない契約順番と、年間契約の罠。
   </p>
   <div class="meta">
     <div class="meta-item">📖 読了：約15分</div>
@@ -89,141 +89,21 @@
 <div class="toc">
   <div class="toc-title">この章の目次</div>
   <ul class="toc-list">
-    <li><a href="#cursor-plan">7-1. Cursorの料金プラン</a></li>
-    <li><a href="#cc-plan">7-2. Claude Codeの料金プラン</a></li>
-    <li><a href="#gpt-plan">7-3. ChatGPTの料金プラン</a></li>
-    <li><a href="#strategy">7-4. 失敗しない契約の順番</a></li>
-    <li><a href="#yearly-trap">7-5. 年間契約の罠（重要）</a></li>
-    <li><a href="#corp">7-6. 法人契約・経費処理</a></li>
-    <li><a href="#summary">7-7. この章のまとめ</a></li>
+    <li><a href="#claude-plan">7-1. Claudeの料金プラン全体像</a></li>
+    <li><a href="#free">7-2. Free プラン（$0）</a></li>
+    <li><a href="#pro">7-3. Pro プラン（$20）</a></li>
+    <li><a href="#max-100">7-4. Max $100 プラン</a></li>
+    <li><a href="#max-200">7-5. Max $200 プラン</a></li>
+    <li><a href="#team">7-6. Team / Enterprise（法人向け）</a></li>
+    <li><a href="#strategy">7-7. 失敗しない契約の順番</a></li>
+    <li><a href="#yearly-trap">7-8. 年間契約の罠（重要）</a></li>
+    <li><a href="#chatgpt">7-9. ChatGPTを併用すべきか</a></li>
+    <li><a href="#corp">7-10. 法人契約・経費処理</a></li>
+    <li><a href="#summary">7-11. この章のまとめ</a></li>
   </ul>
 </div>
 
-<h2 id="cursor-plan">7-1. Cursorの料金プラン</h2>
-
-<table>
-  <thead>
-    <tr>
-      <th>プラン</th>
-      <th>料金</th>
-      <th>内容</th>
-      <th>推奨度</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>Free</strong></td>
-      <td>$0</td>
-      <td>制限あり（数十回/日）</td>
-      <td>★ お試しのみ</td>
-    </tr>
-    <tr>
-      <td><strong>Pro</strong></td>
-      <td>$20/月（約3,000円）</td>
-      <td>無制限利用＋高性能AI</td>
-      <td>★★★ 業務利用はこれ</td>
-    </tr>
-    <tr>
-      <td>Business</td>
-      <td>$40/月</td>
-      <td>チーム機能・SSO</td>
-      <td>★★ 5人以上で使うなら</td>
-    </tr>
-  </tbody>
-</table>
-
-<h3>無料版の制限</h3>
-
-<ul>
-  <li>1日あたりの指示回数に制限（数十回程度）</li>
-  <li>使えるAIモデルが限定的</li>
-  <li>長時間集中して使うと「Limit Reached」と表示される</li>
-</ul>
-
-<div class="callout callout-warning">
-  <div class="callout-title">⚠️ 無料版でいけるか？</div>
-  <p>「ちょっと試したい」レベルなら無料でOK。<strong>業務に使い始めたら1週間で制限に達します</strong>。本気で使うならProへの早めの移行を推奨。</p>
-</div>
-
-<h3>Cursor Pro $20の価値</h3>
-
-<ul>
-  <li>無制限利用 → 1日中AIに作業させられる</li>
-  <li>Claude Sonnet 4.5、GPT-4等の最新AI使い放題</li>
-  <li>業務時間1時間/月の削減 = $20の元は取れる</li>
-</ul>
-
-<h2 id="cc-plan">7-2. Claude Codeの料金プラン</h2>
-
-<table>
-  <thead>
-    <tr>
-      <th>プラン</th>
-      <th>料金</th>
-      <th>内容</th>
-      <th>推奨度</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>API従量課金</td>
-      <td>$0+</td>
-      <td>使った分だけ。重い使い方だと高額に</td>
-      <td>× 業務利用には不向き</td>
-    </tr>
-    <tr>
-      <td><strong>Pro</strong></td>
-      <td>$20/月</td>
-      <td>制限あり、軽い使い方ならOK</td>
-      <td>★★ 個人・お試し</td>
-    </tr>
-    <tr>
-      <td><strong>Max $100</strong></td>
-      <td>$100/月（約15,000円）</td>
-      <td>重い使い方OK、5倍枠</td>
-      <td>★★★ 小規模事業者</td>
-    </tr>
-    <tr>
-      <td><strong>Max $200</strong></td>
-      <td>$200/月（約30,000円）</td>
-      <td>プロ向け、20倍枠</td>
-      <td>★★★ 本格運用</td>
-    </tr>
-  </tbody>
-</table>
-
-<h3>どのプランを選ぶ？</h3>
-
-<table>
-  <thead>
-    <tr>
-      <th>こんな使い方</th>
-      <th>推奨プラン</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>1日1〜2時間の業務でAI活用</td>
-      <td>Pro $20</td>
-    </tr>
-    <tr>
-      <td>1日4〜6時間、複数並列で活用</td>
-      <td>Max $100</td>
-    </tr>
-    <tr>
-      <td>常時稼働・複数案件並行・大量データ処理</td>
-      <td>Max $200</td>
-    </tr>
-  </tbody>
-</table>
-
-<h3>松岡（執筆者）の運用例</h3>
-
-<blockquote>
-  <p>Claude Code 4〜8並列を4画面で同時稼働。Cursorも併用で月Max $100プラン。これで1人で10人分の業務をこなしています。</p>
-</blockquote>
-
-<h2 id="gpt-plan">7-3. ChatGPTの料金プラン</h2>
+<h2 id="claude-plan">7-1. Claudeの料金プラン全体像</h2>
 
 <table>
   <thead>
@@ -238,87 +118,203 @@
     <tr>
       <td>Free</td>
       <td>$0</td>
-      <td>GPT-4o制限あり</td>
-      <td>★ お試し</td>
-    </tr>
-    <tr>
-      <td><strong>Plus</strong></td>
-      <td>$20/月</td>
-      <td>無制限・画像生成（GPT Image 2）</td>
-      <td>★★★ 個人</td>
+      <td>1日数十回の制限あり</td>
+      <td>★ お試しのみ</td>
     </tr>
     <tr>
       <td><strong>Pro</strong></td>
+      <td>$20/月（約3,000円）</td>
+      <td>無制限利用＋全モード使用可</td>
+      <td>★★★ 個人業務利用</td>
+    </tr>
+    <tr>
+      <td><strong>Max $100</strong></td>
+      <td>$100/月（約15,000円）</td>
+      <td>Proの5倍枠＋優先処理</td>
+      <td>★★★ 小規模事業者</td>
+    </tr>
+    <tr>
+      <td><strong>Max $200</strong></td>
       <td>$200/月（約30,000円）</td>
-      <td>o1 pro（最高性能）使い放題</td>
-      <td>★★★ 業務</td>
+      <td>Proの20倍枠＋最高性能</td>
+      <td>★★★ 本格運用</td>
     </tr>
     <tr>
       <td>Team</td>
       <td>$25/月/人</td>
-      <td>チーム共有・データ非学習</td>
-      <td>★★ 法人利用</td>
+      <td>チーム管理＋データ非学習</td>
+      <td>★★ 5人以上のチーム</td>
     </tr>
     <tr>
       <td>Enterprise</td>
       <td>応相談</td>
-      <td>大企業向け、SSO等</td>
+      <td>SSO・監査ログ・優先サポート</td>
       <td>★★ 大企業</td>
     </tr>
   </tbody>
 </table>
 
-<h3>ChatGPTを使う3大シーン</h3>
+<h2 id="free">7-2. Free プラン（$0）</h2>
 
-<ol>
-  <li><strong>画像生成（GPT Image 2）</strong>：バナー・サムネ・LP・スライド用画像が瞬時に</li>
-  <li><strong>Web調査・検索</strong>：最新情報の取得</li>
-  <li><strong>長文生成・分析</strong>：論文・レポート・本の分析</li>
-</ol>
+<h3>使えるもの</h3>
+<ul>
+  <li>Chatモードの基本利用</li>
+  <li>Workモードの簡易利用</li>
+  <li>Artifacts機能</li>
+</ul>
 
-<div class="callout callout-tip">
-  <div class="callout-title">💡 GPT Image 2の威力</div>
-  <p>2026年の話題：<strong>「サンプルなしでも、いい感じに作って」と頼むだけ</strong>でプロ品質の画像が出ます。指示文を見ても「もうちょっと綺麗に」程度。15万円のLPデザインが一瞬で出ます。</p>
+<h3>制限</h3>
+<ul>
+  <li>1日あたりの指示回数に制限（数十回程度）</li>
+  <li>使えるAIモデルが限定的（最新モデルは制限あり）</li>
+  <li>Codeモードの並列処理が制限</li>
+  <li>Connectorsは一部のみ</li>
+</ul>
+
+<div class="callout callout-warning">
+  <div class="callout-title">⚠️ Freeでいけるか?</div>
+  <p>「ちょっと試したい」レベルなら無料でOK。<strong>業務に使い始めたら1週間で制限に達します</strong>。本気で使うならProへの早めの移行を推奨。</p>
 </div>
 
-<h2 id="strategy">7-4. 失敗しない契約の順番</h2>
+<h2 id="pro">7-3. Pro プラン（$20）</h2>
 
-<p>いきなり全部契約するとお金の無駄。段階的にレベルアップするのが正解です。</p>
+<h3>使えるもの</h3>
+<ul>
+  <li>全モード（Chat / Work / Code）の通常利用</li>
+  <li>Claude Sonnet 4.6など最新モデル使い放題</li>
+  <li>Connectors全種類対応</li>
+  <li>Projects機能フル活用</li>
+  <li>Artifacts無制限</li>
+</ul>
 
-<h3>STEP 1：Cursor 無料 + ChatGPT Plus（$20）</h3>
+<h3>Pro $20の価値</h3>
+
+<ul>
+  <li>無制限利用 → 1日中Claudeに作業させられる</li>
+  <li>業務時間1時間/月の削減 = $20の元は十分取れる</li>
+  <li>実際の業務効率化効果は月10〜30時間</li>
+</ul>
+
+<div class="callout callout-success">
+  <div class="callout-title">💡 個人利用ならProが正解</div>
+  <p>1人で業務効率化したいなら、<strong>Pro $20が最もコスパが良い</strong>。Maxは「もっと使いたい」と感じてから検討で十分。</p>
+</div>
+
+<h2 id="max-100">7-4. Max $100 プラン</h2>
+
+<h3>Proとの違い</h3>
+<ul>
+  <li>Proの5倍の利用枠（処理量・時間）</li>
+  <li>優先処理（混雑時も速い）</li>
+  <li>Codeモードの並列処理が強化</li>
+  <li>大量ファイル処理の上限が高い</li>
+</ul>
+
+<h3>こんな人にオススメ</h3>
+<ul>
+  <li>1日4〜6時間Claudeを使う</li>
+  <li>複数プロジェクトを並行</li>
+  <li>大量データ処理が多い</li>
+  <li>小規模事業者・コンサルタント</li>
+</ul>
+
+<h2 id="max-200">7-5. Max $200 プラン</h2>
+
+<h3>Maxとの違い</h3>
+<ul>
+  <li>Proの20倍の利用枠</li>
+  <li>長時間連続稼働可</li>
+  <li>並列処理10件以上</li>
+  <li>最優先処理</li>
+</ul>
+
+<h3>こんな人にオススメ</h3>
+<ul>
+  <li>常時稼働で業務に組み込んでいる</li>
+  <li>1人で10人分の業務を回したい</li>
+  <li>本格的に開発・自動化を進めたい</li>
+</ul>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 ROIで考える</div>
+  <p>月$200（約3万円）でも、業務時間50時間削減できれば、人件費換算で約25万円の効果。<strong>圧倒的にお得</strong>です。</p>
+</div>
+
+<h2 id="team">7-6. Team / Enterprise（法人向け）</h2>
+
+<h3>Team（$25/月/人）</h3>
+<ul>
+  <li>チーム単位の管理（最低5人〜）</li>
+  <li>データが学習に使われない契約</li>
+  <li>チーム内でのProjects共有</li>
+  <li>請求書での支払い対応</li>
+</ul>
+
+<h3>Enterprise</h3>
+<ul>
+  <li>SSO（シングルサインオン）対応</li>
+  <li>SCIM（ユーザープロビジョニング）</li>
+  <li>監査ログ・コンプライアンス対応</li>
+  <li>優先サポート・SLA保証</li>
+  <li>カスタムデータ保持ポリシー</li>
+</ul>
+
+<div class="callout callout-info">
+  <div class="callout-title">📍 法人で使うなら最低Team</div>
+  <p>個人プランを業務で使うのはセキュリティ面で推奨されません。<strong>5人以上で使うなら必ずTeam以上</strong>を選びましょう。</p>
+</div>
+
+<h2 id="strategy">7-7. 失敗しない契約の順番</h2>
+
+<p>いきなりMaxを契約するとお金の無駄。段階的にレベルアップするのが正解です。</p>
+
+<h3>STEP 1：Free（1週間試す）</h3>
+
+<div class="callout callout-info">
+  <p><strong>合計：月0円</strong></p>
+</div>
+
+<ul>
+  <li>1週間、Chat/Workの基本を試す</li>
+  <li>「あ、Claude使えるな」という感覚を掴む</li>
+  <li>Free版で限界を感じたら次へ</li>
+</ul>
+
+<h3>STEP 2：Pro $20（1ヶ月本格活用）</h3>
 
 <div class="callout callout-info">
   <p><strong>合計：月3,000円</strong></p>
 </div>
 
 <ul>
-  <li>1ヶ月、これで業務をやってみる</li>
-  <li>「あ、AI使えるな」という感覚を掴む</li>
-  <li>Cursor無料版で限界を感じたら次へ</li>
-</ul>
-
-<h3>STEP 2：Cursor Pro（$20）+ ChatGPT Plus（$20）</h3>
-
-<div class="callout callout-info">
-  <p><strong>合計：月6,000円</strong></p>
-</div>
-
-<ul>
   <li>無制限になり、本格活用できる</li>
+  <li>Workモード・Projects機能をフル活用</li>
   <li>業務の半分がAIに置き換わる</li>
   <li>ROI（投資対効果）が見えてくる</li>
 </ul>
 
-<h3>STEP 3：Cursor Pro + Claude Code Max + ChatGPT Pro</h3>
+<h3>STEP 3：Max $100（業務本格運用）</h3>
 
 <div class="callout callout-info">
-  <p><strong>合計：月45,000円</strong></p>
+  <p><strong>合計：月15,000円</strong></p>
 </div>
 
 <ul>
-  <li>プロ仕様。並列処理＆最高性能</li>
-  <li>1人で10人分の業務をこなせる</li>
-  <li>人件費50万円分の効果（圧倒的にお得）</li>
+  <li>業務量が増えても余裕の処理能力</li>
+  <li>Codeモードの並列処理も活用</li>
+  <li>1人で5人分の業務を回せる</li>
+</ul>
+
+<h3>STEP 4：Max $200（プロ運用）</h3>
+
+<div class="callout callout-info">
+  <p><strong>合計：月30,000円</strong></p>
+</div>
+
+<ul>
+  <li>本気でAI業務革命をやる人向け</li>
+  <li>1人で10人分の業務</li>
+  <li>人件費50万円分の効果</li>
 </ul>
 
 <h3>段階移行の目安</h3>
@@ -332,29 +328,29 @@
   </thead>
   <tbody>
     <tr>
-      <td>Cursor無料で「Limit Reached」が頻発</td>
-      <td>Cursor Pro $20</td>
+      <td>Freeで「メッセージリミット」が頻発</td>
+      <td>Pro $20</td>
     </tr>
     <tr>
-      <td>毎日4時間以上AIで作業している</td>
-      <td>Claude Code Max $100</td>
+      <td>毎日4時間以上Claudeで作業している</td>
+      <td>Max $100</td>
     </tr>
     <tr>
       <td>並列で10件以上同時進行したい</td>
-      <td>Claude Code Max $200</td>
+      <td>Max $200</td>
     </tr>
     <tr>
-      <td>画像生成を月10枚以上</td>
-      <td>ChatGPT Plus $20</td>
+      <td>5人以上のチームで使う</td>
+      <td>Team $25/人</td>
     </tr>
     <tr>
-      <td>専門的な分析・調査を頻繁に</td>
-      <td>ChatGPT Pro $200</td>
+      <td>SSO・監査ログが必要</td>
+      <td>Enterprise</td>
     </tr>
   </tbody>
 </table>
 
-<h2 id="yearly-trap">7-5. 年間契約の罠（重要）</h2>
+<h2 id="yearly-trap">7-8. 年間契約の罠（重要）</h2>
 
 <div class="callout callout-error">
   <div class="callout-title">🚨 AIツールの年間契約は危険です</div>
@@ -365,13 +361,13 @@
 <ol>
   <li><strong>AI業界は3ヶ月で勢力図が変わる</strong>
     <ul>
-      <li>2025年末：Cursorが最強と言われた</li>
-      <li>2026年4月：Claude Code + ChatGPT Pro の組み合わせが優勢に</li>
-      <li>2026年5月：「もうChatGPT Proだけでいい」という声も</li>
+      <li>2025年末：Claude Codeのターミナル運用が最強と言われた</li>
+      <li>2026年初：Claude Desktop App + 3モードで本流に</li>
+      <li>今後3ヶ月でも何が起きるか分からない</li>
     </ul>
   </li>
   <li><strong>1年前の最強ツールが今は時代遅れ</strong>、ということが頻繁に起きる</li>
-  <li><strong>無制限プランが従量課金になる</strong>変更も</li>
+  <li><strong>無制限プランが従量課金に変わる</strong>こともある</li>
 </ol>
 
 <h3>正しい契約スタイル</h3>
@@ -393,7 +389,87 @@
   <p><strong>教訓：</strong>「お得だから」で年契約しない。月契約のまま、市場変化に応じて切り替える。</p>
 </details>
 
-<h2 id="corp">7-6. 法人契約・経費処理</h2>
+<h2 id="chatgpt">7-9. ChatGPTを併用すべきか</h2>
+
+<p>結論：<strong>画像生成が必要なら併用、それ以外はClaudeのみで十分</strong></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>タスク</th>
+      <th>Claude Desktop App</th>
+      <th>ChatGPT Plus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>業務自動化</td>
+      <td>◎ Workモードが強い</td>
+      <td>○ Custom GPTs</td>
+    </tr>
+    <tr>
+      <td>文章生成</td>
+      <td>◎ 自然な日本語</td>
+      <td>◎</td>
+    </tr>
+    <tr>
+      <td>調査・分析</td>
+      <td>◎ Web検索内蔵</td>
+      <td>◎ 検索機能</td>
+    </tr>
+    <tr>
+      <td>画像生成</td>
+      <td>△ Imagineで対応</td>
+      <td>◎ GPT Image 2が最強</td>
+    </tr>
+    <tr>
+      <td>コード生成</td>
+      <td>◎ Codeモード</td>
+      <td>○</td>
+    </tr>
+    <tr>
+      <td>並列処理</td>
+      <td>◎ 4〜10並列</td>
+      <td>△</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>併用パターン例</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>用途</th>
+      <th>推奨セット</th>
+      <th>月額</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>業務自動化のみ</td>
+      <td>Claude Pro $20</td>
+      <td>3,000円</td>
+    </tr>
+    <tr>
+      <td>業務+デザイン</td>
+      <td>Claude Pro + ChatGPT Plus</td>
+      <td>6,000円</td>
+    </tr>
+    <tr>
+      <td>本格運用+デザイン</td>
+      <td>Claude Max $100 + ChatGPT Plus</td>
+      <td>18,000円</td>
+    </tr>
+    <tr>
+      <td>プロ運用</td>
+      <td>Claude Max $200 + ChatGPT Pro</td>
+      <td>60,000円</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="corp">7-10. 法人契約・経費処理</h2>
 
 <h3>個人カードで契約 → 経費精算</h3>
 
@@ -414,7 +490,7 @@
   </thead>
   <tbody>
     <tr>
-      <td>Cursor / Claude Code / ChatGPT</td>
+      <td>Claude / ChatGPT</td>
       <td>通信費 または 諸会費</td>
     </tr>
     <tr>
@@ -438,22 +514,23 @@
 <ul>
   <li>$20 ≒ 3,000円（為替レートで変動）</li>
   <li>クレカ会社の手数料（1〜2%）が上乗せされることも</li>
-  <li>領収書はAnthropic / OpenAI / Cursor の管理画面からダウンロード</li>
+  <li>領収書はAnthropic / OpenAIの管理画面からダウンロード</li>
 </ul>
 
-<h2 id="summary">7-7. この章のまとめ</h2>
+<h2 id="summary">7-11. この章のまとめ</h2>
 
 <ul class="checklist">
-  <li>Cursor / Claude Code / ChatGPTの料金体系を理解した</li>
-  <li>段階的契約のステップ（月3,000円 → 6,000円 → 45,000円）を理解した</li>
+  <li>Claudeの料金体系を理解した</li>
+  <li>段階的契約のステップ（Free → $20 → $100 → $200）を理解した</li>
   <li>年間契約の罠を理解した（月契約推奨）</li>
+  <li>ChatGPTとの併用判断ができる</li>
   <li>自社にとって今どのプランが最適か判断できる</li>
   <li>経費処理の方法を把握した</li>
 </ul>
 
 <div class="callout callout-success">
   <div class="callout-title">💰 最終的なROI</div>
-  <p>月45,000円のフルプランでも、人件費50万円分の効果。<strong>10倍以上のリターン</strong>です。最初は月3,000円から始めて、効果を実感したら段階的にアップグレードしていきましょう。</p>
+  <p>月3万円のフルプランでも、人件費50万円分の効果。<strong>10倍以上のリターン</strong>です。最初は月3,000円から始めて、効果を実感したら段階的にアップグレードしていきましょう。</p>
 </div>
 
 <div class="chapter-nav">
@@ -468,7 +545,7 @@
 </div>
 
 <div class="footer">
-  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+  <p>© 2026 エイムハイ株式会社 / Claude Academy</p>
 </div>
 
 </main>

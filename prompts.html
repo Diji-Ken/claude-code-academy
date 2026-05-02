@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>プロンプト集 | Claude Code Academy</title>
+<title>プロンプト集 | Claude Academy</title>
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='42' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECLA%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 <div class="progress-bar"></div>
@@ -15,10 +15,10 @@
 
 <aside class="sidebar">
   <div class="sidebar-header">
-    <div class="sidebar-logo">CC</div>
+    <div class="sidebar-logo">CL</div>
     <div>
-      <div class="sidebar-title">Claude Code Academy</div>
-      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+      <div class="sidebar-title">Claude Academy</div>
+      <div class="sidebar-subtitle">Desktop AppでAIを仕事に</div>
     </div>
   </div>
   <div class="search-box">
@@ -34,9 +34,9 @@
   <div class="nav-section">
     <div class="nav-section-title">基礎編</div>
     <ul class="nav-list">
-      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
-      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
-      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>Claudeの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>Chat/Work/Codeの基本</a></li>
     </ul>
   </div>
   <div class="nav-section">
@@ -77,7 +77,7 @@
   </div>
   <h1>📝 プロンプト集</h1>
   <p style="font-size: 1.1rem; color: var(--text-light);">
-    そのままコピペで使える、業務別プロンプトテンプレート集。<strong>30種類以上を網羅</strong>。
+    Claude Desktop Appでそのままコピペで使える、業務別プロンプトテンプレート集。<strong>各プロンプトに最適な使用モード</strong>を明記。
   </p>
   <div class="meta">
     <div class="meta-item">📝 30+プロンプト</div>
@@ -88,26 +88,27 @@
 
 <div class="callout callout-info">
   <div class="callout-title">💡 使い方</div>
-  <p>各プロンプトの<strong>「コピー」ボタン</strong>を押してCursorに貼り付け。<code>[ ]</code>の部分は自分の状況に書き換えてください。</p>
+  <p>各プロンプトの<strong>「コピー」ボタン</strong>を押してClaudeに貼り付け。<code>[ ]</code>の部分は自分の状況に書き換えてください。<strong>使用モード</strong>を確認してから貼り付けると効果的です。</p>
 </div>
 
 <div class="toc">
   <div class="toc-title">目次</div>
   <ul class="toc-list">
-    <li><a href="#category-1">📁 ファイル整理</a></li>
-    <li><a href="#category-2">📊 データ処理</a></li>
-    <li><a href="#category-3">📝 文書作成</a></li>
-    <li><a href="#category-4">📧 メール対応</a></li>
-    <li><a href="#category-5">🔍 調査・分析</a></li>
-    <li><a href="#category-6">🎨 コンテンツ生成</a></li>
-    <li><a href="#category-7">⚙️ 自動化・Skills</a></li>
+    <li><a href="#category-1">📁 ファイル整理（Workモード）</a></li>
+    <li><a href="#category-2">📊 データ処理（Workモード）</a></li>
+    <li><a href="#category-3">📝 文書作成（Chat+Workモード）</a></li>
+    <li><a href="#category-4">📧 メール対応（Connectors+Chat）</a></li>
+    <li><a href="#category-5">🔍 調査・分析（Chatモード）</a></li>
+    <li><a href="#category-6">🎨 コンテンツ生成（Chat+Artifacts）</a></li>
+    <li><a href="#category-7">⚙️ 自動化（Projects機能）</a></li>
     <li><a href="#category-8">🛠️ システム設定</a></li>
   </ul>
 </div>
 
-<h2 id="category-1">📁 ファイル整理</h2>
+<h2 id="category-1">📁 ファイル整理 ／ Workモード</h2>
 
 <h3>P1. 雑多なフォルダの自動整理</h3>
+<p><strong>使用モード：</strong> 📂 Work　<strong>操作：</strong> フォルダをドラッグ → 以下を貼り付け</p>
 <pre><code>このフォルダの中身を分析して、以下のルールで整理してください：
 
 - 画像（jpg/png/heic）は images/ サブフォルダへ
@@ -121,6 +122,7 @@
 実行前に、何件ずつ移動するか教えてください。</code></pre>
 
 <h3>P2. ファイル命名の統一</h3>
+<p><strong>使用モード：</strong> 📂 Work</p>
 <pre><code>このフォルダのファイル名を以下のルールで統一してください：
 
 形式：YYYYMMDD_カテゴリ_内容.拡張子
@@ -133,6 +135,7 @@
 変更前後の対応表を rename_map.csv として作成してください。</code></pre>
 
 <h3>P3. 重複ファイルの検出</h3>
+<p><strong>使用モード：</strong> 📂 Work</p>
 <pre><code>このフォルダ内の重複ファイルを検出して、レポートを作成してください。
 
 検出ルール：
@@ -143,9 +146,10 @@
 出力：duplicates_report.md（保存推奨と削除候補を明記）
 ※実際の削除はしないでください。判断は人間が行います。</code></pre>
 
-<h2 id="category-2">📊 データ処理</h2>
+<h2 id="category-2">📊 データ処理 ／ Workモード</h2>
 
 <h3>P4. 複数PDFから情報を抽出</h3>
+<p><strong>使用モード：</strong> 📂 Work　<strong>結果：</strong> Artifactsに集計表が表示される</p>
 <pre><code>このフォルダにある請求書PDF全部を読んで、
 以下の項目をExcelにまとめてください：
 
@@ -163,6 +167,7 @@
 合計金額の集計行も入れてください。</code></pre>
 
 <h3>P5. Excel月次集計</h3>
+<p><strong>使用モード：</strong> 📂 Work</p>
 <pre><code>sales_data.xlsx を読んで、以下の集計を出してください：
 
 1. 月別売上（折れ線グラフ用）
@@ -175,6 +180,7 @@
 グラフも作成してください。</code></pre>
 
 <h3>P6. CSVデータのクリーニング</h3>
+<p><strong>使用モード：</strong> 📂 Work</p>
 <pre><code>customers.csv を読んで、以下のクリーニングを実施：
 
 - 「株式会社○○」「(株)○○」「㈱○○」を統一
@@ -186,6 +192,7 @@
 出力：customers_cleaned.csv と問題箇所レポート issues.md</code></pre>
 
 <h3>P7. 大量データのピボット集計</h3>
+<p><strong>使用モード：</strong> 📂 Work</p>
 <pre><code>data.xlsx の生データを以下の軸でピボット集計してください：
 
 - 行：商品カテゴリ
@@ -197,10 +204,11 @@
 さらに、注目すべき傾向を3点ピックアップして
 insight.md にまとめてください。</code></pre>
 
-<h2 id="category-3">📝 文書作成</h2>
+<h2 id="category-3">📝 文書作成 ／ Chat+Workモード</h2>
 
 <h3>P8. 議事録の整形</h3>
-<pre><code>このテキストファイル（meeting_memo.txt）は私が会議中に取った走り書きメモです。
+<p><strong>使用モード：</strong> 💬 Chat（短い）／ 📂 Work（長い）</p>
+<pre><code>以下のテキストは私が会議中に取った走り書きメモです。
 以下の議事録フォーマットで整形してください：
 
 # [プロジェクト名] 会議議事録
@@ -222,19 +230,20 @@ insight.md にまとめてください。</code></pre>
 ## 次回の議題
 （メモから抽出）
 
-出力先：meeting_minutes.md</code></pre>
+出力：Artifactsで表示してください</code></pre>
 
 <h3>P9. 手書きメモのデジタル化</h3>
+<p><strong>使用モード：</strong> 💬 Chat（写真添付）</p>
 <pre><code>この手書きメモを読み取って、以下の形式でテキスト化してください：
 
 1. 完全な書き起こし
 2. 整理された箇条書き版
 3. ToDoリスト形式（タスク・担当・期限が読み取れるもの）
 
-読み取れない文字は「（不明）」と明記してください。
-出力：handwritten_memo_2026MMDD.md</code></pre>
+読み取れない文字は「（不明）」と明記してください。</code></pre>
 
 <h3>P10. 提案書の自動生成</h3>
+<p><strong>使用モード：</strong> 📂 Work + Artifacts</p>
 <pre><code>client_info.md にある顧客情報をもとに、
 以下の構成で提案書を作成してください：
 
@@ -247,11 +256,12 @@ insight.md にまとめてください。</code></pre>
 7. 費用感
 8. 弊社実績
 
-形式：HTML（後でPDF変換）
+形式：HTML（Artifactsで表示）
 ブランド：シンプル・青系
-出力：proposal_clientname_2026MMDD.html</code></pre>
+完成後にPDF化できる形で。</code></pre>
 
 <h3>P11. 契約書の作成</h3>
+<p><strong>使用モード：</strong> 📂 Work</p>
 <pre><code>template/contract_template.docx をベースに、
 以下の情報で契約書を作成してください：
 
@@ -266,10 +276,11 @@ insight.md にまとめてください。</code></pre>
 完成後、リーガルチェックすべきポイント3点を別途リスト化。
 出力：contracts/contract_clientA_2026MMDD.docx</code></pre>
 
-<h2 id="category-4">📧 メール対応</h2>
+<h2 id="category-4">📧 メール対応 ／ Connectors+Chat</h2>
 
 <h3>P12. メールの一括分類</h3>
-<pre><code>過去30日のGmailを取得して、以下のように分類してください：
+<p><strong>使用モード：</strong> 💬 Chat　<strong>事前：</strong> Gmail Connectorを接続</p>
+<pre><code>過去30日のGmailから、以下のように分類してください：
 
 1. 緊急（24時間以内に返信が必要）
 2. 重要（3日以内に対応）
@@ -277,9 +288,10 @@ insight.md にまとめてください。</code></pre>
 4. スパム・営業（無視可）
 
 各カテゴリのカウントと、緊急・重要のみ詳細リストを作成。
-出力：email_inbox_summary.md</code></pre>
+Artifactsで表として表示してください。</code></pre>
 
 <h3>P13. 返信メールの下書き</h3>
+<p><strong>使用モード：</strong> 💬 Chat</p>
 <pre><code>このメールに対する返信メールを作成してください：
 
 [元のメール本文を貼り付け]
@@ -294,6 +306,7 @@ insight.md にまとめてください。</code></pre>
 3パターン作成して、最も自然なものに○印をつけてください。</code></pre>
 
 <h3>P14. 営業メールの一括作成</h3>
+<p><strong>使用モード：</strong> 📂 Work</p>
 <pre><code>customer_list.csv の50社に向けて、
 以下の要件で個別営業メールを作成してください：
 
@@ -306,9 +319,10 @@ insight.md にまとめてください。</code></pre>
 出力：emails/ フォルダにメールごとのテキストファイル
 ファイル名：email_to_{会社名}.txt</code></pre>
 
-<h2 id="category-5">🔍 調査・分析</h2>
+<h2 id="category-5">🔍 調査・分析 ／ Chatモード</h2>
 
 <h3>P15. 競合5社の比較分析</h3>
+<p><strong>使用モード：</strong> 💬 Chat（Web検索内蔵）</p>
 <pre><code>以下5社の公式サイトを順に見て、
 それぞれのサービス料金・特徴をExcelにまとめてください：
 
@@ -326,9 +340,10 @@ insight.md にまとめてください。</code></pre>
 - 弱み・改善余地（推測でOK）
 
 最後に、自社が取るべきポジショニング戦略を1ページで提案。
-出力：competitor_analysis.xlsx + strategy.md</code></pre>
+Artifactsで比較表を表示してください。</code></pre>
 
 <h3>P16. 業界トレンド調査</h3>
+<p><strong>使用モード：</strong> 💬 Chat</p>
 <pre><code>「[業界名]」の2026年の最新トレンドを調査してください。
 
 調査項目：
@@ -343,6 +358,7 @@ insight.md にまとめてください。</code></pre>
 出力：market_trend_industry_2026MMDD.md</code></pre>
 
 <h3>P17. 顧客の声の分析</h3>
+<p><strong>使用モード：</strong> 📂 Work</p>
 <pre><code>customer_feedback.csv に過去1年の顧客アンケートが入っています。
 以下の分析をしてください：
 
@@ -352,11 +368,12 @@ insight.md にまとめてください。</code></pre>
 4. 商品・サービス別の満足度傾向
 5. リピート意向との相関分析
 
-出力：customer_voice_analysis.md（チャート画像付き）</code></pre>
+Artifactsでチャート付きレポートを表示してください。</code></pre>
 
-<h2 id="category-6">🎨 コンテンツ生成</h2>
+<h2 id="category-6">🎨 コンテンツ生成 ／ Chat+Artifacts</h2>
 
 <h3>P18. ブログ記事の量産</h3>
+<p><strong>使用モード：</strong> 📂 Work（過去記事を渡す）</p>
 <pre><code>以下のテーマで、自社ブログ用の記事を5本作成してください。
 
 テーマ一覧：
@@ -376,6 +393,7 @@ insight.md にまとめてください。</code></pre>
 出力：blog_drafts/ フォルダに5本のMarkdownファイル</code></pre>
 
 <h3>P19. SNS投稿の作成</h3>
+<p><strong>使用モード：</strong> 💬 Chat</p>
 <pre><code>2週間分のX（Twitter）投稿を作成してください。
 
 要件：
@@ -390,9 +408,11 @@ insight.md にまとめてください。</code></pre>
 - 業界のニュース解説（3本）
 - 自社ノウハウ・Tips（2本）
 
-出力：sns_posts.csv（日付・時間・投稿内容・ハッシュタグ）</code></pre>
+Artifactsで一覧表として表示してください
+（日付・時間・投稿内容・ハッシュタグ）</code></pre>
 
 <h3>P20. プレゼンスライドの自動生成</h3>
+<p><strong>使用モード：</strong> 📂 Work + Artifacts</p>
 <pre><code>sales_data.xlsx の内容をもとに、
 取締役会で説明する10ページのスライドを作成してください。
 
@@ -405,10 +425,11 @@ insight.md にまとめてください。</code></pre>
 - 8-9枚目：来期の予測と戦略
 - 10枚目：質疑応答用ページ
 
-完成したら、PDFにも変換してください。
-出力：board_meeting_2026MM.html, board_meeting_2026MM.pdf</code></pre>
+ArtifactsでHTMLスライドを表示してください。
+完成後にPDF化できる形で。</code></pre>
 
 <h3>P21. 動画台本の作成</h3>
+<p><strong>使用モード：</strong> 💬 Chat</p>
 <pre><code>YouTubeチャンネル用の動画台本を作成してください。
 
 テーマ：[動画テーマ]
@@ -428,14 +449,16 @@ insight.md にまとめてください。</code></pre>
 - 効果音・BGM指示
 - 撮影アングル提案
 
-出力：scripts/video_script_YYYYMMDD.md</code></pre>
+Artifactsで表示してください。</code></pre>
 
-<h2 id="category-7">⚙️ 自動化・Skills</h2>
+<h2 id="category-7">⚙️ 自動化 ／ Projects機能</h2>
 
-<h3>P22. 月次レポートのSkills化</h3>
-<pre><code>「月次レポート作成スキル」を作成してください。
+<h3>P22. 月次レポートのProjects化</h3>
+<p><strong>使用モード：</strong> Projects（カスタム指示）</p>
+<pre><code>このプロジェクトは「月次レポート作成」専用です。
 
-内容：
+以下の作業を毎月実行します：
+
 1. data/sales/ フォルダから前月の売上データを取得
 2. 前月のSlackログ（slack_log/）から重要な議論を抽出
 3. report_template.docx をベースに以下を埋める：
@@ -446,24 +469,29 @@ insight.md にまとめてください。</code></pre>
 5. ファイル名：「月次報告_YYYY-MM_経営陣版.docx」「月次報告_YYYY-MM_ボード版.docx」
 6. 出力先：reports/YYYY-MM/
 
-このスキルを「monthly-report」として保存して、
-今後「monthly-report 実行」と言ったら自動で動くようにしてください。</code></pre>
+私の役職：営業部長
+出力フォーマット：日本語、敬語、簡潔に
+今後「今月分作って」と言ったら自動で実行してください。</code></pre>
 
-<h3>P23. 定型業務の自動化</h3>
-<pre><code>以下の定型業務を「daily-task」スキルとして登録してください：
+<h3>P23. 朝のブリーフィングProject</h3>
+<p><strong>使用モード：</strong> Projects + Connectors</p>
+<pre><code>このプロジェクトは「毎朝の業務ブリーフィング」専用です。
 
-毎朝の業務フロー：
-1. メールから緊急案件を抽出（過去24時間）
-2. Slackの未読メッセージを要約
-3. 本日の予定をカレンダーから取得
-4. ToDoリストを優先順位順に並び替え
-5. 一日の計画をbriefing.md として保存
+毎朝以下を実行します：
 
-実行時間：毎朝9時（手動トリガー）
-所要時間目標：30秒以内</code></pre>
+1. Gmailの過去24時間の未読メールから、緊急案件を抽出
+2. Slackの#generalチャンネルから、夜中の議論を要約
+3. Googleカレンダーから本日の予定を取得
+4. Notionの「ToDo」データベースから、今日期限のタスクを取得
+5. これらを統合して、本日のブリーフィング資料を作成
 
-<h3>P24. 請求書発行のSkills化</h3>
-<pre><code>「請求書発行スキル」を作成してください：
+出力：briefing_YYYY-MM-DD.md として保存
+Artifactsでも見やすく表示
+3分以内に完了させてください</code></pre>
+
+<h3>P24. 請求書発行のProjects化</h3>
+<p><strong>使用モード：</strong> Projects</p>
+<pre><code>このプロジェクトは「請求書発行」専用です。
 
 入力：
 - 顧客名
@@ -478,52 +506,48 @@ insight.md にまとめてください。</code></pre>
 5. クライアントの担当者へメール下書き作成
 6. ログを invoice_log.csv に追記
 
-スキル名：generate-invoice
 今後「[顧客名]に[金額]円の請求書を出して」で実行可能に。</code></pre>
 
 <h2 id="category-8">🛠️ システム設定</h2>
 
-<h3>P25. 共通指示の設定（CLAUDE.md）</h3>
-<pre><code>このフォルダに CLAUDE.md を作成して、以下を保存してください：
-
-# 共通指示
-
-## 出力ルール
+<h3>P25. Projectsカスタム指示の標準テンプレート</h3>
+<p><strong>使用モード：</strong> Projects（カスタム指示欄に貼り付け）</p>
+<pre><code>【出力ルール】
 - 出力は日本語
 - 専門用語は使わず、初心者にも分かる言葉で
-- 重要な操作の前は必ず確認
+- 重要な操作の前は必ず確認する
 
-## 私の役割
+【私の役割】
 - 私は[役職・職種]
 - 主要な業務は[業務内容]
 
-## プロジェクト情報
+【プロジェクト情報】
 - 会社名：[会社名]
 - 部署：[部署]
 
-## ファイル保存先
+【ファイル保存先】
 - 成果物：output/
 - 命名：YYYY-MM-DD_内容.拡張子
 
 このルールを今後すべてのチャットで適用してください。</code></pre>
 
-<h3>P26. Google Workspace連携セットアップ</h3>
-<pre><code>このパソコンでGoogle Workspace連携をセットアップしてください。
+<h3>P26. Google Workspace連携セットアップ依頼</h3>
+<p><strong>使用モード：</strong> 💬 Chat　<strong>前提：</strong> Settings → Connectors → Google系を接続済み</p>
+<pre><code>Google Workspace連携の使い方を教えてください。
 
-公式ドキュメント：https://developers.google.com/workspace
-やりたいこと：Gmail/Drive/Chatのデータを取得して分析できるようにする。
+私の業務：
+- Gmailの一括分類・優先度付け
+- Driveの共有フォルダの整理
+- Calendarで来週の予定整理
 
-事前準備：
-- Google Cloud Consoleでプロジェクト「my-company-ai」作成済み
-- Gmail API、Drive API、Chat API有効化済み
+それぞれのプロンプト例を3つずつ提案してください。
+すぐ使える形で。</code></pre>
 
-必要なライブラリやコマンドは全部AIで実行してください。
-分からないことは公式ドキュメントを読んで対応してください。</code></pre>
+<h3>P27. カスタムMCPの追加（Chatwork）</h3>
+<p><strong>使用モード：</strong> 💬 Chat</p>
+<pre><code>ChatworkのカスタムMCPをセットアップしてください。
 
-<h3>P27. Chatwork API連携</h3>
-<pre><code>ChatworkのAPI連携をセットアップしてください。
-
-APIトークン：[コピーしたトークンをここに貼る]
+APIトークン：[ここに貼る]
 公式ドキュメント：https://developer.chatwork.com/
 
 やりたいこと：
@@ -531,34 +555,36 @@ APIトークン：[コピーしたトークンをここに貼る]
 - 過去30日分を取得して分析
 - 案件管理に使えるようにする
 
-セットアップ完了後、テストとして「営業」ルームの最新10件を取得してください。</code></pre>
+セットアップ手順を教えてください。
+完了したら「営業」ルームの最新10件を取得してテストもお願いします。</code></pre>
 
 <h3>P28. エラーの解決依頼</h3>
-<pre><code>以下のエラーが出ました。原因と解決策を教えてください：
+<p><strong>使用モード：</strong> 💬 Chat（スクショ添付）</p>
+<pre><code>以下の画面で困っています。
 
-[エラーメッセージを全文貼り付け]
+[スクショを貼り付け]
 
 私の状況：
 - OS：[Mac/Windows]
 - 作業内容：[何をしようとしていたか]
-- インストール済み：[関連ツール]
 
 最も可能性の高い原因と、その解決手順を順番に教えてください。
 私が初心者でも分かるように、専門用語には説明を添えてください。</code></pre>
 
-<h3>P29. パッケージのアップデート</h3>
-<pre><code>このプロジェクトで使われているパッケージを全部最新にアップデートしてください。
+<h3>P29. プラン見直しの相談</h3>
+<p><strong>使用モード：</strong> 💬 Chat</p>
+<pre><code>現在私は Claude [プラン名] を使っています。
 
-手順：
-1. 現在のバージョンを一覧化
-2. 最新版との差分を確認
-3. 互換性に問題がないか調査
-4. 段階的にアップデート（依存関係を考慮）
-5. アップデート後、簡単な動作確認
+最近の利用状況：
+- 1日あたりの利用時間：[時間]
+- 並列処理：[件数]
+- メッセージ制限：[達するか/達しないか]
+- 主な用途：[業務内容]
 
-アップデートのレポートを update_log.md に保存。</code></pre>
+最適なプランを提案してください。アップグレード/ダウングレード両方の視点で。</code></pre>
 
-<h3>P30. Voice In入力の活用</h3>
+<h3>P30. Voice In入力の整形</h3>
+<p><strong>使用モード：</strong> 💬 Chat</p>
 <pre><code>音声入力で長文を喋りました。
 以下のテキストは音声認識のため、誤字や口語表現が含まれています。
 
@@ -571,13 +597,13 @@ APIトークン：[コピーしたトークンをここに貼る]
 4. 段落分け
 5. 適切な見出し付加
 
-出力：clean_text.md</code></pre>
+Artifactsで整形後のドキュメントを表示してください。</code></pre>
 
 <h2>プロンプトを資産化するコツ</h2>
 
 <div class="callout callout-tip">
-  <div class="callout-title">💡 my_prompts.md を作る</div>
-  <p>このページのプロンプトでうまくいったものを、自分の <code>my_prompts.md</code> にコピペ保存。カスタマイズしながら自分専用のプロンプト集を作りましょう。</p>
+  <div class="callout-title">💡 「My Prompts」Projectを作る</div>
+  <p>このページのプロンプトでうまくいったものを、Projects内の「My Prompts」ノートに貼り付け。カスタマイズしながら自分専用のプロンプト集を作りましょう。</p>
 </div>
 
 <div class="callout callout-info">
@@ -597,7 +623,7 @@ APIトークン：[コピーしたトークンをここに貼る]
 </div>
 
 <div class="footer">
-  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+  <p>© 2026 エイムハイ株式会社 / Claude Academy</p>
 </div>
 
 </main>

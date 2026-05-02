@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>第2章 セットアップ編 | Claude Code Academy</title>
+<title>第2章 セットアップ | Claude Academy</title>
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='42' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECLA%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 <div class="progress-bar"></div>
@@ -15,10 +15,10 @@
 
 <aside class="sidebar">
   <div class="sidebar-header">
-    <div class="sidebar-logo">CC</div>
+    <div class="sidebar-logo">CL</div>
     <div>
-      <div class="sidebar-title">Claude Code Academy</div>
-      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+      <div class="sidebar-title">Claude Academy</div>
+      <div class="sidebar-subtitle">Desktop AppでAIを仕事に</div>
     </div>
   </div>
   <div class="search-box">
@@ -34,9 +34,9 @@
   <div class="nav-section">
     <div class="nav-section-title">基礎編</div>
     <ul class="nav-list">
-      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
-      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
-      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>Claudeの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>Chat/Work/Codeの基本</a></li>
     </ul>
   </div>
   <div class="nav-section">
@@ -75,9 +75,9 @@
   <div class="breadcrumb">
     <a href="index.html">ホーム</a> <span>›</span> <span>基礎編</span> <span>›</span> <span>第2章</span>
   </div>
-  <h1>第2章：セットアップ編</h1>
+  <h1>第2章：セットアップ</h1>
   <p style="font-size: 1.1rem; color: var(--text-light);">
-    Cursor・Claude Codeのインストールから初期設定まで。30分で「AIにPCを操作させられる状態」を作ります。
+    Claude Desktop Appのインストールから初期設定まで、30分で使える状態にします。ターミナルは一切使いません。
   </p>
   <div class="meta">
     <div class="meta-item">📖 読了：約30分</div>
@@ -90,13 +90,14 @@
   <div class="toc-title">この章の目次</div>
   <ul class="toc-list">
     <li><a href="#prep">2-1. 事前準備チェックリスト</a></li>
-    <li><a href="#cursor-install">2-2. Cursorのインストール（15分）</a></li>
-    <li><a href="#cursor-config">2-3. Cursorの初期設定</a></li>
-    <li><a href="#cc-install">2-4. Claude Codeのセットアップ（15分）</a></li>
-    <li><a href="#voice">2-5. 音声入力ツールの導入（推奨）</a></li>
-    <li><a href="#verify">2-6. 動作確認：初めてのAI指示</a></li>
-    <li><a href="#trouble">2-7. セットアップでよくあるトラブル</a></li>
-    <li><a href="#summary">2-8. この章のまとめ</a></li>
+    <li><a href="#install">2-2. Claude Desktop Appのインストール（5分）</a></li>
+    <li><a href="#account">2-3. アカウント作成とログイン（5分）</a></li>
+    <li><a href="#config">2-4. 初期設定（5分）</a></li>
+    <li><a href="#three-modes">2-5. 3モードの切り替えを試す（5分）</a></li>
+    <li><a href="#voice">2-6. 音声入力ツールの導入（推奨）</a></li>
+    <li><a href="#verify">2-7. 動作確認：初めてのAI指示</a></li>
+    <li><a href="#trouble">2-8. セットアップでよくあるトラブル</a></li>
+    <li><a href="#summary">2-9. この章のまとめ</a></li>
   </ul>
 </div>
 
@@ -106,32 +107,31 @@
 
 <ul class="checklist">
   <li>PC（Mac または Windows）：メモリ8GB以上推奨（4GBでも動くがやや遅い）</li>
-  <li>Googleアカウント（できれば<strong>会社のWorkspaceアカウント</strong>）</li>
+  <li>メールアドレス（業務用推奨）</li>
   <li>クレジットカード（Pro契約時に使用、最初は無料でOK）</li>
   <li>安定したインターネット環境</li>
-  <li>ストレージ空き容量5GB以上</li>
-  <li>管理者権限（インストールに必要）</li>
+  <li>ストレージ空き容量2GB以上</li>
 </ul>
 
 <div class="callout callout-warning">
   <div class="callout-title">⚠️ 会社のPCで作業する方へ</div>
-  <p>会社のIT管理者の許可が必要な場合があります。事前に「業務でAIツール（Cursor）を導入したい」と相談しておきましょう。</p>
+  <p>会社のIT管理者の許可が必要な場合があります。事前に「業務でAIツール（Claude Desktop App）を導入したい」と相談しておきましょう。</p>
 </div>
 
-<h2 id="cursor-install">2-2. Cursorのインストール（15分）</h2>
+<h2 id="install">2-2. Claude Desktop Appのインストール（5分）</h2>
 
 <ol class="steps">
   <li>
     <div class="step-title">公式サイトを開く</div>
     <p>ブラウザで以下のURLを開きます。</p>
-    <pre><code>https://www.cursor.com/</code></pre>
+    <pre><code>https://claude.ai/download</code></pre>
     <div class="callout callout-warning">
-      <p><strong>偽サイトに注意：</strong> 検索結果の上に出るのは広告の場合があります。URLが <code>cursor.com</code> であることを必ず確認してください。</p>
+      <p><strong>偽サイトに注意：</strong> URLが <code>claude.ai</code> または <code>anthropic.com</code> であることを必ず確認してください。検索結果の上に出るのは広告の場合があります。</p>
     </div>
   </li>
   <li>
     <div class="step-title">Downloadボタンをクリック</div>
-    <p>画面右上の「<strong>Download</strong>」ボタンをクリック。お使いのOS（Mac / Windows / Linux）に合ったインストーラーが自動でダウンロードされます。</p>
+    <p>お使いのOSに合わせて「Download for Mac」または「Download for Windows」をクリック。インストーラーが自動でダウンロードされます。</p>
   </li>
   <li>
     <div class="step-title">インストーラーを実行</div>
@@ -142,14 +142,15 @@
       </div>
       <div class="tab-content active" data-tab="mac">
         <ul>
-          <li>ダウンロードした <code>.dmg</code> ファイルをダブルクリック</li>
-          <li>表示された <code>Install Cursor.app</code> を「アプリケーション」フォルダにドラッグ</li>
+          <li>ダウンロードした <code>Claude.dmg</code> ファイルをダブルクリック</li>
+          <li>表示された <code>Claude.app</code> を「アプリケーション」フォルダにドラッグ</li>
+          <li>「アプリケーション」フォルダを開いて Claude を起動</li>
           <li>初回起動時に「インターネットからダウンロードしました」と警告が出たら<strong>「開く」</strong>をクリック</li>
         </ul>
       </div>
       <div class="tab-content" data-tab="win">
         <ul>
-          <li>ダウンロードした <code>.exe</code> ファイルをダブルクリック</li>
+          <li>ダウンロードした <code>ClaudeSetup.exe</code> ファイルをダブルクリック</li>
           <li>「不明な発行元」と警告が出たら「<strong>詳細情報</strong>」→「<strong>実行</strong>」をクリック</li>
           <li>インストール先はデフォルトのままでOK</li>
           <li>「完了」をクリックして自動起動</li>
@@ -157,249 +158,195 @@
       </div>
     </div>
   </li>
+  <li>
+    <div class="step-title">起動確認</div>
+    <p>Claudeのロゴと「Welcome to Claude」の画面が表示されればインストール成功です。</p>
+  </li>
 </ol>
 
-<h2 id="cursor-config">2-3. Cursorの初期設定</h2>
-
-<p>初回起動時に、いくつかの質問が表示されます。以下のように選んでください。</p>
-
-<table>
-  <thead>
-    <tr>
-      <th>質問項目</th>
-      <th>選ぶもの</th>
-      <th>理由</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>キーボードショートカット</td>
-      <td><strong>Default（VS Code）</strong></td>
-      <td>標準的で迷わない</td>
-    </tr>
-    <tr>
-      <td>言語</td>
-      <td><strong>日本語</strong> と入力</td>
-      <td>画面が日本語になる</td>
-    </tr>
-    <tr>
-      <td>Codebase-wide</td>
-      <td><strong>Enabled</strong></td>
-      <td>フォルダ全体を見させるため</td>
-    </tr>
-    <tr>
-      <td>Install "code" / "cursor"</td>
-      <td><strong>両方クリック</strong></td>
-      <td>ターミナル連携用</td>
-    </tr>
-    <tr>
-      <td>拡張機能</td>
-      <td><strong>Start from Scratch</strong></td>
-      <td>最初は何も入れない</td>
-    </tr>
-    <tr>
-      <td>データ収集</td>
-      <td><strong>Privacy Mode</strong></td>
-      <td>業務情報を守るため</td>
-    </tr>
-  </tbody>
-</table>
-
-<h3>アカウント作成</h3>
+<h2 id="account">2-3. アカウント作成とログイン（5分）</h2>
 
 <ol class="steps">
   <li>
-    <div class="step-title">Sign Up画面を開く</div>
-    <p>初期設定後、Sign Up画面が表示されます。表示されない場合は、画面右下のアカウントアイコンから。</p>
-  </li>
-  <li>
-    <div class="step-title">登録方法を選択</div>
-    <p>以下の3つから選べます：</p>
+    <div class="step-title">「Sign Up」または「Continue with Google」をクリック</div>
+    <p>初回起動時にログイン画面が表示されます。以下から選べます：</p>
     <ul>
-      <li><strong>Googleでログイン（推奨）</strong>：1クリックで完了</li>
-      <li>GitHubでログイン</li>
+      <li><strong>Continue with Google（推奨）</strong>：1クリックで完了</li>
+      <li>Continue with Apple</li>
       <li>メールアドレスで登録</li>
     </ul>
   </li>
   <li>
+    <div class="step-title">アカウント情報を入力</div>
+    <p>メール登録の場合：</p>
+    <ul>
+      <li>名前：本名（業務利用なら推奨）</li>
+      <li>メールアドレス：業務用推奨</li>
+      <li>パスワード：強固なものを設定</li>
+    </ul>
+    <p>確認メールが届くので、リンクをクリックして認証完了。</p>
+  </li>
+  <li>
     <div class="step-title">プラン選択</div>
     <p>最初は<strong>「Free」プラン</strong>でOK。後でいつでもアップグレードできます。</p>
-  </li>
-</ol>
-
-<h3>日本語化（自動でならない場合）</h3>
-
-<p>もし画面が英語のままなら、以下の手順で日本語に変えられます。</p>
-
-<ol class="steps">
-  <li>
-    <div class="step-title">コマンドパレットを開く</div>
-    <p>メニューの <code>View</code> → <code>Command Palette</code></p>
-    <p>または、ショートカット：</p>
     <ul>
-      <li>Mac：<kbd>Cmd</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd></li>
-      <li>Win：<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd></li>
+      <li>Free：1日数十回まで利用可</li>
+      <li>Pro：$20/月、無制限利用</li>
+      <li>Max $100：本格利用、5倍枠</li>
+      <li>Max $200：プロ向け、20倍枠</li>
     </ul>
   </li>
   <li>
-    <div class="step-title">表示言語を変更</div>
-    <p>表示されたバーに以下を入力してEnter：</p>
-    <pre><code>Configure Display Language</code></pre>
-    <p>言語リストから「<strong>日本語</strong>」を選択</p>
+    <div class="step-title">利用規約に同意</div>
+    <p>利用規約・プライバシーポリシーを確認 → 「同意する」</p>
+  </li>
+</ol>
+
+<h2 id="config">2-4. 初期設定（5分）</h2>
+
+<h3>言語設定を日本語に</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">設定画面を開く</div>
+    <p>画面右上のアカウントアイコンをクリック → 「Settings（設定）」</p>
+  </li>
+  <li>
+    <div class="step-title">Languageを変更</div>
+    <p>「Display Language」または「言語」から「日本語」を選択</p>
   </li>
   <li>
     <div class="step-title">再起動</div>
-    <p>「Restart」をクリックしてCursorが再起動します。日本語表示になっているはずです。</p>
+    <p>設定保存後、Claudeが日本語表示になります。</p>
   </li>
 </ol>
 
-<h2 id="cc-install">2-4. Claude Codeのセットアップ（15分）</h2>
+<h3>外観テーマの設定</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>テーマ</th>
+      <th>おすすめ用途</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Light（明るい）</td>
+      <td>日中の業務利用</td>
+    </tr>
+    <tr>
+      <td>Dark（暗い）</td>
+      <td>夜間作業、目に優しい</td>
+    </tr>
+    <tr>
+      <td>System（OS設定に従う）</td>
+      <td>自動切替で楽</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>プライバシー設定</h3>
+
+<div class="callout callout-tip">
+  <div class="callout-title">💡 業務利用なら「学習に使わない」設定を確認</div>
+  <p>Settings → Privacy で、Anthropicが入力データをモデル学習に使わないオプションを確認しましょう。Claude Pro/Max では<strong>デフォルトで学習されません</strong>。</p>
+</div>
+
+<h3>キーボードショートカット（Mac/Win共通）</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>ショートカット</th>
+      <th>機能</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><kbd>Cmd/Ctrl</kbd> + <kbd>N</kbd></td>
+      <td>新しいチャット</td>
+    </tr>
+    <tr>
+      <td><kbd>Cmd/Ctrl</kbd> + <kbd>K</kbd></td>
+      <td>クイック検索</td>
+    </tr>
+    <tr>
+      <td><kbd>Cmd/Ctrl</kbd> + <kbd>,</kbd></td>
+      <td>設定を開く</td>
+    </tr>
+    <tr>
+      <td><kbd>Enter</kbd></td>
+      <td>送信</td>
+    </tr>
+    <tr>
+      <td><kbd>Shift</kbd> + <kbd>Enter</kbd></td>
+      <td>改行</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="three-modes">2-5. 3モードの切り替えを試す（5分）</h2>
+
+<p>Claude Desktop Appを開いたら、画面上部または左サイドバーに3つのモードが並んでいます。</p>
+
+<h3>💬 Chatモードを試す</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">画面上の「Chat」をクリック</div>
+    <p>デフォルトで開いているはずです。普通のチャット画面が表示されます。</p>
+  </li>
+  <li>
+    <div class="step-title">挨拶してみる</div>
+    <p>下のテキスト欄に：</p>
+    <pre><code>こんにちは。あなたは何ができますか?</code></pre>
+    <p>と打って Enter。Claudeから返事が返ってきたら成功です。</p>
+  </li>
+</ol>
+
+<h3>📂 Workモードを試す</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">画面上の「Work」をクリック</div>
+    <p>新しい画面が表示され、ファイル・フォルダをドラッグできるエリアが現れます。</p>
+  </li>
+  <li>
+    <div class="step-title">フォルダをドラッグ</div>
+    <p>FinderまたはエクスプローラーからDownloadsフォルダを<strong>そのままドラッグ&ドロップ</strong></p>
+  </li>
+  <li>
+    <div class="step-title">指示を出す</div>
+    <pre><code>このフォルダの中身を確認して、
+何が入っているか整理して教えてください</code></pre>
+    <p>Claudeがフォルダ内容を分析して、整理して教えてくれます。</p>
+  </li>
+</ol>
+
+<h3>⚡ Codeモードを試す（任意）</h3>
+
+<ol class="steps">
+  <li>
+    <div class="step-title">画面上の「Code」をクリック</div>
+    <p>Claude Codeが内部で起動します。</p>
+  </li>
+  <li>
+    <div class="step-title">並列処理の指示</div>
+    <pre><code>このDownloadsフォルダの全PDFを読んで、
+要約を一覧表にしてください</code></pre>
+    <p>裏側で複数のファイルを並列処理してくれます。</p>
+  </li>
+</ol>
 
 <div class="callout callout-info">
-  <div class="callout-title">📍 ここからが本題</div>
-  <p>Claude Codeは<strong>ターミナル</strong>から動かすAIです。最初は怖く見えますが、コマンドを覚える必要は一切ありません。コピペするだけで動きます。</p>
+  <div class="callout-title">📍 最初はChatとWorkだけで十分</div>
+  <p>Codeモードは「もっとパワーが欲しい」と感じたタイミングで触ればOK。<strong>無理に最初から3モードすべて使う必要はありません。</strong></p>
 </div>
 
-<h3>ステップ1：Cursorでフォルダを開く</h3>
+<h2 id="voice">2-6. 音声入力ツールの導入（推奨）</h2>
 
-<ol class="steps">
-  <li>
-    <div class="step-title">Cursorを起動</div>
-    <p>アプリを開きます。</p>
-  </li>
-  <li>
-    <div class="step-title">Open Project（プロジェクトを開く）をクリック</div>
-    <p>画面に「Open Project」または「フォルダを開く」のボタンがあります。</p>
-    <div class="callout callout-tip">
-      <div class="callout-title">💡 用語の整理</div>
-      <p>「プロジェクト」「ディレクトリ」「ディレクトリー」「フォルダ」── 全部同じ意味です。AIや開発者は色々な呼び方をしますが、すべて「フォルダ」のことです。</p>
-    </div>
-  </li>
-  <li>
-    <div class="step-title">普段使っているフォルダを選ぶ</div>
-    <p>以下のいずれかを選ぶのが推奨です：</p>
-    <table>
-      <thead>
-        <tr>
-          <th>こんな人は…</th>
-          <th>こんなフォルダを選ぶ</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>クライアントが多い人</td>
-          <td>クライアント親フォルダ</td>
-        </tr>
-        <tr>
-          <td>自分の業務だけ</td>
-          <td>「自分専用」のフォルダ</td>
-        </tr>
-        <tr>
-          <td>とりあえず試したい</td>
-          <td><code>Downloads</code> フォルダ</td>
-        </tr>
-      </tbody>
-    </table>
-    <p>※フォルダの中身が空だとAIへの指示がしにくいので、<strong>何かしら入っているフォルダ</strong>を選ぶのが重要です。</p>
-  </li>
-</ol>
-
-<h3>ステップ2：ターミナルを開く</h3>
-
-<div class="shortcut-grid">
-  <div class="shortcut-card">
-    <div class="shortcut-keys">
-      <kbd>Cmd</kbd>
-      <span class="shortcut-plus">+</span>
-      <kbd>J</kbd>
-    </div>
-    <div class="shortcut-name">ターミナル開閉（Mac）</div>
-    <div class="shortcut-desc">画面の下に黒い画面が出る</div>
-  </div>
-  <div class="shortcut-card">
-    <div class="shortcut-keys">
-      <kbd>Ctrl</kbd>
-      <span class="shortcut-plus">+</span>
-      <kbd>J</kbd>
-    </div>
-    <div class="shortcut-name">ターミナル開閉（Win）</div>
-    <div class="shortcut-desc">画面の下に黒い画面が出る</div>
-  </div>
-</div>
-
-<div class="callout callout-info">
-  <div class="callout-title">❓ ターミナルとは？</div>
-  <p>PCの中のあらゆる操作をするための場所。怖そうに見えますが、<strong>「AIに指示する場所」と思えばOK</strong>です。コマンドを覚える必要はありません。</p>
-</div>
-
-<h3>ステップ3：Node.jsをインストール（必要な場合）</h3>
-
-<p>Claude Codeを動かすには、Node.jsという基盤ツールが必要です。すでにインストール済みの方はスキップしてください。</p>
-
-<details>
-  <summary>Node.jsがインストール済みか確認する方法</summary>
-  <p>ターミナルで以下を入力してEnter：</p>
-  <pre><code>node --version</code></pre>
-  <p>バージョン番号（例：<code>v20.10.0</code>）が表示されればインストール済み。<code>command not found</code> と出たら未インストールです。</p>
-</details>
-
-<details>
-  <summary>Node.jsをインストールする方法（簡単）</summary>
-  <p>最も簡単なのは、AIに任せること。ターミナルで <code>claude</code> と打って起動できなかったら、こうチャット欄に貼り付けるだけ：</p>
-  <pre><code>このパソコンにNode.jsをインストールしてください。
-そのあとClaude Codeも入れてください。</code></pre>
-  <p>AIがすべてやってくれます。</p>
-</details>
-
-<h3>ステップ4：Claude Codeをインストール</h3>
-
-<ol class="steps">
-  <li>
-    <div class="step-title">ターミナルにコマンドを貼り付け</div>
-    <p>以下のコマンドをコピーして、ターミナル（黒い画面）に貼り付けてEnter：</p>
-    <pre><code>npm install -g @anthropic-ai/claude-code</code></pre>
-    <p>1〜3分ほど待ちます。文字がたくさん流れますが、正常な動作です。</p>
-  </li>
-  <li>
-    <div class="step-title">完了確認</div>
-    <p>最後に <code>added X packages</code> のようなメッセージが出たら成功です。</p>
-  </li>
-</ol>
-
-<div class="callout callout-error">
-  <div class="callout-title">❌ エラーが出たら？</div>
-  <p>そのエラー文を全部コピーして、Cursorのチャット欄（右側）に貼り付け、「<strong>このエラーが出たんだけど直して</strong>」と聞いてください。AIが自動で解決してくれます。</p>
-</div>
-
-<h3>ステップ5：Claude Codeを起動</h3>
-
-<ol class="steps">
-  <li>
-    <div class="step-title">起動コマンド入力</div>
-    <p>ターミナルで：</p>
-    <pre><code>claude</code></pre>
-    <p>と入力 → Enter</p>
-  </li>
-  <li>
-    <div class="step-title">ブラウザでログイン</div>
-    <p>初回はブラウザが自動で開き、Anthropicアカウントでのログインを求められます。</p>
-    <p>アカウントを持っていない方は、ここで作成（無料）。</p>
-  </li>
-  <li>
-    <div class="step-title">権限を許可</div>
-    <p>「Authorize（許可）」をクリック。ターミナルに戻ると、ログイン完了のメッセージが出ています。</p>
-  </li>
-  <li>
-    <div class="step-title">完了</div>
-    <p>ターミナル内でClaudeが応答する画面が出れば成功です。試しに以下のように打ってEnter：</p>
-    <pre><code>こんにちは、何ができますか?</code></pre>
-    <p>AIから返事が返ってきたら、セットアップ完了です。</p>
-  </li>
-</ol>
-
-<h2 id="voice">2-5. 音声入力ツールの導入（推奨）</h2>
-
-<p>タイピングより<strong>5倍速く</strong>指示できるため、業務効率が劇的に上がります。</p>
+<p>タイピングより<strong>5倍速く</strong>指示できるため、業務効率が劇的に上がります。Claude Desktop Appに直接喋れるようになります。</p>
 
 <table>
   <thead>
@@ -421,104 +368,88 @@
       <td><strong>AquaVoice</strong></td>
       <td>有料 月$10〜</td>
       <td>高精度。日本語の癖を学習</td>
-      <td>★★ 中級者向け</td>
+      <td>★★★ 中級者向け</td>
     </tr>
     <tr>
       <td><strong>Typress</strong></td>
       <td>有料 月$15〜</td>
       <td>プロ用。専門用語に強い</td>
-      <td>★ プロ向け</td>
+      <td>★★ プロ向け</td>
+    </tr>
+    <tr>
+      <td>Macの音声入力</td>
+      <td>無料</td>
+      <td>OS標準。<kbd>Fn</kbd>×2で起動</td>
+      <td>★★ Mac限定</td>
     </tr>
   </tbody>
 </table>
 
-<h3>Voice Inのインストール（無料・3分で完了）</h3>
+<h3>AquaVoiceのインストール（推奨・5分）</h3>
 
 <ol class="steps">
   <li>
-    <div class="step-title">Chrome拡張ストアを開く</div>
-    <p>Chromeで以下を検索：</p>
-    <pre><code>Voice In Chrome 拡張</code></pre>
-    <p>または直接：<code>https://chromewebstore.google.com/</code> で「Voice In」検索</p>
+    <div class="step-title">公式サイトでダウンロード</div>
+    <p><code>https://withaqua.com/</code> にアクセス → 「Download」</p>
   </li>
   <li>
-    <div class="step-title">「Chromeに追加」をクリック</div>
-    <p>確認ダイアログで「拡張機能を追加」をクリック</p>
+    <div class="step-title">インストール＆ショートカット設定</div>
+    <p>インストール後、ショートカットキー（例：<kbd>Fn</kbd>長押し）を設定</p>
   </li>
   <li>
-    <div class="step-title">ショートカット設定</div>
-    <p>Voice Inの設定画面で、起動ショートカットを設定（例：<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>9</kbd>）</p>
-  </li>
-  <li>
-    <div class="step-title">マイク許可</div>
-    <p>初回利用時にマイクの利用許可が求められます。「許可」をクリック。</p>
-  </li>
-  <li>
-    <div class="step-title">使ってみる</div>
-    <p>Cursorのチャット欄でショートカットを押す → マイクで話す → 文字起こしされる</p>
+    <div class="step-title">Claude Desktop Appで使う</div>
+    <p>Claudeのテキスト欄でショートカット押す → マイクで話す → 自動で文字起こし → そのまま送信</p>
   </li>
 </ol>
 
-<h2 id="verify">2-6. 動作確認：初めてのAI指示</h2>
+<h2 id="verify">2-7. 動作確認：初めてのAI指示</h2>
 
-<p>セットアップが完了したか確認するため、簡単なテストをしてみましょう。</p>
+<p>セットアップが完了したか確認するため、3モードを順に試してみましょう。</p>
 
-<h3>テスト1：チャットでAIと話す</h3>
+<h3>テスト1：Chatで挨拶</h3>
 
-<ol class="steps">
-  <li>
-    <div class="step-title">チャット欄を開く</div>
-    <p>Cursorで <kbd>Cmd</kbd>+<kbd>L</kbd>（Mac）または <kbd>Ctrl</kbd>+<kbd>L</kbd>（Win）を押すと、画面右側にチャット欄が出ます。</p>
-  </li>
-  <li>
-    <div class="step-title">挨拶してみる</div>
-    <p>以下のように打ってEnter：</p>
-    <pre><code>こんにちは。あなたは何ができますか？</code></pre>
-    <p>AIから返事が返ってくれば成功です。</p>
-  </li>
-</ol>
+<pre><code>こんにちは。私はこれからあなたを業務で使い始めます。
+私が最初にやるべきこと3つを教えてください。</code></pre>
 
-<h3>テスト2：フォルダの中身を見せる</h3>
+<p>Claudeが具体的なアドバイスを返してくれます。</p>
+
+<h3>テスト2：Workでフォルダ整理</h3>
 
 <ol class="steps">
   <li>
-    <div class="step-title">フォルダを把握させる</div>
-    <p>チャット欄に：</p>
-    <pre><code>このフォルダの中に何が入っているか教えてください。</code></pre>
+    <div class="step-title">Workモードに切り替え</div>
   </li>
   <li>
-    <div class="step-title">「Continue（続ける）」をクリック</div>
-    <p>AIが「フォルダを見ていいですか？」と確認するので、「Continue」または「Allow」をクリック。</p>
+    <div class="step-title">Downloadsフォルダをドラッグ</div>
+  </li>
+  <li>
+    <div class="step-title">指示を送信</div>
+    <pre><code>このフォルダの中身を整理して、
+類似ファイルをサブフォルダに分類してください。
+
+- 画像は images/ に
+- PDFは documents/ に
+- 圧縮ファイルは archives/ に
+- 1ヶ月以上前のファイルは _old/ に</code></pre>
   </li>
   <li>
     <div class="step-title">結果を確認</div>
-    <p>AIがフォルダ内のファイル一覧と内容を分析して教えてくれます。これが見れれば、<strong>「AIにPCを操作させる」セットアップは完了</strong>です。</p>
+    <p>Finderで実際のフォルダを開いて、整理されているか確認。</p>
   </li>
 </ol>
 
-<h3>テスト3：Claude Codeで対話</h3>
+<h3>テスト3：Artifactsの体験</h3>
 
-<ol class="steps">
-  <li>
-    <div class="step-title">ターミナルを開く</div>
-    <p><kbd>Cmd</kbd>+<kbd>J</kbd>（Mac）または <kbd>Ctrl</kbd>+<kbd>J</kbd>（Win）でターミナル表示</p>
-  </li>
-  <li>
-    <div class="step-title">Claudeを起動</div>
-    <pre><code>claude</code></pre>
-  </li>
-  <li>
-    <div class="step-title">指示してみる</div>
-    <pre><code>このフォルダの中身をリストアップして、
-ファイルが多い順に教えて</code></pre>
-    <p>これも動けば、Claude Codeも正常に動いています。</p>
-  </li>
-</ol>
+<p>Chatモードで以下のように打ってみてください：</p>
 
-<h2 id="trouble">2-7. セットアップでよくあるトラブル</h2>
+<pre><code>シンプルな名刺管理用のExcelテンプレートを作って</code></pre>
+
+<p>右側にArtifactsパネルが開き、Excelっぽいファイルが生成されます。<strong>ダウンロードボタン</strong>でそのまま保存可能。</p>
+
+<h2 id="trouble">2-8. セットアップでよくあるトラブル</h2>
 
 <details class="faq-item">
-  <summary class="faq-question">Cursorが起動しない（Mac）</summary>
+  <summary class="faq-question">Claude Desktop Appが起動しない（Mac）</summary>
   <div class="faq-answer">
     <p><strong>原因：</strong> セキュリティ設定でブロックされている可能性があります。</p>
     <p><strong>解決策：</strong> 「システム設定」→「プライバシーとセキュリティ」→「このまま開く」をクリック。</p>
@@ -526,80 +457,88 @@
 </details>
 
 <details class="faq-item">
-  <summary class="faq-question">「npm: command not found」と出る</summary>
+  <summary class="faq-question">ログイン画面で「メールが届かない」</summary>
   <div class="faq-answer">
-    <p><strong>原因：</strong> Node.jsがインストールされていません。</p>
-    <p><strong>解決策：</strong> AIに以下のように指示すると自動でやってくれます：</p>
-    <pre><code>このPCにNode.jsをインストールして、
-そのあとClaude Codeも入れてください。</code></pre>
+    <p><strong>原因：</strong> 迷惑メールフォルダに振り分けられている可能性。</p>
+    <p><strong>解決策：</strong></p>
+    <ul>
+      <li>迷惑メールフォルダを確認</li>
+      <li>「resend email（再送）」をクリック</li>
+      <li>5分待っても来なければ別のメールアドレスで再試行</li>
+    </ul>
   </div>
 </details>
 
 <details class="faq-item">
-  <summary class="faq-question">「permission denied」エラー</summary>
+  <summary class="faq-question">Workモードでフォルダがドラッグできない</summary>
   <div class="faq-answer">
-    <p><strong>原因：</strong> 権限が足りません。</p>
-    <p><strong>解決策：</strong> Macなら <code>sudo</code> を頭につけて実行：</p>
-    <pre><code>sudo npm install -g @anthropic-ai/claude-code</code></pre>
-    <p>パスワードを聞かれたら、PCのログインパスワードを入力（画面には何も表示されないが入力されている）。</p>
+    <p><strong>原因：</strong> ファイル単位でしか受け付けないバージョンの可能性、またはフォルダのアクセス権限不足。</p>
+    <p><strong>解決策：</strong></p>
+    <ul>
+      <li>Claudeを最新版にアップデート（Settings → About → Check for Updates）</li>
+      <li>フォルダの中身を選択してドラッグ</li>
+      <li>個別ファイルから試す</li>
+    </ul>
   </div>
 </details>
 
 <details class="faq-item">
-  <summary class="faq-question">Claude Codeで「ログインできません」</summary>
+  <summary class="faq-question">「メッセージリミットに達しました」と出る</summary>
   <div class="faq-answer">
-    <p><strong>原因：</strong> ブラウザでブロックされている可能性。</p>
-    <p><strong>解決策：</strong> ターミナルで以下を実行してログイン状態をリセット：</p>
-    <pre><code>claude logout
-claude login</code></pre>
+    <p><strong>原因：</strong> Free プランの利用上限（1日数十回）に到達。</p>
+    <p><strong>解決策：</strong></p>
+    <ul>
+      <li>数時間待つ → リセットされる</li>
+      <li>業務利用なら<strong>Pro $20</strong>にアップグレード（実質無制限）</li>
+    </ul>
   </div>
 </details>
 
 <details class="faq-item">
-  <summary class="faq-question">Cursorのチャット欄が出てこない</summary>
+  <summary class="faq-question">3モード（Chat/Work/Code）が表示されない</summary>
   <div class="faq-answer">
-    <p><strong>解決策：</strong> <kbd>Cmd</kbd>+<kbd>L</kbd>（Mac）または <kbd>Ctrl</kbd>+<kbd>L</kbd>（Win）を押してください。1回押すと開閉します。それでも出ない場合は、画面右上のアイコンから「Toggle AI Pane」をクリック。</p>
+    <p><strong>原因：</strong> アプリのバージョンが古い可能性。</p>
+    <p><strong>解決策：</strong> Settings → About → 最新版にアップデート。</p>
   </div>
 </details>
 
 <details class="faq-item">
-  <summary class="faq-question">フォルダを開いたら大量の警告が出る</summary>
+  <summary class="faq-question">Codeモードを使うとき何か追加でインストールは必要?</summary>
   <div class="faq-answer">
-    <p><strong>原因：</strong> Cursorがファイルの種類を識別しようとしている。</p>
-    <p><strong>解決策：</strong> 警告は無視してOK。「Don't show again」で消えます。</p>
+    <p><strong>A.</strong> 不要です。Claude Desktop AppにClaude Code機能が統合されているため、<strong>追加インストールやターミナル操作は一切不要</strong>です。Codeモードに切り替えるだけで使えます。</p>
   </div>
 </details>
 
-<h2 id="summary">2-8. この章のまとめ</h2>
+<h2 id="summary">2-9. この章のまとめ</h2>
 
 <ul class="checklist">
-  <li>Cursorをインストールできた</li>
-  <li>Cursorの初期設定（日本語化など）が完了した</li>
-  <li>Claude Codeをインストールできた</li>
-  <li>Claude Codeでログインできた</li>
-  <li>Voice In（音声入力）をインストールした</li>
-  <li>チャットでAIと会話できた</li>
-  <li>フォルダの中身をAIに見せられた</li>
+  <li>Claude Desktop Appをインストールできた</li>
+  <li>アカウント作成・ログインができた</li>
+  <li>初期設定（言語・テーマ・プライバシー）が完了した</li>
+  <li>Chat / Work / Codeの3モードを切り替えられた</li>
+  <li>音声入力ツールをインストール（任意）</li>
+  <li>Workモードでフォルダ整理を試せた</li>
+  <li>Artifactsを体験できた</li>
 </ul>
 
 <div class="callout callout-success">
   <div class="callout-title">🎉 おめでとうございます！</div>
-  <p>これで「AIにPCを操作させる」基盤が整いました。次の章では、覚えるべき基本操作（3つのショートカットだけ）を学びます。</p>
+  <p>これで「Desktop App上でAIを使う」基盤が整いました。次の章では、Chat / Work / Codeそれぞれの基本操作を、最初に覚えるポイントだけ絞って解説します。</p>
 </div>
 
 <div class="chapter-nav">
   <a href="chapter-1.html" class="chapter-nav-item">
     <div class="chapter-nav-label">← 前の章</div>
-    <div class="chapter-nav-title">第1章 AIツールの全体像</div>
+    <div class="chapter-nav-title">第1章 Claudeの全体像</div>
   </a>
   <a href="chapter-3.html" class="chapter-nav-item next">
     <div class="chapter-nav-label">次の章 →</div>
-    <div class="chapter-nav-title">第3章 基本操作編</div>
+    <div class="chapter-nav-title">第3章 Chat/Work/Codeの基本</div>
   </a>
 </div>
 
 <div class="footer">
-  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+  <p>© 2026 エイムハイ株式会社 / Claude Academy</p>
 </div>
 
 </main>

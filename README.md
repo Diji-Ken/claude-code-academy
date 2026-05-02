@@ -1,15 +1,17 @@
-# Claude Code Academy
+# Claude Academy
 
-AIに仕事を任せるための実践ガイド。Claude Code・Cursor・ChatGPTを使いこなして業務の半分をAIに任せるための、9章＋付録で完全網羅した研修サイト。
+Claude Desktop AppでAIを仕事に活かす実践ガイド。Chat / Work / Code の3モードを使って業務の半分をAIに任せるための、9章＋付録で完全網羅した研修サイト。
+
+**🌐 公開URL：** https://claude-code-academy-six.vercel.app/
 
 ## サイト構成
 
 ```
 claude-code-academy/
 ├── index.html              # トップページ（目次・概要）
-├── chapter-1.html          # 第1章 AIツールの全体像
-├── chapter-2.html          # 第2章 セットアップ編
-├── chapter-3.html          # 第3章 基本操作編
+├── chapter-1.html          # 第1章 Claudeの全体像
+├── chapter-2.html          # 第2章 セットアップ
+├── chapter-3.html          # 第3章 Chat/Work/Codeの基本
 ├── chapter-4.html          # 第4章 仕事を任せる15事例
 ├── chapter-5.html          # 第5章 業務システム連携
 ├── chapter-6.html          # 第6章 プロのコツ10選
@@ -26,9 +28,21 @@ claude-code-academy/
 └── README.md
 ```
 
-## ローカルで開く
+## 特徴
 
-ファイルをダブルクリックするだけ。または：
+### Claude Desktop App中心の構成
+- ターミナル/コマンドラインの知識は一切不要
+- Chat / Work / Code の3モードで業務をカバー
+- Projects機能で業務をテンプレ化
+- Connectors（Gmail/Slack/Notion等）でボタン1つの連携
+
+### こんな方におすすめ
+- Claudeを契約したのに使いこなせていない方
+- AIに不慣れで、ターミナル操作が怖い方
+- 社内研修としてAI導入を進めたい方
+- 業務の半分をAIに任せたい方
+
+## ローカルで開く
 
 ```bash
 cd /Users/m/Workspace/mirai/00_knowledge/clients/丸橋さん/code/claude-code-academy
@@ -38,71 +52,25 @@ open index.html
 ## ローカルサーバーで動かす（推奨）
 
 ```bash
-# Python 3が入っている場合
 python3 -m http.server 8000
-
 # その後ブラウザで http://localhost:8000 にアクセス
 ```
 
-または：
+## デプロイ
+
+GitHubにpushすれば、自動でVercelに反映されます。
 
 ```bash
-npx serve
+git add . && git commit -m "update: 内容更新" && git push
 ```
 
-## Vercelにデプロイ
-
-### 方法1：Vercel CLI（最速）
+または手動で：
 
 ```bash
-# Vercel CLIインストール（初回のみ）
-npm i -g vercel
-
-# デプロイ
-cd /Users/m/Workspace/mirai/00_knowledge/clients/丸橋さん/code/claude-code-academy
-vercel
-
-# 本番デプロイ
-vercel --prod
-```
-
-### 方法2：GitHub経由
-
-1. このフォルダをGitHubリポジトリにpush
-2. https://vercel.com/new で「Import Git Repository」
-3. リポジトリを選択 → Deployクリック
-4. 自動でURLが発行される
-
-### 方法3：ドラッグ＆ドロップ
-
-1. https://vercel.com/new
-2. このフォルダをそのままドラッグ
-3. Deployクリック
-
-## Cloudflare Pagesにデプロイ
-
-```bash
-# Wrangler CLIインストール
-npm i -g wrangler
-
-# デプロイ
-wrangler pages deploy .
-```
-
-## Netlifyにデプロイ
-
-```bash
-# Netlify CLIインストール
-npm i -g netlify-cli
-
-# デプロイ
-netlify deploy --prod --dir=.
+vercel --prod --scope thrends
 ```
 
 ## カスタマイズ
-
-### ロゴ変更
-`assets/styles.css` の `.sidebar-logo` クラス、各HTMLの `<link rel="icon">` 内SVG。
 
 ### カラーテーマ変更
 `assets/styles.css` 冒頭の `:root` 内の変数：
@@ -115,7 +83,7 @@ netlify deploy --prod --dir=.
 
 ### 章を追加・削除
 1. 新しい `chapter-X.html` を既存のテンプレートをコピーして作成
-2. 各HTMLのサイドバー部分（`<aside class="sidebar">`）にナビ項目を追加
+2. 各HTMLのサイドバー部分にナビ項目を追加
 
 ## 機能
 
@@ -128,24 +96,14 @@ netlify deploy --prod --dir=.
 - ✅ チェックリスト（永続化）
 - ✅ 印刷対応
 - ✅ シンタックスハイライト
+- ✅ 外部依存ゼロ（CDN不使用）
 
 ## 技術構成
 
 - 純粋なHTML/CSS/JavaScript（フレームワーク不要）
-- 外部ライブラリゼロ（CDN依存なし）
+- 外部ライブラリゼロ
 - ビルドプロセス不要
 - 即デプロイ可能
-
-## 共有方法
-
-### URLで共有
-Vercelデプロイ後、`https://your-project.vercel.app` をシェア
-
-### PDFで共有
-ブラウザの印刷機能 → PDF保存（各章ごと、または全章まとめて）
-
-### イントラ展開
-社内サーバーにアップロード → 社内URL発行
 
 ## ライセンス
 

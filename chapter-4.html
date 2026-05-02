@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>第4章 仕事を任せる15事例 | Claude Code Academy</title>
+<title>第4章 仕事を任せる15事例 | Claude Academy</title>
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='42' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECLA%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 <div class="progress-bar"></div>
@@ -15,10 +15,10 @@
 
 <aside class="sidebar">
   <div class="sidebar-header">
-    <div class="sidebar-logo">CC</div>
+    <div class="sidebar-logo">CL</div>
     <div>
-      <div class="sidebar-title">Claude Code Academy</div>
-      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+      <div class="sidebar-title">Claude Academy</div>
+      <div class="sidebar-subtitle">Desktop AppでAIを仕事に</div>
     </div>
   </div>
   <div class="search-box">
@@ -34,9 +34,9 @@
   <div class="nav-section">
     <div class="nav-section-title">基礎編</div>
     <ul class="nav-list">
-      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
-      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
-      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>Claudeの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>Chat/Work/Codeの基本</a></li>
     </ul>
   </div>
   <div class="nav-section">
@@ -77,7 +77,7 @@
   </div>
   <h1>第4章：仕事を任せる15事例</h1>
   <p style="font-size: 1.1rem; color: var(--text-light);">
-    実際の業務でそのまま使える15のプロンプト集。コピペして即使える形で紹介します。
+    Claude Desktop Appの3モードを使った15の実践例。各事例にどのモードを使うかを明記しています。
   </p>
   <div class="meta">
     <div class="meta-item">📖 読了：約40分</div>
@@ -89,12 +89,12 @@
 <div class="toc">
   <div class="toc-title">この章の目次</div>
   <ul class="toc-list">
-    <li><a href="#cat1">📁 ファイル整理系（事例1〜4）</a></li>
-    <li><a href="#cat2">📊 データ処理系（事例5〜7）</a></li>
-    <li><a href="#cat3">📝 文書作成系（事例8〜10）</a></li>
-    <li><a href="#cat4">🔍 調査・分析系（事例11〜12）</a></li>
-    <li><a href="#cat5">🎨 コンテンツ生成系（事例13〜14）</a></li>
-    <li><a href="#cat6">⚙️ 自動化系（事例15）</a></li>
+    <li><a href="#cat1">📁 ファイル整理系（事例1〜4）／Workモード</a></li>
+    <li><a href="#cat2">📊 データ処理系（事例5〜7）／Workモード</a></li>
+    <li><a href="#cat3">📝 文書作成系（事例8〜10）／Chat+Workモード</a></li>
+    <li><a href="#cat4">🔍 調査・分析系（事例11〜12）／Chatモード</a></li>
+    <li><a href="#cat5">🎨 コンテンツ生成系（事例13〜14）／Chat+Artifacts</a></li>
+    <li><a href="#cat6">⚙️ 自動化系（事例15）／Projects機能</a></li>
     <li><a href="#tips">使い方のコツ</a></li>
   </ul>
 </div>
@@ -104,19 +104,18 @@
   <p>15事例すべてを読み込む必要はありません。<strong>自分の業務に近いものを2〜3個ピックアップ</strong>して試してみてください。1つでも実際に動かせば、AI活用の手応えがつかめます。</p>
 </div>
 
-<h2 id="cat1">📁 ファイル整理系</h2>
+<h2 id="cat1">📁 ファイル整理系 ／ Workモード</h2>
 
 <h3>事例1：ダウンロードフォルダの整理</h3>
 
 <div class="callout callout-success">
   <div class="callout-title">⏱️ 効果：手作業30分 → AI 30秒</div>
+  <p><strong>使うモード：</strong> 📂 Work</p>
 </div>
 
-<p><strong>シーン：</strong>Downloadsフォルダがゴチャゴチャ。100個以上のファイルが種類もバラバラ。</p>
+<p><strong>操作：</strong> Workモードを開く → DownloadsフォルダをドラッグしてClaudeに渡す → 以下の指示</p>
 
-<h4>プロンプト</h4>
-
-<pre><code>Downloadsフォルダの中身を分析して、以下のルールで整理してください：
+<pre><code>このフォルダの中身を分析して、以下のルールで整理してください：
 
 - 画像（jpg/png/heic）は images/ サブフォルダへ
 - PDFは documents/pdf/ へ
@@ -128,21 +127,12 @@
 
 実行前に、何件ずつ移動するか教えてください。</code></pre>
 
-<h4>所要時間</h4>
-<p>5秒〜30秒</p>
-
-<h4>応用</h4>
-<ul>
-  <li>「クライアント名で始まるファイルだけ別フォルダに」</li>
-  <li>「日付（YYYY-MM-DD）でフォルダ分けして」</li>
-  <li>「重複ファイルを検出して、片方を削除候補にして」</li>
-</ul>
-
 <h3>事例2：複数フォルダの統合整理</h3>
 
+<p><strong>使うモード：</strong> 📂 Work</p>
 <p><strong>シーン：</strong>同じプロジェクトの資料が、複数の場所にバラバラに保存されている。</p>
 
-<h4>プロンプト</h4>
+<p><strong>操作：</strong> 関連する複数フォルダをWorkスペースに渡す → 以下の指示</p>
 
 <pre><code>このフォルダ内に「クライアントA」関連のファイルが点在しています。
 全部をスキャンして、以下を作成してください：
@@ -154,22 +144,20 @@
 
 <h3>事例3：撮りためた写真の整理</h3>
 
+<p><strong>使うモード：</strong> 📂 Work</p>
 <p><strong>シーン：</strong>iPhone同期した写真が日付不明で大量にある。</p>
-
-<h4>プロンプト</h4>
 
 <pre><code>このフォルダの画像ファイルを以下のように整理：
 
 1. EXIF情報から撮影日を読み取り
 2. YYYY-MM/ フォルダを作成して分類
 3. 撮影日不明のファイルは _no_date/ へ
-4. 重複（ハッシュ値が同じ）画像を検出して _duplicates/ へ</code></pre>
+4. 重複画像を検出して _duplicates/ へ</code></pre>
 
 <h3>事例4：古いファイルのアーカイブ</h3>
 
+<p><strong>使うモード：</strong> ⚡ Code（大量処理のため）</p>
 <p><strong>シーン：</strong>3年分の業務ファイルが溜まり続けている。容量を空けたい。</p>
-
-<h4>プロンプト</h4>
 
 <pre><code>2025年1月以前に作成されたすべてのファイルを以下の方法で処理：
 
@@ -178,17 +166,16 @@
 3. ZIP圧縮してから元ファイルを削除（容量節約）
 4. 移動ログを archive_log.csv に記録</code></pre>
 
-<h2 id="cat2">📊 データ処理系</h2>
+<h2 id="cat2">📊 データ処理系 ／ Workモード</h2>
 
 <h3>事例5：複数PDFから情報を抽出</h3>
 
 <div class="callout callout-success">
   <div class="callout-title">⏱️ 効果：100枚の請求書を1分で集計（手動なら半日）</div>
+  <p><strong>使うモード：</strong> 📂 Work</p>
 </div>
 
-<p><strong>シーン：</strong>取引先から送られてきた請求書PDFが大量にある。Excel入力が大変。</p>
-
-<h4>プロンプト</h4>
+<p><strong>操作：</strong> 請求書PDFが入ったフォルダをWorkスペースに渡す</p>
 
 <pre><code>このフォルダにある請求書PDF全部を読んで、
 以下の項目をExcelにまとめてください：
@@ -206,11 +193,11 @@
 ファイル名：invoices_summary.xlsx
 合計金額の集計行も入れてください。</code></pre>
 
+<p><strong>結果：</strong> Artifactsパネルに集計表が表示 → ダウンロードボタンで保存</p>
+
 <h3>事例6：Excelの大量データを集計</h3>
 
-<p><strong>シーン：</strong>1万行の売上データを月別・カテゴリ別に集計したい。</p>
-
-<h4>プロンプト</h4>
+<p><strong>使うモード：</strong> 📂 Work</p>
 
 <pre><code>sales_data.xlsx を読んで、以下の集計を出してください：
 
@@ -225,9 +212,7 @@
 
 <h3>事例7：CSVデータのクリーニング</h3>
 
-<p><strong>シーン：</strong>顧客リストCSVに表記揺れ・重複・空欄が混在している。</p>
-
-<h4>プロンプト</h4>
+<p><strong>使うモード：</strong> 📂 Work</p>
 
 <pre><code>customers.csv を読んで、以下のクリーニングを実施：
 
@@ -239,15 +224,14 @@
 
 出力：customers_cleaned.csv と問題箇所レポート issues.md</code></pre>
 
-<h2 id="cat3">📝 文書作成系</h2>
+<h2 id="cat3">📝 文書作成系 ／ Chat+Workモード</h2>
 
 <h3>事例8：メモから議事録を整形</h3>
 
+<p><strong>使うモード：</strong> 💬 Chat（短い）／ 📂 Work（長い）</p>
 <p><strong>シーン：</strong>会議中にとった走り書きメモを、整った議事録にしたい。</p>
 
-<h4>プロンプト</h4>
-
-<pre><code>このテキストファイル（meeting_memo.txt）は私が会議中に取った走り書きメモです。
+<pre><code>このテキストメモは私が会議中に取った走り書きです。
 以下の議事録フォーマットで整形してください：
 
 # [プロジェクト名] 会議議事録
@@ -269,24 +253,24 @@
 ## 次回の議題
 （メモから抽出）
 
-出力先：meeting_minutes.md</code></pre>
+出力：Artifactsで表示してください</code></pre>
 
 <h3>事例9：手書きメモを写真でデジタル化</h3>
 
+<p><strong>使うモード：</strong> 💬 Chat（画像添付）</p>
 <p><strong>シーン：</strong>会議で手書きメモを取った。それをデジタル化して整理したい。</p>
 
-<h4>手順</h4>
 <ol class="steps">
   <li>
     <div class="step-title">スマホで撮影</div>
     <p>手書きメモをスマホで撮影。AirDrop（Mac）またはメール添付でPCに転送。</p>
   </li>
   <li>
-    <div class="step-title">Cursorのチャットにドラッグ</div>
-    <p>写真をチャット欄に直接ドラッグ＆ドロップ。</p>
+    <div class="step-title">Chatに画像を添付</div>
+    <p>📎クリップアイコンから写真をアップロード、またはチャット欄に直接ドラッグ。</p>
   </li>
   <li>
-    <div class="step-title">プロンプトを送信</div>
+    <div class="step-title">指示</div>
     <pre><code>この手書きメモを読み取って、以下の形式でテキスト化してください：
 
 1. 完全な書き起こし
@@ -299,11 +283,11 @@
 
 <h3>事例10：請求書PDFを自動生成</h3>
 
-<p><strong>シーン：</strong>毎月決まったフォーマットで請求書を発行している。</p>
+<p><strong>使うモード：</strong> 📂 Work（毎回）→ Projects（テンプレ化）</p>
 
-<h4>プロンプト（初回のみ）</h4>
+<p><strong>初回（Workモード）：</strong> テンプレートPDFをWorkスペースに置く</p>
 
-<pre><code>template_invoice.docx をテンプレートにして、
+<pre><code>template_invoice.pdf をテンプレートにして、
 以下の内容で請求書を作成してください：
 
 - 宛先：株式会社○○ ○○様
@@ -313,19 +297,16 @@
 - 振込期限：2026年6月30日
 
 完成したらPDF化して、output/invoice_202605_clientA.pdf に保存。
-件名と金額が同じパターンの場合の自動化スキルも提案してください。</code></pre>
+このパターンの自動化のために、Projectsへの登録を提案してください。</code></pre>
 
-<h4>2回目以降（Skills化）</h4>
+<p><strong>2回目以降（Projects化）：</strong></p>
 <pre><code>5月分の請求書をクライアントBにも作って</code></pre>
-<p>これだけで完成。月次の請求業務が10秒で終わる。</p>
 
-<h2 id="cat4">🔍 調査・分析系</h2>
+<h2 id="cat4">🔍 調査・分析系 ／ Chatモード</h2>
 
 <h3>事例11：Webサイトの記事をリサーチ</h3>
 
-<p><strong>シーン：</strong>競合の最新記事を読んで、要点だけ知りたい。</p>
-
-<h4>プロンプト</h4>
+<p><strong>使うモード：</strong> 💬 Chat（Web検索機能）</p>
 
 <pre><code>以下のURLを読んで、要点を箇条書きで5つ教えてください。
 それぞれに私の業務（保険代理店）にどう活かせるかも添えてください。
@@ -336,9 +317,7 @@ URL: https://example.com/article-on-fintech-trends
 
 <h3>事例12：競合調査の自動化</h3>
 
-<p><strong>シーン：</strong>業界の主要5社のサービス内容と料金を比較したい。</p>
-
-<h4>プロンプト</h4>
+<p><strong>使うモード：</strong> 💬 Chat（Web検索）→ Artifacts（表生成）</p>
 
 <pre><code>以下5社の公式サイトを順に見て、
 それぞれのサービス料金・特徴をExcelにまとめてください：
@@ -357,15 +336,13 @@ URL: https://example.com/article-on-fintech-trends
 - 弱み・改善余地（推測でOK）
 
 最後に、自社が取るべきポジショニング戦略を1ページで提案。
-出力：competitor_analysis.xlsx + strategy.md</code></pre>
+出力：競合分析シート（Artifacts）+ 戦略書（Markdown）</code></pre>
 
-<h2 id="cat5">🎨 コンテンツ生成系</h2>
+<h2 id="cat5">🎨 コンテンツ生成系 ／ Chat+Artifacts</h2>
 
 <h3>事例13：スライド資料を自動生成</h3>
 
-<p><strong>シーン：</strong>来週の取締役会で売上報告のスライドが必要。</p>
-
-<h4>プロンプト</h4>
+<p><strong>使うモード：</strong> 📂 Work（データ渡す）→ Artifacts（HTMLスライド）</p>
 
 <pre><code>sales_data.xlsx の内容をもとに、
 取締役会で説明する10ページのスライドを作成してください。
@@ -379,14 +356,13 @@ URL: https://example.com/article-on-fintech-trends
 - 8-9枚目：来期の予測と戦略
 - 10枚目：質疑応答用ページ
 
-完成したら、PDFにも変換してください。
-出力：board_meeting_2026_05.html, board_meeting_2026_05.pdf</code></pre>
+Artifactsで表示してください。</code></pre>
+
+<p><strong>結果：</strong> 右側のArtifactsパネルに動くHTMLスライドが表示。プレビューしながら微調整可能。</p>
 
 <h3>事例14：ブログ記事の量産</h3>
 
-<p><strong>シーン：</strong>会社ブログに月10本記事を投稿したい。</p>
-
-<h4>プロンプト</h4>
+<p><strong>使うモード：</strong> 📂 Work（過去記事を渡す）/ Projects（シリーズ化）</p>
 
 <pre><code>以下のテーマで、自社ブログ用の記事を5本作成してください。
 
@@ -394,7 +370,7 @@ URL: https://example.com/article-on-fintech-trends
 1. 「保険業界のDX動向2026」
 2. 「中小企業がAIを導入する3つのステップ」
 3. 「生成AIで業務効率化に成功した5社の事例」
-4. 「Claude Code導入で月300時間削減した方法」
+4. 「Claude Desktop Appで月300時間削減した方法」
 5. 「2026年に押さえるべきSaaSツール10選」
 
 要件：
@@ -406,21 +382,28 @@ URL: https://example.com/article-on-fintech-trends
 
 出力：blog_drafts/ フォルダに5本のMarkdownファイル</code></pre>
 
-<h2 id="cat6">⚙️ 自動化系（Skills化）</h2>
+<h2 id="cat6">⚙️ 自動化系 ／ Projects機能</h2>
 
-<h3>事例15：定期業務の自動化（Skills化）</h3>
+<h3>事例15：定期業務の自動化（Projects化）</h3>
 
 <div class="callout callout-success">
   <div class="callout-title">⏱️ 効果：月次業務が半日 → 30秒</div>
+  <p><strong>使うモード：</strong> Projects</p>
 </div>
 
-<p><strong>シーン：</strong>毎月やっている定型業務をAIに記憶させて、「いつものやつ」だけで実行させたい。</p>
+<p><strong>シーン：</strong>毎月やっている定型業務をClaudeに記憶させて、「いつものやつ」だけで実行させたい。</p>
 
-<h4>事前設定（一度だけ）</h4>
+<h3>初回設定（Projectsを作る）</h3>
 
-<pre><code>「月次報告書作成スキル」を作成してください。
+<ol class="steps">
+  <li>
+    <div class="step-title">「+ New Project」をクリック</div>
+    <p>名前：「月次レポート作成」</p>
+  </li>
+  <li>
+    <div class="step-title">プロジェクト指示を設定</div>
+    <pre><code>このプロジェクトでは、毎月初に以下を実行します：
 
-内容：
 1. data/sales/ フォルダから前月の売上データを取得
 2. 前月のSlackログ（slack_log/）から重要な議論を抽出
 3. report_template.docx をベースに以下を埋める：
@@ -431,22 +414,29 @@ URL: https://example.com/article-on-fintech-trends
 5. ファイル名：「月次報告_YYYY-MM_経営陣版.docx」「月次報告_YYYY-MM_ボード版.docx」
 6. 出力先：reports/YYYY-MM/
 
-このスキルを「monthly-report」として保存して、
-今後「monthly-report 実行」と言ったら自動で動くようにしてください。</code></pre>
+私の役職：営業部長
+出力フォーマット：日本語、敬語、簡潔に</code></pre>
+  </li>
+  <li>
+    <div class="step-title">関連ファイルをアップロード</div>
+    <p>テンプレートファイル、過去の月次レポートを Projects にアップロード</p>
+  </li>
+</ol>
 
-<h4>翌月以降（30秒で終わる）</h4>
+<h3>翌月以降の使い方</h3>
 
-<pre><code>monthly-report 実行</code></pre>
+<pre><code>今月の月次レポート作って</code></pre>
 
-<h3>Skills化に向く業務</h3>
+<p>これだけで完成。Claudeが Projects 内のテンプレと指示を覚えているので、毎回ゼロから説明する必要なし。</p>
+
+<h3>Projectsに向く業務</h3>
 
 <table>
   <thead>
     <tr>
       <th>業務</th>
       <th>効率化前</th>
-      <th>Skills化後</th>
-      <th>頻度</th>
+      <th>Projects化後</th>
     </tr>
   </thead>
   <tbody>
@@ -454,44 +444,38 @@ URL: https://example.com/article-on-fintech-trends
       <td>月次請求書作成</td>
       <td>半日</td>
       <td>30秒</td>
-      <td>月次</td>
     </tr>
     <tr>
       <td>週次レポート</td>
       <td>2時間</td>
       <td>1分</td>
-      <td>週次</td>
     </tr>
     <tr>
       <td>名刺データ入力</td>
       <td>1枚3分</td>
       <td>1枚3秒</td>
-      <td>都度</td>
     </tr>
     <tr>
       <td>議事録の整形</td>
       <td>1時間</td>
       <td>30秒</td>
-      <td>会議ごと</td>
     </tr>
     <tr>
       <td>SNS投稿の作成</td>
       <td>30分</td>
       <td>10秒</td>
-      <td>日次</td>
     </tr>
     <tr>
       <td>顧客対応メール</td>
       <td>10分</td>
       <td>30秒</td>
-      <td>日次</td>
     </tr>
   </tbody>
 </table>
 
 <div class="callout callout-tip">
-  <div class="callout-title">💡 退勤前にSkills指示を出す</div>
-  <p>退勤前や昼休み前にスキル指示を出して、PCの電源だけつけておけば、<strong>休憩中・帰宅後にAIが作業を完了</strong>させてくれます。翌朝出社したら成果物が完成している状態に。</p>
+  <div class="callout-title">💡 退勤前にProjects指示を出す</div>
+  <p>退勤前や昼休み前にProjects指示を出して、PCの電源だけつけておけば、<strong>休憩中・帰宅後にClaudeが作業を完了</strong>させてくれます。翌朝出社したら成果物が完成している状態に。</p>
 </div>
 
 <h2 id="tips">使い方のコツ</h2>
@@ -500,26 +484,22 @@ URL: https://example.com/article-on-fintech-trends
 
 <p>いきなり「月次レポート全自動化」に挑戦しない。<strong>まずは10ファイルの整理</strong>から。成功体験を積んでから、次第に大きな業務に拡大する。</p>
 
-<h3>コツ2：プロンプトを保存しておく</h3>
+<h3>コツ2：Projectsで業務をテンプレ化</h3>
 
-<p>うまくいったプロンプトは <code>my_prompts.md</code> のようなファイルに保存。次回はコピペすればいい。</p>
+<p>うまくいったプロンプトはProjectsに保存。同じ業務を毎回ゼロから指示しなくて済む。</p>
 
 <h3>コツ3：失敗を恐れない</h3>
 
-<p>AIは何度でもやり直しがきく。失敗したら：</p>
-<ul>
-  <li>Cursorで <kbd>Ctrl/Cmd+Z</kbd>（やり直し）</li>
-  <li>または「やり直して、今度は△△にして」と再指示</li>
-</ul>
+<p>Claudeは何度でもやり直しがきく。失敗したら「やり直して、今度は△△にして」と再指示。</p>
 
 <h3>コツ4：1日1事例から始める</h3>
 
-<p>15事例を一気にやろうとしない。<strong>1日1事例</strong>のペースで2週間。終わる頃には日常的にAIを使うようになっています。</p>
+<p>15事例を一気にやろうとしない。<strong>1日1事例</strong>のペースで2週間。終わる頃には日常的にClaudeを使うようになっています。</p>
 
 <div class="chapter-nav">
   <a href="chapter-3.html" class="chapter-nav-item">
     <div class="chapter-nav-label">← 前の章</div>
-    <div class="chapter-nav-title">第3章 基本操作編</div>
+    <div class="chapter-nav-title">第3章 Chat/Work/Codeの基本</div>
   </a>
   <a href="chapter-5.html" class="chapter-nav-item next">
     <div class="chapter-nav-label">次の章 →</div>
@@ -528,7 +508,7 @@ URL: https://example.com/article-on-fintech-trends
 </div>
 
 <div class="footer">
-  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+  <p>© 2026 エイムハイ株式会社 / Claude Academy</p>
 </div>
 
 </main>

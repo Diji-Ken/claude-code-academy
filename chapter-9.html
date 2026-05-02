@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>第9章 活用ロードマップ | Claude Code Academy</title>
+<title>第9章 活用ロードマップ | Claude Academy</title>
 <link rel="stylesheet" href="assets/styles.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='50' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECC%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23d97706'/%3E%3Ctext x='50' y='65' font-size='42' text-anchor='middle' fill='white' font-weight='bold' font-family='sans-serif'%3ECLA%3C/text%3E%3C/svg%3E">
 </head>
 <body>
 <div class="progress-bar"></div>
@@ -15,10 +15,10 @@
 
 <aside class="sidebar">
   <div class="sidebar-header">
-    <div class="sidebar-logo">CC</div>
+    <div class="sidebar-logo">CL</div>
     <div>
-      <div class="sidebar-title">Claude Code Academy</div>
-      <div class="sidebar-subtitle">AIに仕事を任せるための実践ガイド</div>
+      <div class="sidebar-title">Claude Academy</div>
+      <div class="sidebar-subtitle">Desktop AppでAIを仕事に</div>
     </div>
   </div>
   <div class="search-box">
@@ -34,9 +34,9 @@
   <div class="nav-section">
     <div class="nav-section-title">基礎編</div>
     <ul class="nav-list">
-      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>AIツールの全体像</a></li>
-      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ編</a></li>
-      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>基本操作編</a></li>
+      <li class="nav-item"><a href="chapter-1.html" class="nav-link"><span class="nav-link-num">1</span>Claudeの全体像</a></li>
+      <li class="nav-item"><a href="chapter-2.html" class="nav-link"><span class="nav-link-num">2</span>セットアップ</a></li>
+      <li class="nav-item"><a href="chapter-3.html" class="nav-link"><span class="nav-link-num">3</span>Chat/Work/Codeの基本</a></li>
     </ul>
   </div>
   <div class="nav-section">
@@ -108,7 +108,7 @@
 <h3>失敗するパターン</h3>
 
 <ul>
-  <li>「AIで全業務を自動化する！」と最初から壮大な計画</li>
+  <li>「AIで全業務を自動化する!」と最初から壮大な計画</li>
   <li>1年かけて構築 → 完成時には技術が古くなっている</li>
   <li>担当者だけで進めて、現場が使ってくれない</li>
 </ul>
@@ -117,7 +117,7 @@
 
 <ul>
   <li>1〜2週間で「目に見える効果」を出す</li>
-  <li>現場が「これ便利！」と言い始める</li>
+  <li>現場が「これ便利!」と言い始める</li>
   <li>その勢いで次のフェーズへ</li>
   <li>3ヶ月で5フェーズくらいまで進む</li>
 </ul>
@@ -132,9 +132,9 @@
 <div class="timeline">
   <div class="timeline-item">
     <div class="timeline-phase">PHASE 0</div>
-    <div class="timeline-title">環境構築</div>
+    <div class="timeline-title">環境構築（Desktop Appセットアップ）</div>
     <div class="timeline-desc">
-      開発に必要なツールの設定・接続テスト。データが取り出せることを確認。<br>
+      Claude Desktop Appのインストール、Connectors接続、Projectsの基本設定。<br>
       <strong>所要：</strong>1週間 / <strong>目標：</strong>次フェーズへの土台
     </div>
   </div>
@@ -143,7 +143,8 @@
     <div class="timeline-phase">PHASE 1</div>
     <div class="timeline-title">案件管理の自動化</div>
     <div class="timeline-desc">
-      チャットツールの全スレッドをAIが自動分析。案件名・担当者・対応状況を自動整理。ダッシュボードで一覧表示。<br>
+      Connectors（Gmail/Slack/Chatwork）でチャットツールの全スレッドを取得。<br>
+      Workモードで案件名・担当者・対応状況を自動整理。<br>
       <strong>所要：</strong>2〜3週間 / <strong>目標：</strong>案件把握時間50%削減
     </div>
   </div>
@@ -152,7 +153,8 @@
     <div class="timeline-phase">PHASE 2</div>
     <div class="timeline-title">ファイル/ドライブの整理</div>
     <div class="timeline-desc">
-      全ファイルをスキャンして一覧化。フォルダ構造ルールの策定と整理。AIでファイル検索（自然言語で）。<br>
+      Google Drive Connectorで全ファイルをスキャンして一覧化。<br>
+      Workモードでフォルダ構造を再設計し、自動分類。<br>
       <strong>所要：</strong>1〜2週間 / <strong>目標：</strong>ファイル検索時間80%削減<br>
       ※ Phase 1と並行可能
     </div>
@@ -162,7 +164,8 @@
     <div class="timeline-phase">PHASE 3</div>
     <div class="timeline-title">返信漏れ監視</div>
     <div class="timeline-desc">
-      未返信を自動検知しアラート。「5分未返信→注意」「30分未返信→警告」等のルール設定。複数チャットツールに対応。<br>
+      Gmail/Slack/Chatworkの未返信を自動検知。<br>
+      Projectsで「毎朝のブリーフィング」として定期実行。<br>
       <strong>所要：</strong>2週間 / <strong>目標：</strong>返信漏れゼロ
     </div>
   </div>
@@ -171,7 +174,8 @@
     <div class="timeline-phase">PHASE 4</div>
     <div class="timeline-title">手数料・経理計算システム</div>
     <div class="timeline-desc">
-      業界規定をシステムに取り込み。自動計算 + AIでダブルチェック。リアルタイムで利益把握。<br>
+      業界規定をProjectsに保存。WorkモードでExcel自動計算。<br>
+      Artifactsでリアルタイムレポート表示。<br>
       <strong>所要：</strong>1ヶ月 / <strong>目標：</strong>月次決算時間70%削減
     </div>
   </div>
@@ -180,7 +184,8 @@
     <div class="timeline-phase">PHASE 5</div>
     <div class="timeline-title">従業員管理・営業管理</div>
     <div class="timeline-desc">
-      営業成績を自動集計。目標設定・達成率の可視化。Phase 1, 4と連携。<br>
+      営業成績を自動集計。目標設定・達成率の可視化。<br>
+      Phase 1, 4と連携。<br>
       <strong>所要：</strong>1ヶ月 / <strong>目標：</strong>営業会議時間半減
     </div>
   </div>
@@ -189,7 +194,8 @@
     <div class="timeline-phase">PHASE 6</div>
     <div class="timeline-title">社内マニュアルボット</div>
     <div class="timeline-desc">
-      社内マニュアルをAIに学習。質問すると即座に回答。新人教育時間を激減。<br>
+      Notion ConnectorまたはProjectsに社内マニュアルを保存。<br>
+      Chatモードで質問するだけで即座に回答。<br>
       <strong>所要：</strong>2週間 / <strong>目標：</strong>新人教育時間50%削減
     </div>
   </div>
@@ -198,25 +204,28 @@
     <div class="timeline-phase">PHASE 7</div>
     <div class="timeline-title">営業ロープレボット</div>
     <div class="timeline-desc">
-      営業シナリオをAIに学習。AIが練習相手に。フィードバック機能でスキル向上。<br>
+      営業シナリオをProjectsに学習。Chatで練習相手に。<br>
+      フィードバック機能でスキル向上。<br>
       <strong>所要：</strong>2週間 / <strong>目標：</strong>新人営業の独り立ち期間半減
     </div>
   </div>
 
   <div class="timeline-item">
     <div class="timeline-phase">PHASE 8</div>
-    <div class="timeline-title">基幹システムへの入力自動化（要調査）</div>
+    <div class="timeline-title">基幹システムへの入力自動化</div>
     <div class="timeline-desc">
-      専用システムへの入力をAI操作で自動化。1機能でテスト → 可否判断。難しい場合：AIが入力内容を準備し、人がコピペ。<br>
+      Codeモードで基幹システム連携を検証。<br>
+      カスタムMCPで自社システムと接続を試す。<br>
       <strong>所要：</strong>2ヶ月（調査含む）/ <strong>目標：</strong>入力業務80%削減
     </div>
   </div>
 
   <div class="timeline-item">
     <div class="timeline-phase">PHASE 9</div>
-    <div class="timeline-title">CRM連携</div>
+    <div class="timeline-title">CRM連携（HOKAN等）</div>
     <div class="timeline-desc">
-      CRMシステムとの連携。顧客データを活用した追加提案の自動生成。全ツール履歴を顧客単位で統合。<br>
+      CRMシステムとカスタムMCP連携。<br>
+      顧客データを活用した追加提案の自動生成。<br>
       <strong>所要：</strong>2ヶ月 / <strong>目標：</strong>クロスセル率30%向上
     </div>
   </div>
@@ -229,24 +238,29 @@
     <tr>
       <th>難易度</th>
       <th>Phase</th>
-      <th>理由</th>
+      <th>使うモード</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>★★★ 簡単</td>
       <td>Phase 0 → 1 → 2</td>
-      <td>データ取得は確実にできる。すぐ効果が見える</td>
+      <td>Connectors + Work</td>
     </tr>
     <tr>
       <td>★★ 中級</td>
       <td>Phase 3 → 4 → 5</td>
-      <td>業務ロジック組み込みが必要。社内ルールの整理から</td>
+      <td>Work + Projects</td>
     </tr>
     <tr>
       <td>★ 上級</td>
-      <td>Phase 6 → 7 → 8 → 9</td>
-      <td>業界知識・調査が必要。ROI評価をしながら進める</td>
+      <td>Phase 6 → 7</td>
+      <td>Projects + Chat</td>
+    </tr>
+    <tr>
+      <td>★ 上級+</td>
+      <td>Phase 8 → 9</td>
+      <td>Code + カスタムMCP</td>
     </tr>
   </tbody>
 </table>
@@ -265,7 +279,7 @@
     <tr>
       <td>1ヶ月目</td>
       <td>Phase 0, 1</td>
-      <td>環境構築完了 + 案件管理ダッシュボード稼働</td>
+      <td>Desktop App環境構築 + 案件管理ダッシュボード稼働</td>
     </tr>
     <tr>
       <td>2ヶ月目</td>
@@ -289,6 +303,7 @@
     <tr>
       <th>業務</th>
       <th>適用Phase</th>
+      <th>使うモード</th>
       <th>削減効果</th>
     </tr>
   </thead>
@@ -296,26 +311,31 @@
     <tr>
       <td>顧客チャット履歴管理</td>
       <td>Phase 1</td>
+      <td>Connectors+Work</td>
       <td>月20時間</td>
     </tr>
     <tr>
       <td>返信漏れ監視</td>
       <td>Phase 3</td>
+      <td>Projects（毎朝）</td>
       <td>機会損失防止</td>
     </tr>
     <tr>
       <td>手数料計算</td>
       <td>Phase 4</td>
+      <td>Work+Artifacts</td>
       <td>月40時間</td>
     </tr>
     <tr>
       <td>営業成績可視化</td>
       <td>Phase 5</td>
+      <td>Work+Artifacts</td>
       <td>月10時間</td>
     </tr>
     <tr>
       <td>見積もり作成自動化</td>
       <td>Phase 8</td>
+      <td>Code+カスタムMCP</td>
       <td>月60時間</td>
     </tr>
   </tbody>
@@ -328,6 +348,7 @@
     <tr>
       <th>業務</th>
       <th>適用Phase</th>
+      <th>使うモード</th>
       <th>削減効果</th>
     </tr>
   </thead>
@@ -335,21 +356,25 @@
     <tr>
       <td>領収書PDF集計</td>
       <td>Phase 2 + 4</td>
+      <td>Work</td>
       <td>月50時間</td>
     </tr>
     <tr>
       <td>クライアントとのやり取り整理</td>
       <td>Phase 1</td>
+      <td>Connectors</td>
       <td>月15時間</td>
     </tr>
     <tr>
       <td>顧問先への月次レポート</td>
       <td>Phase 5</td>
+      <td>Projects</td>
       <td>月30時間</td>
     </tr>
     <tr>
       <td>税務相談Q&A</td>
       <td>Phase 6</td>
+      <td>Projects+Chat</td>
       <td>月20時間</td>
     </tr>
   </tbody>
@@ -362,6 +387,7 @@
     <tr>
       <th>業務</th>
       <th>適用Phase</th>
+      <th>使うモード</th>
       <th>削減効果</th>
     </tr>
   </thead>
@@ -369,21 +395,25 @@
     <tr>
       <td>物件情報の整理・配信</td>
       <td>Phase 2</td>
+      <td>Work</td>
       <td>月30時間</td>
     </tr>
     <tr>
       <td>問い合わせ対応の自動化</td>
       <td>Phase 1 + 6</td>
+      <td>Projects+Chat</td>
       <td>月40時間</td>
     </tr>
     <tr>
       <td>契約書の作成</td>
       <td>Phase 4</td>
+      <td>Work+Artifacts</td>
       <td>月25時間</td>
     </tr>
     <tr>
       <td>顧客フォロー（CRM）</td>
       <td>Phase 9</td>
+      <td>カスタムMCP</td>
       <td>成約率向上</td>
     </tr>
   </tbody>
@@ -498,11 +528,11 @@
 
 <ol class="steps">
   <li>
-    <div class="step-title">Cursorをインストール</div>
+    <div class="step-title">Claude Desktop Appをインストール</div>
     <p>第2章を見ながら、今すぐ。30分で完了します。</p>
   </li>
   <li>
-    <div class="step-title">Downloadsフォルダで「整理して」を試す</div>
+    <div class="step-title">Workモードで「フォルダ整理」を試す</div>
     <p>第3章の「最初に試す」を実行。動いたら感動するはずです。</p>
   </li>
   <li>
@@ -510,8 +540,12 @@
     <p>第7章を参考に、料金プランを選定。</p>
   </li>
   <li>
-    <div class="step-title">1ヶ月後にClaude Codeを併用</div>
-    <p>並列処理で生産性10倍へ。</p>
+    <div class="step-title">1ヶ月後にProjectsで業務をテンプレ化</div>
+    <p>定型業務をProjects化して、繰り返し作業を激減。</p>
+  </li>
+  <li>
+    <div class="step-title">3ヶ月後にConnectorsで業務システム連携</div>
+    <p>Gmail / Slack / Drive 等とつないで、ワークフロー全体を自動化。</p>
   </li>
 </ol>
 
@@ -533,7 +567,7 @@
 </div>
 
 <div class="footer">
-  <p>© 2026 エイムハイ株式会社 / Claude Code Academy</p>
+  <p>© 2026 エイムハイ株式会社 / Claude Academy</p>
 </div>
 
 </main>
